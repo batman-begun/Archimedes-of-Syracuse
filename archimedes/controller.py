@@ -1,10 +1,13 @@
 """Operator-gated offline controller backed by SQLite."""
 
 from contextlib import contextmanager
+import errno
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
+import socket
 import sqlite3
 import time
 
@@ -77,7 +80,9 @@ class Controller:
                     admitted_epoch INTEGER,
                     result_json TEXT,
                     reason TEXT,
-                    intent_id TEXT
+                    intent_id TEXT,
+                    worker_pid INTEGER,
+                    worker_host TEXT
                 );
                 CREATE INDEX IF NOT EXISTS events_run_idx ON events(run_id, created_at);
                 CREATE TABLE IF NOT EXISTS attempts (
@@ -112,6 +117,13 @@ class Controller:
                 );
                 """
             )
+            event_columns = {
+                row["name"] for row in connection.execute("PRAGMA table_info(events)")
+            }
+            if "worker_pid" not in event_columns:
+                connection.execute("ALTER TABLE events ADD COLUMN worker_pid INTEGER")
+            if "worker_host" not in event_columns:
+                connection.execute("ALTER TABLE events ADD COLUMN worker_host TEXT")
         finally:
             connection.close()
 
@@ -170,6 +182,21 @@ class Controller:
         if row is None:
             raise KeyError("unknown run_id: %s" % run_id)
         return row
+
+    @staticmethod
+    def _worker_liveness(pid, host):
+        """Classify a local inference owner without assuming unknown means alive."""
+        if pid is None or not host or host != socket.gethostname():
+            return "unknown"
+        try:
+            os.kill(int(pid), 0)
+        except ProcessLookupError:
+            return "dead"
+        except OSError as exc:
+            if exc.errno == errno.ESRCH:
+                return "dead"
+            return "unknown"
+        return "alive"
 
     def _event_result(self, event_row, fallback=None):
         if event_row["result_json"]:
@@ -230,7 +257,26 @@ class Controller:
                     raise ValueError("event_id replay has different input")
                 if event["status"] != "PENDING":
                     if event["status"] == "INFERENCE_RESERVED":
-                        return {"event_id": event_id, "status": "IN_PROGRESS", "duplicate": True}
+                        worker_state = self._worker_liveness(
+                            event["worker_pid"], event["worker_host"]
+                        )
+                        if worker_state == "alive":
+                            return {"event_id": event_id, "status": "IN_PROGRESS", "duplicate": True}
+                        if worker_state == "dead":
+                            reason = "inference worker exited before its result was committed; outcome uncertain"
+                        else:
+                            reason = "inference worker liveness cannot be verified; outcome uncertain"
+                        self._make_terminal_locked(connection, run, "BLOCKED", reason)
+                        if kind == "own_time":
+                            connection.execute(
+                                "UPDATE runs SET own_time_status = 'UNAVAILABLE' WHERE run_id = ?",
+                                (run_id,),
+                            )
+                        result = {"event_id": event_id, "status": "INFERENCE_UNKNOWN",
+                                  "inference_admitted": True, "reason": reason}
+                        self._save_event_locked(connection, event_id, "INFERENCE_UNKNOWN",
+                                                result, reason)
+                        return result
                     return self._event_result(event, {"duplicate": True})
             else:
                 connection.execute(
@@ -311,8 +357,8 @@ class Controller:
                 (run_id, event_id, bucket, self.clock()),
             )
             connection.execute(
-                "UPDATE events SET status = 'INFERENCE_RESERVED', admitted_epoch = ? WHERE event_id = ?",
-                (epoch, event_id),
+                "UPDATE events SET status = 'INFERENCE_RESERVED', admitted_epoch = ?, worker_pid = ?, worker_host = ? WHERE event_id = ?",
+                (epoch, os.getpid(), socket.gethostname(), event_id),
             )
 
         # The admission/counter commit precedes the only model-call site.

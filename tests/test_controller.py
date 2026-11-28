@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 
 from archimedes.controller import Controller
@@ -236,6 +237,80 @@ class ArchimedesOfflineAcceptanceTests(unittest.TestCase):
         )
         self.assertEqual(15000, self.controller.ledger_total("run-1"))
         self.assertEqual(0, self.controller.earned_settled_total("run-1"))
+
+    def test_killed_inference_worker_reconciles_without_retry_after_restart(self):
+        ready_file = self.root / "inference-started"
+        worker_script = """
+import sys
+import time
+from pathlib import Path
+from archimedes.controller import Controller
+from archimedes.tool import FixtureTool
+from archimedes.verifier import ReceiptVerifier
+
+class BlockingModel:
+    available = True
+    def respond(self, event_id, kind):
+        Path(sys.argv[1]).write_text("started", encoding="utf-8")
+        while True:
+            time.sleep(0.1)
+
+root = Path(sys.argv[2])
+fixture_dir = root / "fixture"
+Controller(root / "runtime.sqlite3").process_event(
+    "run-1", "killed-inference", "opportunity", model=BlockingModel(),
+    tool=FixtureTool(fixture_dir), verifier=ReceiptVerifier(fixture_dir),
+)
+"""
+        env = os.environ.copy()
+        root = Path(__file__).resolve().parents[1]
+        env["PYTHONPATH"] = os.pathsep.join(
+            part for part in [str(root), env.get("PYTHONPATH", "")]
+            if part
+        )
+        worker = subprocess.Popen(
+            [sys.executable, "-c", worker_script, str(ready_file), str(self.root)],
+            cwd=str(root), env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+            text=True,
+        )
+        try:
+            deadline = time.monotonic() + 10
+            while not ready_file.exists() and worker.poll() is None and time.monotonic() < deadline:
+                time.sleep(0.01)
+            self.assertTrue(ready_file.exists(), "worker never entered the inference call")
+            live_duplicate = self.controller.process_event(
+                "run-1", "killed-inference", "opportunity", model=ModelDouble(),
+                tool=self.tool, verifier=self.verifier,
+            )
+            self.assertEqual("IN_PROGRESS", live_duplicate["status"])
+            self.assertEqual(1, self.controller.attempt_count("run-1"))
+        finally:
+            if worker.poll() is None:
+                worker.kill()
+            worker.communicate(timeout=10)
+
+        restarted = Controller(self.db, clock=self.clock)
+        retry_model = ModelDouble()
+        result = restarted.process_event(
+            "run-1", "killed-inference", "opportunity", model=retry_model,
+            tool=self.tool, verifier=self.verifier,
+        )
+
+        self.assertEqual("INFERENCE_UNKNOWN", result["status"])
+        self.assertEqual("INFERENCE_UNKNOWN", restarted.get_event("killed-inference")["status"])
+        self.assertEqual("BLOCKED", restarted.get_run("run-1")["state"])
+        self.assertEqual(1, restarted.attempt_count("run-1"))
+        self.assertEqual(0, retry_model.call_count)
+        duplicate = restarted.process_event(
+            "run-1", "killed-inference", "opportunity", model=retry_model,
+            tool=self.tool, verifier=self.verifier,
+        )
+        self.assertEqual("INFERENCE_UNKNOWN", duplicate["status"])
+        self.assertTrue(duplicate["duplicate"])
+        self.assertEqual(1, restarted.attempt_count("run-1"))
+        self.assertEqual(0, retry_model.call_count)
+        with self.assertRaises(ValueError):
+            restarted.resume("run-1", review_id="not-yet-reconciled")
 
     def test_two_processes_replaying_same_event_admit_one_turn_and_effect(self):
         script = [
