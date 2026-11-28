@@ -312,6 +312,80 @@ Controller(root / "runtime.sqlite3").process_event(
         with self.assertRaises(ValueError):
             restarted.resume("run-1", review_id="not-yet-reconciled")
 
+    def test_killed_inference_worker_stop_then_replay_preserves_operator_stop(self):
+        ready_file = self.root / "stop-replay-inference-started"
+        worker_script = """
+import sys
+import time
+from pathlib import Path
+from archimedes.controller import Controller
+from archimedes.tool import FixtureTool
+from archimedes.verifier import ReceiptVerifier
+
+class BlockingModel:
+    available = True
+    def respond(self, event_id, kind):
+        Path(sys.argv[1]).write_text("started", encoding="utf-8")
+        while True:
+            time.sleep(0.1)
+
+root = Path(sys.argv[2])
+fixture_dir = root / "fixture"
+Controller(root / "runtime.sqlite3").process_event(
+    "run-1", "killed-stop-replay", "opportunity", model=BlockingModel(),
+    tool=FixtureTool(fixture_dir), verifier=ReceiptVerifier(fixture_dir),
+)
+"""
+        root = Path(__file__).resolve().parents[1]
+        env = os.environ.copy()
+        env["PYTHONPATH"] = os.pathsep.join(
+            part for part in [str(root), env.get("PYTHONPATH", "")]
+            if part
+        )
+        worker = subprocess.Popen(
+            [sys.executable, "-c", worker_script, str(ready_file), str(self.root)],
+            cwd=str(root), env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+            text=True,
+        )
+        try:
+            deadline = time.monotonic() + 10
+            while not ready_file.exists() and worker.poll() is None and time.monotonic() < deadline:
+                time.sleep(0.01)
+            self.assertTrue(ready_file.exists(), "worker never entered the inference call")
+        finally:
+            if worker.poll() is None:
+                worker.kill()
+            worker.communicate(timeout=10)
+
+        stopped = self.controller.stop("run-1", reason="operator stop before replay")
+        replay_epoch = stopped["epoch"]
+        retry_model = ModelDouble()
+        restarted = Controller(self.db, clock=self.clock)
+        result = restarted.process_event(
+            "run-1", "killed-stop-replay", "opportunity", model=retry_model,
+            tool=self.tool, verifier=self.verifier,
+        )
+
+        self.assertEqual("INFERENCE_UNKNOWN", result["status"])
+        self.assertEqual("INFERENCE_UNKNOWN", restarted.get_event("killed-stop-replay")["status"])
+        run_after_replay = restarted.get_run("run-1")
+        self.assertEqual("STOPPED", run_after_replay["state"])
+        self.assertEqual("operator stop before replay", run_after_replay["block_reason"])
+        self.assertEqual(replay_epoch, run_after_replay["epoch"])
+        self.assertEqual(1, restarted.attempt_count("run-1"))
+        self.assertEqual(0, retry_model.call_count)
+
+        duplicate = restarted.process_event(
+            "run-1", "killed-stop-replay", "opportunity", model=retry_model,
+            tool=self.tool, verifier=self.verifier,
+        )
+        self.assertEqual("INFERENCE_UNKNOWN", duplicate["status"])
+        self.assertTrue(duplicate["duplicate"])
+        self.assertEqual("STOPPED", restarted.get_run("run-1")["state"])
+        self.assertEqual(replay_epoch, restarted.get_run("run-1")["epoch"])
+        self.assertEqual(1, restarted.attempt_count("run-1"))
+        self.assertEqual(0, retry_model.call_count)
+
     def test_two_processes_replaying_same_event_admit_one_turn_and_effect(self):
         script = [
             sys.executable, "-m", "archimedes", "run-event",

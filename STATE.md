@@ -10,7 +10,7 @@ USD 200 and fixed 20/30/50 allocation were dummy placeholders and are retired. N
 
 ## Next handoff
 
-Run `python3 -m unittest discover -s tests -v` from the `kickoff/archimedes-p0` worktree to reproduce the offline A/B acceptance results. Then review the diff and this handoff before deciding whether to retain or revise the prototype. Slice C is a separate founder gate: do not create/alter a Hermes profile, enable HeartBeat, connect credentials, schedule activity, access markets, contact counterparts or authorize spending without explicit approval of the exact setup and limits.
+The current `kickoff/archimedes-p0` change covers abandoned inference recovery. If the worker is dead and replay finds an uncertain outcome, the event is recorded as `INFERENCE_UNKNOWN`; an existing `STOPPED`, `REVOKED` or `EXPIRED` run state is retained. The kill → operator stop → replay regression is included. Keep Slice C deferred pending review of this recovery fix and a separate founder gate. PR #1 remains the documentation-only review surface for Slice A; this code change does not alter it.
 
 ## Runtime notes
 
@@ -24,4 +24,4 @@ Seven bootstrap Markdown records were retrieved from their Drive originals and c
 
 ## Verification
 
-`python3 -m unittest discover -s tests -v` passed all 14 offline acceptance tests on the implementation worktree. `python3 -m compileall -q archimedes tests`, CLI help, an isolated three-event CLI demo and `git diff --check` passed. The demo created one verifier-accepted local synthetic artifact, one synthetic opportunity draft and one own-time result; its ledger reports 0 earned/settled cents. No live model/runtime, Hermes profile, HeartBeat, network, credentials, external effects or baseline experiment were exercised. The offline prototype is not evidence of economic viability, improved continuity, memory quality or consciousness. Slice C remains unapproved and must be gated separately.
+`python3 -m unittest discover -s tests -v` passed all 16 offline acceptance tests, including a real subprocess kill → operator stop → replay regression that preserves the stopped run and keeps the admitted attempt count unchanged. `python3 -m compileall -q archimedes tests` and `git diff --check` passed. The tests remain deterministic and offline except for the local subprocess used to exercise process death. No live model/runtime, Hermes profile, HeartBeat, network, credentials, external effects or baseline experiment were exercised. Slice C remains deferred pending review of the recovery fix and its separate founder gate. The offline prototype is not evidence of economic viability, improved continuity, memory quality or consciousness.

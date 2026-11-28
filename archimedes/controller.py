@@ -266,10 +266,12 @@ class Controller:
                             reason = "inference worker exited before its result was committed; outcome uncertain"
                         else:
                             reason = "inference worker liveness cannot be verified; outcome uncertain"
-                        self._make_terminal_locked(connection, run, "BLOCKED", reason)
+                        if run["state"] not in _TERMINAL_RUN_STATES and run["state"] != "BLOCKED":
+                            self._make_terminal_locked(connection, run, "BLOCKED", reason)
                         if kind == "own_time":
                             connection.execute(
-                                "UPDATE runs SET own_time_status = 'UNAVAILABLE' WHERE run_id = ?",
+                                "UPDATE runs SET own_time_status = 'UNAVAILABLE' "
+                                "WHERE run_id = ? AND own_time_status IN ('RESERVED', 'OFFERED')",
                                 (run_id,),
                             )
                         result = {"event_id": event_id, "status": "INFERENCE_UNKNOWN",
