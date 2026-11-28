@@ -1,6 +1,6 @@
 # Archimedes of Syracuse — current handoff
 
-**Status:** Design proposal is packaged for founder review in PR. No agent has been built, configured or deployed. No profile, HeartBeat plugin, external market access, commercial action, account, payment or background schedule has been enabled.
+**Status:** Design proposal is packaged for founder review in [PR #1](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/1) from branch `docs/hermes-native-agent-design`. No agent has been built, configured or deployed. No profile, HeartBeat plugin, external market access, commercial action, account, payment or background schedule has been enabled.
 
 ## Project intent
 
