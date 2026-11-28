@@ -16,6 +16,18 @@
 | DEC-010 | Primary outcomes: economic agency, continuity between messages, and protected discretionary life | Accepted conceptual direction; operational definitions remain proposed |
 | DEC-011 | Explore ordinary and unconventional opportunities, including coordination and semi-physical work | Accepted search scope; novelty is not independently rewarded; each external capability remains gated |
 | DEC-012 | A clean Hermes profile is the chosen initial context boundary | Accepted operational starting point; not a security sandbox and not authority to share credentials |
+| DEC-013 | Event admission, inference admission and tool/effect admission are distinct gates | Slice A/B contract; controller owns event/inference/tool checks; operator owns policy |
+| DEC-014 | Offline P0 uses manual operator events; no HeartBeat before proven controller admission | Accepted kickoff scope; automatic wake may spend inference before controller unless dispatch path is proven |
+| DEC-015 | Completion requires a durable receipt accepted by deterministic independent verification | Slice A/B contract; a model claim or tool return is not proof |
+| DEC-016 | Recovery reconciles committed state and receipts; unknown intent blocks without automatic resend | Slice A/B contract; stop/pause/expiry/revoke block new admission, while in-flight requests/effects are recorded as uncancellable |
+| DEC-017 | Own-time receives a reserved request/tool allowance before flexible allocation | Proposed measurable policy; statuses are reserved/offered/used/skipped/unavailable; the reservation cannot be reassigned by the agent |
+| DEC-018 | Compare Hermes native session resume with controller/checkpoint before retaining duplicate continuity machinery | Pre-registered study plan; equal events, model, tools, budget and faults; scheduler off to isolate checkpoint effects |
+| DEC-019 | Real request quotas/rollover are measured on the actual provider/transport | ~100 and 98–99 are unverified provider-specific hypotheses; observer hooks/HeartBeat turn limits are not hard caps |
+| DEC-020 | Kickoff Memo v0.3 is external context only | Its linked document was not available for independent inspection; decisions here use the founder-provided kickoff text |
+| DEC-021 | A/B baseline compares native Hermes session resume with controller/checkpoint under matched conditions | Pre-registered offline plan; run native integration baseline only at separately gated Slice C, not via live model in Slice B |
+| DEC-022 | P0 is a manual, stdlib/SQLite offline prototype with model and tool test doubles | Approved local kickoff scope; synthetic data and local fixture effects only, no external network or side effects |
+
+
 
 
 Open decisions for the next design/implementation gate: first review-window duration and own-time floor size; initial model/provider and cost ceiling; plugin release and exact Desktop/gateway behavior; read-only source/tool allowlist; livelihood accounting window and treatment of runtime/founder labor; first reversible value test; always-on runtime needs; observatory and approval UX. Repository remains private and no license decision is changed by this PR. Economic feasibility is unproven; no claim of model subjective experience.

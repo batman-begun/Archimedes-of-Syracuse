@@ -2,11 +2,7 @@
 
 ## Current delivery
 
-The repository is a design record, not a deployed agent. The immediate next
-step after this proposal is founder review of `docs/07_LIVE_AGENT_DESIGN.md`
-and the updated charter, governance and evaluation protocol. No live runtime,
-commercial activity, profile, plugin, account or model schedule is authorized
-by this roadmap.
+The reviewed design remains in [PR #1](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/1). The founder-provided kickoff authorizes a local offline Slice A/B prototype in a separate worktree based on reviewed head `24c04ef55e85f30948c075115ea5af497395d634`; this does not modify or merge PR #1. The active worktree is `kickoff/archimedes-p0`. No live model/profile/plugin, external market access, credentials or real-world effect is authorized.
 
 ## Slices
 
@@ -15,10 +11,12 @@ by this roadmap.
 | 0 | Repository and design records | Founder review of design; no runtime action |
 | A | Operating constitution, capability matrix, economic accounting and protected own-time policy | Resolve open design decisions |
 | B | Small offline controller/desk with synthetic data, deterministic fixtures, opportunity cards, obligations, proposal outbox and audit | Acceptance tests in `docs/04_EXPERIMENT_PROTOCOL.md`; no external network/actions |
-| C | Clean Hermes profile and HeartBeat 2.0 integration | Explicit model, config, plugin release, budget and Desktop behavior review; non-commercial test only |
-| D | Read-only public market reconnaissance through a named source/tool allowlist | Evidence and cost review; no account, outreach or write capability |
-| E | One bounded, reversible, human-approved value test; optionally named human/service coordination for a semi-physical step | Exact-revision approval, counterpart consent, costs/labor, acceptance and revocation checks |
-| F | Review outcomes and selectively expand capabilities | Separate human approval for each capability; no automatic promotion |
+| B | Offline deterministic controller with SQLite, fake clock, test-double cognition and fixture-only tool | Full A/B acceptance suite; no network, credentials, live Hermes, HeartBeat or real effects |
+| C | Clean Hermes profile + selected model/endpoint; operator-triggered/manual inference baseline | Separate founder gate after auth, toolset, request cap, cost and recovery semantics verified |
+| C2 | Optional HeartBeat scheduler experiment | Only if wake admission demonstrably precedes inference; otherwise remain manual |
+| D | Public read-only market reconnaissance | Named source/tool allowlist, safety and cost review |
+| E | Human-approved, bounded external value test; optionally named human/service partner | Exact-revision approval, counterpart consent, labour/cost/safety/acceptance checks |
+| F | Review outcomes and selectively expand capabilities | Separate explicit approval; never automatic promotion |
 
 Slices are intentionally gated. Completing a previous slice does not imply
 approval to execute the next. Keep-warm remains off unless its cost path is
@@ -37,6 +35,17 @@ implicit consequence of using Hermes Desktop.
 - Give Archimedes one clean profile. Do not clone personal memory or sessions.
   A profile isolates Hermes state, not host access or credentials; document
   what is actually shared by the selected provider and machine.
+- Keep inference admission ahead of any model transport and keep tool/effect
+  admission separate. A HeartBeat wake that enters Hermes before the controller
+  is not safe to enable merely because messages are muted or delayed.
+- Use deterministic receipts and a verifier outside the model. A checkpoint
+  or model completion claim is not proof of an external effect.
+- Persist intent before effects; on recovery reconcile durable receipts. An
+  unknown result blocks rather than retrying automatically.
+- Reserve own-time request/tool capacity before assigning flexible work.
+  HeartBeat's own-time cadence alone does not enforce an Archimedes reservation.
+- Compare Hermes native session resume with controller/checkpoint before
+  keeping duplicate continuity logic. Keep scheduler effects out of that arm.
 - Preserve raw evidence separately from model summaries and memory
   projections. Record provenance, uncertainty, actual model/tool usage,
   price/unknown-cost status, interventions and human labor.
@@ -76,13 +85,14 @@ physical action or capability expansion without separate approval.
 
 ## Developer handoff
 
-For the next implementation session, start with `STATE.md`, then read
-`docs/07_LIVE_AGENT_DESIGN.md`, `docs/01_RESEARCH_CHARTER.md`,
-`docs/02_ARCHITECTURE.md`, `docs/03_GOVERNANCE_TREASURY.md` and
-`docs/04_EXPERIMENT_PROTOCOL.md`. First return a concrete Slice A/B plan and
-acceptance test inventory. Do not modify a live Hermes profile or enable
-HeartBeat until the founder approves the exact model, profile setup, plugin
-release, settings and cost boundaries.
+Slice A/B offline prototype is implemented in `archimedes/` with acceptance tests in `tests/`. From the worktree root:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m archimedes demo --db "$HOME/.hermes/cache/scratch/archimedes-demo/runtime.sqlite3" --fixture-dir "$HOME/.hermes/cache/scratch/archimedes-demo/fixtures" --run-id demo-001
+```
+
+The demo uses only deterministic synthetic fixtures; do not treat it as evidence of livelihood, memory quality, or subjective experience. Runtime database and fixture artifacts should remain outside Git. Before Slice C, obtain separate founder approval for the exact profile/auth resolution, model/endpoint, toolset, request/cost budget, HeartBeat release/settings and recovery/stop behavior. Keep wake manual unless pre-inference controller admission is proven.
 
 ## References
 

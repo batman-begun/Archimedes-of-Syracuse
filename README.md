@@ -2,7 +2,7 @@
 
 > Give intelligence room to wonder, not just work to do.
 
-**Live-agent design proposal v0.2 — 2026-11-28.** Status: conceptual objectives accepted; detailed operating design packaged for founder review. Implementation not started. No runtime, profile, plugin, market access, commercial activity, account, payment or autonomous execution is authorized. Project ID: `ARCHIMEDES`.
+**Live-agent design proposal v0.2 — 2026-11-28.** Status: conceptual objectives accepted; local offline Slice A/B prototype implemented in the isolated `kickoff/archimedes-p0` worktree at reviewed head `24c04ef55e85f30948c075115ea5af497395d634`. No live runtime, profile, plugin, market access, commercial activity, account, payment or autonomous execution is authorized. Project ID: `ARCHIMEDES`.
 
 ## Mission
 Archimedes is a persistent AI agent intended to (1) discover and pursue legitimate ways to create value in the economy, (2) continue responsibilities and open loops between human messages, and (3) retain protected discretionary time for reflection, wandering, play and creation. This is a behavioral and operational design, not an assertion of consciousness or intrinsic desire.

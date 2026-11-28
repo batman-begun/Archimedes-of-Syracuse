@@ -1,6 +1,6 @@
 # Archimedes of Syracuse — current handoff
 
-**Status:** Design proposal is packaged for founder review in [PR #1](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/1) from branch `docs/hermes-native-agent-design`. No agent has been built, configured or deployed. No profile, HeartBeat plugin, external market access, commercial action, account, payment or background schedule has been enabled.
+**Status:** Design proposal is packaged for founder review in [PR #1](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/1) from branch `docs/hermes-native-agent-design`. A local offline Slice A/B prototype has been implemented in a separate worktree `kickoff/archimedes-p0` based on reviewed head `24c04ef55e85f30948c075115ea5af497395d634`; PR #1 and the primary checkout are not modified by prototype code. No live model/profile/plugin, external market access, credentials or real-world effect has been used or authorized.
 
 ## Project intent
 
@@ -10,7 +10,7 @@ USD 200 and fixed 20/30/50 allocation were dummy placeholders and are retired. N
 
 ## Next handoff
 
-Start with this file, then read the live-agent design, charter, architecture, governance, protocol and roadmap. The next step is founder review of the design proposal and resolution of Slice A decisions. If approved, prepare a concrete offline Slice A/B plan and deterministic acceptance tests before implementation. Do not create or alter a Hermes profile, enable a plugin, connect credentials, schedule agent activity, access markets, contact counterparts or authorize spending without a separate explicit decision.
+Run `python3 -m unittest discover -s tests -v` from the `kickoff/archimedes-p0` worktree to reproduce the offline A/B acceptance results. Then review the diff and this handoff before deciding whether to retain or revise the prototype. Slice C is a separate founder gate: do not create/alter a Hermes profile, enable HeartBeat, connect credentials, schedule activity, access markets, contact counterparts or authorize spending without explicit approval of the exact setup and limits.
 
 ## Runtime notes
 
@@ -24,4 +24,4 @@ Seven bootstrap Markdown records were retrieved from their Drive originals and c
 
 ## Verification
 
-This PR changes documentation only. No application code exists, and no runtime or experiment has been executed. See [protocol](docs/04_EXPERIMENT_PROTOCOL.md) for proposed acceptance tests. Implementation, review, release and every capability-stage transition require their own human decision.
+`python3 -m unittest discover -s tests -v` passed all 14 offline acceptance tests on the implementation worktree. `python3 -m compileall -q archimedes tests`, CLI help, an isolated three-event CLI demo and `git diff --check` passed. The demo created one verifier-accepted local synthetic artifact, one synthetic opportunity draft and one own-time result; its ledger reports 0 earned/settled cents. No live model/runtime, Hermes profile, HeartBeat, network, credentials, external effects or baseline experiment were exercised. The offline prototype is not evidence of economic viability, improved continuity, memory quality or consciousness. Slice C remains unapproved and must be gated separately.
