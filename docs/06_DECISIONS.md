@@ -1,21 +1,27 @@
 # 06 — Decision register v0.1
 
-Source: founder discussion 2026-11-27; approval: "Oki ngon, agreed" followed by explicit request for docs, OMNI/LUMOS project registration and repo preparation. Scope: conceptual direction and project bootstrap, not operational authority.
+**Decision source:** founder discussion on 2026-11-27 and 2026-11-28. This register preserves direction and scope history; this PR supersedes obsolete numeric placeholders and proposes a live-agent design. Operational limits and execution authority still require explicit approval.
 
 | ID | Decision | Status |
 |---|---|---|
-| DEC-001 | Study discretionary exploration, not task throughput alone | Accepted direction |
-| DEC-002 | Financial sufficiency threshold, stop economic study when met; USD 200 illustrative | Accepted principle; amount and accounting TBD |
-| DEC-003 | Remaining allocation 20% reflection, 30% exploration, 50% creation in sequence | Accepted direction |
-| DEC-004 | One study subject first; specialist workers deferred | Accepted direction |
-| DEC-005 | Human-controlled controller, approvals, financial custody, and stop; no live self-modification | Accepted direction / hard boundary |
-| DEC-006 | External memory, observability, occasional incidental world observations and controls | Accepted direction |
-| DEC-007 | Hermes candidate runtime | Proposed; installation unverified |
-| DEC-008 | Offline mocked POC before limited human-approved research sessions | Proposed technical default |
-| DEC-009 | Private repo `archimedes` and docs-only seed | Proposed; no remote created by this document |
+| DEC-001 | Preserve discretionary exploration rather than measuring task throughput alone | Accepted direction; retained as one of three objectives |
+| DEC-002 | USD 200/month is a dummy value; no income target is configured | Supersedes the earlier illustrative target; accounting convention and any later target remain open |
+| DEC-003 | Fixed 20/30/50 allocation is retired; use a protected own-time floor plus adaptive pool | Proposed design; floor size and review window remain open |
+| DEC-004 | Begin with one Archimedes agent; additional worker agents are deferred | Accepted initial scope; revisit only with evidence and review |
+| DEC-005 | Human-controlled lifecycle, approvals, financial custody and stop; no live self-modification | Accepted hard boundary |
+| DEC-006 | Preserve scoped memory, provenance, useful observations and controls | Accepted direction; implementation details open |
+| DEC-007 | Hermes profile/Desktop is the preferred initial runtime surface; HeartBeat 2.0 is the preferred scheduling candidate | Proposed; pin and verify exact releases/configuration before use |
+| DEC-008 | Start with offline deterministic fixtures, then progress through separately gated capability stages | Proposed implementation order; no live access authorized |
+| DEC-009 | Private repository `Archimedes-of-Syracuse` | Owner-approved repository; existing visibility retained |
+| DEC-010 | Primary outcomes: economic agency, continuity between messages, and protected discretionary life | Accepted conceptual direction; operational definitions remain proposed |
+| DEC-011 | Explore ordinary and unconventional opportunities, including coordination and semi-physical work | Accepted search scope; novelty is not independently rewarded; each external capability remains gated |
+| DEC-012 | A clean Hermes profile is the chosen initial context boundary | Accepted operational starting point; not a security sandbox and not authority to share credentials |
 
-Open decisions: exact study budget, model/version, duration, ledger accounting, source allowlist, repository visibility/license, evaluator protocol and sample size. Economic feasibility is unproven. No claim of model subjective experience. Project ID proposed as `ARCHIMEDES`; register only under verified canonical governance.
+
+Open decisions for the next design/implementation gate: first review-window duration and own-time floor size; initial model/provider and cost ceiling; plugin release and exact Desktop/gateway behavior; read-only source/tool allowlist; livelihood accounting window and treatment of runtime/founder labor; first reversible value test; always-on runtime needs; observatory and approval UX. Repository remains private and no license decision is changed by this PR. Economic feasibility is unproven; no claim of model subjective experience.
 
 ## Naming and repository
 
-The founder approved **Archimedes of Syracuse** and requested this private repository on 2026-11-28. `ARCHIMEDES` remains the historical project ID used to resolve the archived records. The private visibility choice applies to the GitHub bootstrap. License remains open.
+The founder approved **Archimedes of Syracuse** and requested this private repository on 2026-11-28. `ARCHIMEDES` remains the historical project ID used to resolve the archived records. The private visibility choice applies to the GitHub repository. License remains open.
+
+The earlier acceptance of USD 200/month as an illustrative threshold and the fixed 20/30/50 sequence are historical placeholders superseded by DEC-002 and DEC-003. This PR adds no live commercial, profile, plugin, credential or background-runtime authorization.
