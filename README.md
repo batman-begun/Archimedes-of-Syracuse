@@ -2,12 +2,14 @@
 
 > Give intelligence room to wonder, not just work to do.
 
-**Research charter v0.1 — 2026-11-27.** Status: founder-approved conceptual direction; implementation not started; no deployment, commercial activity, or autonomous payment authorization. Proposed project ID: `ARCHIMEDES`.
+**Live-agent design proposal v0.2 — 2026-11-28.** Status: conceptual objectives accepted; detailed operating design packaged for founder review. Implementation not started. No runtime, profile, plugin, market access, commercial activity, account, payment or autonomous execution is authorized. Project ID: `ARCHIMEDES`.
 
 ## Mission
-Study whether bounded, longitudinal AI research sessions with persistent memory, unexpected observations and discretionary exploration lead to durable intellectual interests, unexpected associations and useful creative work. This is a behavioral study, not an assertion of consciousness or intrinsic desire.
+Archimedes is a persistent AI agent intended to (1) discover and pursue legitimate ways to create value in the economy, (2) continue responsibilities and open loops between human messages, and (3) retain protected discretionary time for reflection, wandering, play and creation. This is a behavioral and operational design, not an assertion of consciousness or intrinsic desire.
 
-The founder's monthly financial target (illustrative USD 200) is a sufficiency threshold, not a maximization objective. Economic participation is a separate, human-managed research track; it is not a condition of continued model access. Once the illustrative threshold is met, the remaining discretionary research time is split sequentially 20% reflection, 30% exploration, 50% creation. For the POC the calendar and financial ledger are simulated; research sessions have a fixed, prepaid budget and a hard end date regardless of financial outcome. No obligation to use the entire allocation or produce an artifact.
+The project has no configured income target. The former USD 200 figure was a dummy planning value and is retired. Economic results must distinguish receipts, costs, founder subsidy, human labor, intervention and repeatability. Familiar work is allowed; unusual or semi-physical opportunities may be explored without being privileged merely for novelty. Revenue never grants the agent a right to continue operating.
+
+Fixed 20/30/50 allocation is retired. The proposed policy is a protected own-time floor plus an adaptive pool: committed work is handled first, livelihood work competes for flexible capacity, and at least one bounded own-time block per review window is preserved unless the founder explicitly changes the policy. See [live-agent design](docs/07_LIVE_AGENT_DESIGN.md).
 
 ## Reading order
 1. [Research charter](docs/01_RESEARCH_CHARTER.md)
@@ -16,9 +18,10 @@ The founder's monthly financial target (illustrative USD 200) is a sufficiency t
 4. [Experimental protocol](docs/04_EXPERIMENT_PROTOCOL.md)
 5. [Roadmap and handoff](docs/05_ROADMAP.md)
 6. [Decision register](docs/06_DECISIONS.md)
+7. [Live-agent design proposal](docs/07_LIVE_AGENT_DESIGN.md)
 
 ## Scope
-One logical research subject; Hermes as a candidate runtime, not yet verified for this installation. Controller, data, audit and approvals are separate. Only offline/sandboxed research and simulated financial data in the first slice. No financial accounts, credentials, payment integration, networked agent scheduling, persistent autonomous processes or self-modifying runtime in the initial build. Human operator owns all lifecycle and resource decisions. No background activity or repo creation is implied by this charter.
+One logical agent; Hermes is the candidate runtime and HeartBeat 2.0 is the preferred scheduling candidate, both requiring implementation-time verification. The initial slices remain offline and read-only. Later external activity, if approved, proceeds through a staged capability envelope: public reconnaissance, exact-revision human approval, narrow delegated actions, and named human/service partners for semi-physical work. A clean Hermes profile is the chosen initial context boundary, not a security sandbox. Human authority over lifecycle, credentials, spending, approvals, revocation and stop is unconditional. No live activity is authorized by this document.
 
 ## Current handoff
 

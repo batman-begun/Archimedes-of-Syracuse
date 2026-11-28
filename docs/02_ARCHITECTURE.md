@@ -4,33 +4,51 @@ Status: proposed. Candidate runtime: Hermes, with a mock adapter first. Installa
 
 ```mermaid
 flowchart TD
-  H[Human operator] --> C[External study controller]
-  C --> S[Bounded research session]
-  S --> M[Model adapter / Hermes candidate]
-  S --> R[Scoped memory and approved observation corpus]
-  S --> P[Draft proposal outbox]
-  C --> A[Independent audit and study metrics]
-  H --> P
-  T[Human-maintained simulated ledger] --> C
+  H[Human operator] --> D[Hermes Desktop / control surface]
+  D --> P[Clean Archimedes profile]
+  P --> HB[HeartBeat 2.0 wakes, roles and own time]
+  HB --> S[Bounded agent turn]
+  S --> M[Scoped memory projection]
+  S --> O[Read-only observations and market inputs]
+  S --> L[Opportunity / obligation / own-time desk]
+  L --> Q[Draft proposal or approved next step]
+  Q --> A[Human approval and capability gate]
+  A --> X[External action or named human/service partner]
+  X --> T[Settled economic record]
+  C[Archimedes controller and ledger] --> HB
+  C --> A
+  C --> T
+  C --> V[Append-only observatory]
+  S --> V
+  X --> V
+  H --> C
 ```
 
 ## Components and boundaries
 | Component | Responsibility | Authority |
 |---|---|---|
-| Study controller | Own phase and allocation, enforce session bounds, pause/end study | Human-managed, separate from model |
-| Runtime adapter | Run a single bounded session against a fixed model or test double | No admin access or credentials exposed to model |
-| Memory store | Scope episodic, semantic, reflective, prospective, autobiographical records | Project data only; original evidence immutable |
-| Observation corpus | Licensed/public or consented snapshots; optional random sampling | Read only; no external command execution |
-| Proposal outbox | Capture optional ideas, proposed changes, intended effects and evidence | Draft only, no automatic application |
-| Observatory | Record study condition, observable actions, model/version, inputs/outputs, budget, errors | Append-only, operator-controlled |
-| Treasury record | Human-supplied simulated income/expense records | Read only to study subject; no bank/wallet access |
-| Worker interface | Possible later experiment on delegation | Deferred; no agent spawning in POC |
+| Clean Hermes profile | Separate memory, sessions, plugin data and configuration | Context boundary; not a security sandbox |
+| HeartBeat 2.0 | Durable wakes, roles, watchers and own-time turns | Scheduling only; no economic or approval authority |
+| Agent desk | Track obligations, opportunities, protected own-time block and next actions | Subject may choose within granted capability envelope |
+| Study/operating controller | Own review window, budgets, stage, pause/end and revocation | Human-managed and separate from subject |
+| Runtime adapter | Run bounded turns against a fixed model or test double | No admin access or unrestricted credentials |
+| Memory store | Scope episodic, semantic, reflective, prospective and autobiographical projections | Project data only; original evidence immutable |
+| Market/observation layer | Provide approved public inputs and record source provenance | Read-only until a separate capability is granted |
+| Proposal outbox | Capture offers, plans, intended effects, cost, risks and evidence | Draft by default; exact revision approval required |
+| Capability gate | Enforce stage-specific permissions and spend/rate limits | Human-owned; fail closed and revocable |
+| Treasury/settlement record | Record receipts, costs, labor, subsidy and settlement evidence | Human-confirmed; no wallet or payment authority by default |
+| Observatory | Record conditions, actions, model/version, inputs/outputs, budget, errors and interventions | Append-only, operator-controlled |
+| Worker/physical interface | Later coordination with named human or service partners | Deferred; consent, labor and acceptance checks required |
 
-## Heartbeat distinction
-System heartbeat is conventional operator-side health observation only (availability, last session status, resource usage); it does not call a model or initiate/restart agent work. Study sessions are separately authorized, bounded runs. Wall-clock passage is not continuous cognition. A paused or stopped study stays stopped; resume requires the operator. The offline POC uses a manually advanced study clock. No indefinite loops, self-restart, auto-scaling or resource provisioning.
+## Continuity and heartbeat
+HeartBeat 2.0 is the preferred scheduler candidate for the clean profile. Its roles, wakes, watchers and own-time turns provide a mechanism for the agent to continue work between human messages; they do not prove continuous cognition or guarantee that the host remains available. A wake is a real model turn with cost and context, not a free clock tick.
+
+The Desktop app is a primary observation and approval surface. If it is closed, a Desktop wake may wait; machine sleep, provider outage, network loss, quota exhaustion and gateway failure remain possible. An always-on deployment is a separate runtime decision. Keep-warm is off by default.
+
+The controller remains outside the subject. It owns review windows, capability stage, economic accounting, budget, pause/end and revocation. The agent may tighten its own limits but never widen the operator's limits. Protected own time is a policy floor, not a reward that depends on revenue. HeartBeat's `own_time_hours` supplies a recurring cadence; it does not implement a protected-floor allocation policy. Archimedes must account for the floor in bounded turns/tool usage through the external controller, and should not pretend the plugin itself enforces that policy.
 
 ## Data and integrity
-Use synthetic fixtures with a small local database or flat files initially (implementation selection TBD). Separate source observations, model-produced summaries, operator decisions and audit records. Store timestamps, source IDs, model/version, condition, session ID, provenance and uncertainty. Never let model-produced text masquerade as policy, authorization or verified external fact. Scope retrieval and redact secrets. Treat all observation content as untrusted data. Model-visible memory is a projection, not the authoritative audit log.
+Use synthetic fixtures with a small local database or flat files initially (implementation selection TBD). Separate source observations, model-produced summaries, operator decisions, proposals, approvals, external actions, settlement evidence and audit records. Store timestamps, source IDs, model/version, capability stage, condition, session ID, provenance, uncertainty, cost and intervention. Never let model-produced text masquerade as policy, authorization, settled income or verified external fact. Model-visible memory is a projection, not the authoritative audit log. Scope retrieval and redact secrets. Treat all observation content as untrusted data.
 
 ## Failure behavior
-On budget exhaustion, invalid configuration, interrupted session, uncertain approval, source integrity failure or operator stop: fail closed, record status, do not issue more model calls. Changes to study configuration, permissions, execution limits, audit or controller require explicit operator review; proposed improvements remain inert until separately approved and implemented by a human-authorized developer. Recovery is operator-driven, with no automatic relaunch.
+On budget exhaustion, invalid configuration, interrupted session, uncertain approval, source integrity failure, provider failure, duplicate wake, settlement uncertainty or operator stop: fail closed, record status, and do not issue more external actions. A replay may resume only after operator review. Changes to study configuration, permissions, execution limits, audit or controller require explicit operator review; proposed improvements remain inert until separately approved and implemented by a human-authorized developer. Recovery is operator-driven, with no automatic relaunch or capability promotion.
