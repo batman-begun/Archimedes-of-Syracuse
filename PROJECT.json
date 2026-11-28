@@ -1,0 +1,26 @@
+{
+  "schema": "upr/1",
+  "project_id": "archimedes",
+  "title": "Archimedes of Syracuse",
+  "profiles": [
+    "software",
+    "science"
+  ],
+  "tier": "standard",
+  "lifecycle": "active",
+  "visibility": "private",
+  "roles": {
+    "intent": "docs/01_RESEARCH_CHARTER.md",
+    "context": "STATE.md",
+    "knowledge": "docs/02_ARCHITECTURE.md",
+    "constraints": "docs/03_GOVERNANCE_TREASURY.md",
+    "state": "STATE.md",
+    "artifacts": "STATE.md",
+    "verification": "docs/04_EXPERIMENT_PROTOCOL.md",
+    "evolution": "docs/06_DECISIONS.md"
+  },
+  "software": {
+    "controls": "STATE.md",
+    "verification": "STATE.md"
+  }
+}
