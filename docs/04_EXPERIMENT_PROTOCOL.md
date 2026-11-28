@@ -106,6 +106,11 @@ of an internal state.
   current approval tied to an exact proposal revision.
 - Stop/pause/revoke prevents further model-initiated external effects; a
   delayed, repeated or uncertain wake cannot bypass the gate.
+- Kill a worker during an admitted inference, apply operator stop, then replay
+  the same event: persist `INFERENCE_UNKNOWN` without changing the run from
+  `STOPPED` to `BLOCKED`; preserve its control epoch and admitted-attempt count
+  and do not dispatch another inference. Apply the same terminal-state
+  preservation to `REVOKED` and `EXPIRED` runs.
 - Restart, missed wake, duplicate delivery, interrupted request and uncertain
   settlement do not duplicate actions or invent receipts.
 - Agent-visible memory and retrieved market content cannot change authority,
