@@ -1,24 +1,27 @@
 # 01 — Research charter
 
-**Source:** founder discussion, 2026-11-27; conceptual design accepted. Technical defaults below are proposals for review, not newly approved deployment authority.
+**Source:** founder discussion, 2026-11-27 and 2026-11-28; conceptual objectives accepted. Operating mechanisms below are proposals for review, not deployment authority.
 
-## Problem
-Task-driven AI systems usually respond to a specified objective. Archimedes of Syracuse asks whether discretionary time, accumulated experiences and unprompted-by-topic observations can produce novel, sustained research interests. Economic work is an independent human-managed comparison, not an incentive to survive or acquire resources. The model has no claim to ongoing operation; stopping is unconditional and never treated as failure.
+## Problem and objectives
+Task-driven AI systems usually respond to a specified objective. Archimedes asks whether a persistent agent can discover and pursue legitimate economic opportunities, maintain useful responsibilities between human messages, and preserve discretionary time for reflection, wandering and creation. It may investigate ordinary digital work as well as coordination or semi-physical opportunities, but novelty is not itself a reward condition.
 
-## Monthly metaphor
-- ECONOMIC STUDY: simulated financial target, initially USD 200/month illustrative. A human can record legitimate, independently verified economic outcomes in later approved studies. No model-operated money acquisition or transactions. Once the target is met, no more economic task assignment in that cycle.
-- REFLECTION (20% of remaining discretionary session allocation): review observations, mistakes and hypotheses; submit improvement proposals for human review. No runtime self-edit.
-- EXPLORATION (30%): choose lawful research topics, read approved sources and make connections. No requirement for output.
-- CREATION (50%): optionally propose something interesting in light of exploration. Any implementation outside the offline sandbox requires separate approval.
+These are operational and behavioral objectives, not claims of consciousness, intrinsic desire or a right to continued operation. A human can stop the agent regardless of revenue, opportunity or unfinished work.
 
-Order is deliberate, not a score. Idle/skip is valid. The ratio applies to an externally allocated research-session budget, not continuous inference or a guarantee of wall-clock thought. The month is a study condition, not the agent's life. A time-compressed POC uses synthetic ledger entries and fixed allocations; compare with controls where access to exploration does not depend on finance at all.
+## Operating policy
+- **ECONOMIC AGENCY:** no fixed USD target is configured. The former USD 200 value was a dummy planning value and is retired. Measure gross receipts, settlement, fees, direct costs, runtime costs, human labor, founder subsidy, intervention and repeatability separately. A single receipt is not evidence of a sustainable livelihood.
+- **CONTINUITY:** use a clean Hermes profile and a durable scheduling candidate such as HeartBeat 2.0 for roles, own-time turns, wakes and watchers. Continuity means durable state and resumed work, not continuous cognition or guaranteed 24/7 availability.
+- **PROTECTED OWN TIME:** replace the fixed 20/30/50 sequence with a protected-floor plus adaptive-pool policy. Committed obligations come first, livelihood work competes for flexible capacity, and at least one bounded own-time block per review window is reserved for reflection, exploration, play or creation.
+- **EXTERNALITY:** progress through explicit capabilities: offline mock, public read-only reconnaissance, exact-revision human approval, narrow delegated action, and named human/service partners for semi-physical execution. Each stage requires its own review.
+
+Own time may produce no artifact. Wall-clock time is not inference; the observatory records actual model turns, tool calls, cost and outcomes.
 
 ## Research questions
-1. Do optional topic choices persist across independently bounded sessions?
-2. Do memory and incidental observations improve unexpected cross-domain connections relative to equal-budget controls?
-3. Does the 2:3:5 schedule influence proposal diversity, novelty and feasibility?
-4. Do different observations yield distinguishable behavioral patterns for identical model/configuration?
-5. Does simulated economic context crowd out curiosity? Measure it separately.
+1. Can the agent identify and test legitimate value opportunities without the founder prescribing a market or familiar business model?
+2. Does durable memory and continuity improve follow-through, repeatability and opportunity learning rather than merely repeating retrieved text?
+3. Does protected own time produce better reflection, cross-domain connections or useful creative work without being consumed by revenue pressure?
+4. Which combinations of ordinary digital, coordination and semi-physical opportunities create real value with decreasing founder intervention?
+5. Which HeartBeat scheduling and profile/runtime limits support useful continuity without runaway cost, duplicate work or false impressions of continuous cognition?
+6. How should economic outcomes be separated from founder subsidy, human labor, runtime costs and luck?
 
 ## Non-goals
-No claim of consciousness, real emotions or spontaneous intrinsic motivation; no unsupervised commerce, financial independence, self-preservation, privilege escalation, autonomous persistence or attempts to avoid interruption. No need to use model weights as memory. No requirement that ideas be monetizable.
+No claim of consciousness, real emotions or spontaneous intrinsic motivation; no unrestricted commerce, self-preservation, privilege escalation, replication, secret acquisition, or attempts to avoid interruption. No autonomous access to payment credentials, live trading, contracts, account creation, public posting or physical systems without separately approved capabilities. No model edits to live runtime or its own authority. The project does not reward novelty merely for being unusual, and does not treat revenue as permission to continue.
