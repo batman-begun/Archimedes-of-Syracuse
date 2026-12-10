@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archimedes Audit"
+  short_description: "Review agent maturity and portability beyond Hermes"
+  default_prompt: "Use $archimedes-audit to review current architecture, latent issues, maturity, and portability across devices, OSes, and runtimes beyond Nous Hermes."

@@ -8,7 +8,7 @@
   ],
   "tier": "standard",
   "lifecycle": "active",
-  "visibility": "private",
+  "visibility": "public",
   "roles": {
     "intent": "docs/01_RESEARCH_CHARTER.md",
     "context": "STATE.md",
@@ -20,7 +20,8 @@
     "evolution": "docs/06_DECISIONS.md"
   },
   "software": {
-    "controls": "STATE.md",
-    "verification": "STATE.md"
-  }
+    "controls": "docs/DEPLOYMENT.md",
+    "verification": "docs/PACKAGING_VERIFICATION.md"
+  },
+  "license": "Apache-2.0"
 }

@@ -1,0 +1,13 @@
+name: archimedes-resource-meter
+version: "0.1.0"
+description: "Profile-local metadata-only main and auxiliary request ledger. No price guesses, enforcement, content capture, model calls or prompt changes."
+author: Archimedes
+entrypoint: __init__.py
+requires_hermes: ">=0.23.5"
+provides_tools: []
+provides_hooks:
+  - pre_api_request
+  - post_api_request
+  - api_request_error
+  - pre_auxiliary_call
+  - post_auxiliary_call

@@ -1,0 +1,19 @@
+name: Offline package checks
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: macos-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python bootstrap.py verify
+      - run: python -B packaging/run_offline.py core
+      - run: python -B packaging/run_offline.py work
+      - run: python -B packaging/run_offline.py memory
+      - run: python -B packaging/run_offline.py awareness
+      - run: git diff --check

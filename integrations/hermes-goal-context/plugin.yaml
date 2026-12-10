@@ -1,0 +1,6 @@
+name: archimedes-goal-context
+version: 0.3.0
+description: Profile-scoped canonical G1 G2 G3 orientation and portable goal handoffs
+provides_tools: []
+provides_hooks: []
+capabilities: []

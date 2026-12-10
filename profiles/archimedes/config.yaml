@@ -1,0 +1,42 @@
+{
+  "auth": {
+    "adopt_external_logins": false
+  },
+  "plugins": {
+    "enabled": [
+      "archimedes-goal-context",
+      "archimedes-resource-meter"
+    ],
+    "disabled": [
+      "heartbeat2",
+      "weixin",
+      "qqbot"
+    ],
+    "auto_apply": false,
+    "auto_update_check_hours": 0,
+    "entries": {
+      "archimedes-goal-context": {
+        "enabled": true
+      },
+      "archimedes-resource-meter": {
+        "enabled": true
+      },
+      "heartbeat2": {
+        "enabled": false,
+        "agent_can_create": "no",
+        "own_time_hours": 0
+      }
+    }
+  },
+  "auxiliary": {
+    "background_review": {
+      "enabled": false
+    }
+  },
+  "curator": {
+    "enabled": false
+  },
+  "skills": {
+    "write_approval": true
+  }
+}

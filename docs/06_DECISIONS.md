@@ -25,3 +25,12 @@ Open decisions for the next design/implementation gate: first review-window dura
 The founder approved **Archimedes of Syracuse** and requested this private repository on 2026-11-28. `ARCHIMEDES` remains the historical project ID used to resolve the archived records. The private visibility choice applies to the GitHub repository. License remains open.
 
 The earlier acceptance of USD 200/month as an illustrative threshold and the fixed 20/30/50 sequence are historical placeholders superseded by DEC-002 and DEC-003. This PR adds no live commercial, profile, plugin, credential or background-runtime authorization.
+
+## Clean distribution preparation — 2026-12-10
+
+- DEC-013: The owner requested implementation of the clean distribution described in the consolidation discussion: retain reusable goals/tasks/jobs/tools/harness/skills/memory mechanisms and their Hermes dependency; exclude instance task/job data, sessions, logs, credentials and grants. Local packaging and offline checks are authorized. This does not activate or alter the running instance.
+- DEC-014: Repository visibility is public, matching the existing GitHub repository and the owner's explicit confirmation. This supersedes the earlier private-repository metadata for the public distribution; private audit and instance evidence remain outside Git.
+- DEC-015: The owner selected **Apache-2.0** for Archimedes-owned code. Existing third-party and skill notices retain their original scope; Hermes is MIT and HeartBeat is Apache-2.0.
+- DEC-016: The release candidate is a clean template/mechanism distribution. Fresh-device viability, model startup, connector execution, cross-OS behavior and non-Hermes runtime equivalence remain NOT_RUN. Preparing this candidate is not a GitHub push, merge or live release grant.
+
+Prior entries remain the record of their original dates/scopes. The new templates do not modify live goal authority or import historical grants.

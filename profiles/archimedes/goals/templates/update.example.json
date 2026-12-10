@@ -1,0 +1,11 @@
+{
+  "status": "needs_review",
+  "checkpoint": "Replace with the observed result",
+  "next_action": "Parent independently verifies the artifact",
+  "evidence": [
+    "Replace with an actual evidence path; not proof merely by naming it"
+  ],
+  "uncertainties": [
+    "Retain unresolved earlier uncertainty"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "replace-with-safe-package-id",
+  "goal_id": 2,
+  "kind": "task",
+  "parent_id": "replace-with-active-project-or-subgoal-id",
+  "title": "TEMPLATE ONLY: one bounded, verifiable outcome",
+  "owner": "archimedes",
+  "authority": "Replace with the exact current task-specific grant. This template grants no permission.",
+  "budget": "unspecified",
+  "checkpoint": "Inputs: Replace with source paths, versions, or an explicit none\nDeliverable: Replace with one useful output\nWrite scope: Replace with allowed paths/effects\nDependencies: none (or comma-separated completed task record IDs)",
+  "next_action": "Replace with one concrete authorized action; do not execute this template.",
+  "acceptance": [
+    "Replace with observable checks that can be independently inspected."
+  ],
+  "evidence": [],
+  "artifacts": [],
+  "uncertainties": [
+    "Replace with material unknowns, or an explicit none."
+  ],
+  "status": "proposed"
+}

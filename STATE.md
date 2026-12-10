@@ -1,5 +1,19 @@
 # Archimedes of Syracuse — current handoff
 
+**Current frontier — 2026-12-10: clean distribution 0.1.0 prepared locally.** Branch `build/clean-distribution`, base `origin/main@eb69224f88ceefa915d0a9cfab247187832475a0`. Owner authorized implementation/offline packaging, confirmed public visibility and selected Apache-2.0. See [verification](docs/PACKAGING_VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [capability map](docs/CAPABILITY_MAP.md) and [source manifest](packaging/MANIFEST.json).
+
+The source package includes reusable goal/task/job/tool/harness/memory/skill mechanisms and a clean profile, with pinned Hermes and HeartBeat dependencies. It excludes specific work, buyer/session/history/log/credential/grant/schedule state. Prior dirty/untracked device audit/brief/handoff artifacts were preserved outside Git before moving to the upstream baseline; only public distribution records are carried here. Earlier committed decisions are retained below and in docs/06_DECISIONS.md.
+
+Fresh checks: 288 main offline tests, 31 work-store tests, 25 behavioral-memory tests and 3 in-memory awareness-protocol tests PASS. Complete scratch reconstruction from freshly fetched dependency commits produced 478 files and all 54 selected skills; install/doctor/update/rollback PASS, preserving synthetic user data/config. The manifest pins 190 authored payload files. Public candidate checks include relative paths, regular files, package/source hashes, profile links, syntax, retained license notices and absence of instance data. These are same-host offline results; clean-device viability, receiving-runtime model/child delivery, cross-OS, alternate runtime and measured efficacy remain NOT_RUN/UNKNOWN as specified in the verification record.
+
+No live profile/core/config change, model/connector/message, runtime activation, schedule/restart, GitHub push, merge or release occurred. Detailed pre-change archive and command evidence are owner-private under the local Archimedes packaging evidence root; no private absolute paths or raw evidence are installed or published.
+
+**Next step:** review/push the local source candidate with its offline-verification limits. A separately bounded clean-device startup/workflow study is the next operational acceptance step; source publication does not commission that runtime study.
+
+## Historical repository handoff — retained from the upstream design proposal
+
+The following dated proposal snapshot is historical; its documentation-only status does not describe the new source candidate above, and it does not grant runtime execution.
+
 **Status:** Design proposal is packaged for founder review in [PR #1](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/1) from branch `docs/hermes-native-agent-design`. No agent has been built, configured or deployed. No profile, HeartBeat plugin, external market access, commercial action, account, payment or background schedule has been enabled.
 
 ## Project intent

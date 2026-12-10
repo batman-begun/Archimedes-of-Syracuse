@@ -1,0 +1,12 @@
+interface:
+  display_name: universal project repository
+  short_description: Structure, verify and showcase durable projects
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
