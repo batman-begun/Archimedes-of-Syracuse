@@ -1,0 +1,1417 @@
+{
+  "schema_version": 1,
+  "source_roots": {
+    "integration": {
+      "revision": "611798f889e173bfa07747cd89a637a06dd4e946",
+      "uncommitted_bytes_pinned_per_file": true
+    },
+    "profile": {
+      "kind": "selected regular-file snapshot",
+      "private_state_excluded": true
+    }
+  },
+  "files": [
+    {
+      "file": "archimedes/controller.py",
+      "origin": "integration/archimedes/controller.py",
+      "source_sha256": "428952a62d24896dacfb7a6e203cbf0ca570fee7ae56840ef2d81fb55fa88315",
+      "packaging_changes": false,
+      "packaged_sha256": "428952a62d24896dacfb7a6e203cbf0ca570fee7ae56840ef2d81fb55fa88315"
+    },
+    {
+      "file": "archimedes/__init__.py",
+      "origin": "integration/archimedes/__init__.py",
+      "source_sha256": "d18ccaa6d9a2aafd4d9fe3105ef0b03dc8755588770de57da198c9598668b4a8",
+      "packaging_changes": false,
+      "packaged_sha256": "d18ccaa6d9a2aafd4d9fe3105ef0b03dc8755588770de57da198c9598668b4a8"
+    },
+    {
+      "file": "archimedes/model.py",
+      "origin": "integration/archimedes/model.py",
+      "source_sha256": "f91b828620fd2a46a02d1db6393fe7d7e60c00fab10908c9c1dcbca6d892dbd8",
+      "packaging_changes": false,
+      "packaged_sha256": "f91b828620fd2a46a02d1db6393fe7d7e60c00fab10908c9c1dcbca6d892dbd8"
+    },
+    {
+      "file": "archimedes/cli.py",
+      "origin": "integration/archimedes/cli.py",
+      "source_sha256": "61b2efebff74ede95cea4ae6550f4c49f2c3bbf4963cdd2054f5f525b3e5b8d5",
+      "packaging_changes": false,
+      "packaged_sha256": "61b2efebff74ede95cea4ae6550f4c49f2c3bbf4963cdd2054f5f525b3e5b8d5"
+    },
+    {
+      "file": "archimedes/tool.py",
+      "origin": "integration/archimedes/tool.py",
+      "source_sha256": "77cd9f8a4f96bbbed1d259db8b77744de09eaa0ccc9c14accfa2c0143f5e0172",
+      "packaging_changes": false,
+      "packaged_sha256": "77cd9f8a4f96bbbed1d259db8b77744de09eaa0ccc9c14accfa2c0143f5e0172"
+    },
+    {
+      "file": "archimedes/__main__.py",
+      "origin": "integration/archimedes/__main__.py",
+      "source_sha256": "fe9af4cc7cd0f06a6909ec857654f0426dbb71d706e128689eaea32f125112c0",
+      "packaging_changes": false,
+      "packaged_sha256": "fe9af4cc7cd0f06a6909ec857654f0426dbb71d706e128689eaea32f125112c0"
+    },
+    {
+      "file": "archimedes/verifier.py",
+      "origin": "integration/archimedes/verifier.py",
+      "source_sha256": "c68aa06fdc476717bd7659df4a078de0e01eb5b17c932e5a442878269c7a93c6",
+      "packaging_changes": false,
+      "packaged_sha256": "c68aa06fdc476717bd7659df4a078de0e01eb5b17c932e5a442878269c7a93c6"
+    },
+    {
+      "file": "tools/deal_desk/dispatcher.py",
+      "origin": "integration/tools/deal_desk/dispatcher.py",
+      "source_sha256": "bcdcdc7b3cde6b717ac4c7d2b39ddd9bea6713aba20bbcd2fc29041ffa6b958d",
+      "packaging_changes": false,
+      "packaged_sha256": "bcdcdc7b3cde6b717ac4c7d2b39ddd9bea6713aba20bbcd2fc29041ffa6b958d"
+    },
+    {
+      "file": "tools/deal_desk/store.py",
+      "origin": "integration/tools/deal_desk/store.py",
+      "source_sha256": "886ba50cc545d9a6be1cc1828f395d86fc631e79d117ecd104cf7b881d01f3cb",
+      "packaging_changes": false,
+      "packaged_sha256": "886ba50cc545d9a6be1cc1828f395d86fc631e79d117ecd104cf7b881d01f3cb"
+    },
+    {
+      "file": "tools/deal_desk/colony_adapter.py",
+      "origin": "integration/tools/deal_desk/colony_adapter.py",
+      "source_sha256": "9d9be86418aa617d42bc83f3564c6c6eec06cd88c06a1fd610daf27c9b38fd80",
+      "packaging_changes": true,
+      "packaged_sha256": "7b1c90f5aa7d191baa82428e16bde2a2c32970f7984b21f4649cb2c40c5d867f"
+    },
+    {
+      "file": "tools/deal_desk/monitor.py",
+      "origin": "integration/tools/deal_desk/monitor.py",
+      "source_sha256": "a803e29ab5936b80fec152d100a2466a1f550f710e016a2b41f342c14447b21c",
+      "packaging_changes": false,
+      "packaged_sha256": "a803e29ab5936b80fec152d100a2466a1f550f710e016a2b41f342c14447b21c"
+    },
+    {
+      "file": "tools/deal_desk/importer.py",
+      "origin": "integration/tools/deal_desk/importer.py",
+      "source_sha256": "4b9c996264f45e114840753179f925c34307c4193a7d7988966ea0d798920b2c",
+      "packaging_changes": true,
+      "packaged_sha256": "008d74990639386dcc1a97bf65bfab71ee3f388db646251b44dfabe8f4835c1b"
+    },
+    {
+      "file": "tools/deal_desk/health.py",
+      "origin": "integration/tools/deal_desk/health.py",
+      "source_sha256": "fdd859bb11d9ee7fda7303a784674ab7e7cba008039d434514218108361b1d02",
+      "packaging_changes": true,
+      "packaged_sha256": "b868dc808f74e74f0f78e4c5debd64f861ccd3acf7d611a5f248445c34007248"
+    },
+    {
+      "file": "tools/deal_desk/canary.py",
+      "origin": "integration/tools/deal_desk/canary.py",
+      "source_sha256": "603c532f4f0194e60e4c10e0f2dfe4edb9619f2b9aea285287856e0e62cb17e9",
+      "packaging_changes": false,
+      "packaged_sha256": "603c532f4f0194e60e4c10e0f2dfe4edb9619f2b9aea285287856e0e62cb17e9"
+    },
+    {
+      "file": "tools/deal_desk/__init__.py",
+      "origin": "integration/tools/deal_desk/__init__.py",
+      "source_sha256": "5865c68cd3513f3c6f6a490d1055f3d0ac0a04ddf0e489f9534d4840e8a05cb9",
+      "packaging_changes": false,
+      "packaged_sha256": "5865c68cd3513f3c6f6a490d1055f3d0ac0a04ddf0e489f9534d4840e8a05cb9"
+    },
+    {
+      "file": "tools/deal_desk/runtime.py",
+      "origin": "integration/tools/deal_desk/runtime.py",
+      "source_sha256": "78d9dcfebc2ab465d2bb27d616c45b6c018d8c460ff271651ab25b604be40e41",
+      "packaging_changes": true,
+      "packaged_sha256": "11803480991f86498242e713099ddbebab9e58dbef44be28e3f1858ed5dd0863"
+    },
+    {
+      "file": "tools/deal_desk/continuation.py",
+      "origin": "integration/tools/deal_desk/continuation.py",
+      "source_sha256": "7e103613d6359d1afc8217f0193a29d16c25a4f67ca12b9e6e20430f5d9b7c85",
+      "packaging_changes": false,
+      "packaged_sha256": "7e103613d6359d1afc8217f0193a29d16c25a4f67ca12b9e6e20430f5d9b7c85"
+    },
+    {
+      "file": "tools/deal_desk/outbound.py",
+      "origin": "integration/tools/deal_desk/outbound.py",
+      "source_sha256": "920175317b7a980b460dc80a1f4eb928b21a0f47d0b4aa2a4f150411a05ef675",
+      "packaging_changes": true,
+      "packaged_sha256": "f128c6da6cf6cac4fdde13b43a954ecd9adb7df0ed5b99ee1cafe66abe619885"
+    },
+    {
+      "file": "tools/deal_desk/followup.py",
+      "origin": "integration/tools/deal_desk/followup.py",
+      "source_sha256": "c631d1bee7e5a8deb2253f35b5fd6e4160220669748623fece45391e01403184",
+      "packaging_changes": true,
+      "packaged_sha256": "9436bb6f5da04e67a6a15c7db4bdef117a6f0384a611090c9262e314e8fd4183"
+    },
+    {
+      "file": "tools/deal_desk/cli.py",
+      "origin": "integration/tools/deal_desk/cli.py",
+      "source_sha256": "b36671bf1cc8a645c2ee1e3b8423269970790ffd8dacf518a52fb4e3440dd5e0",
+      "packaging_changes": true,
+      "packaged_sha256": "c1d725f6062d0733bc91c945a12d38f9351d7af3c18436b4f700cd98441ee7f3"
+    },
+    {
+      "file": "tools/deal_desk/scheduled.py",
+      "origin": "integration/tools/deal_desk/scheduled.py",
+      "source_sha256": "d4cb171dc709fdd01c8140ccfbda917cd5165157884e4113f456620e7d2aff0f",
+      "packaging_changes": false,
+      "packaged_sha256": "d4cb171dc709fdd01c8140ccfbda917cd5165157884e4113f456620e7d2aff0f"
+    },
+    {
+      "file": "tools/deal_desk/gmail_adapter.py",
+      "origin": "integration/tools/deal_desk/gmail_adapter.py",
+      "source_sha256": "746e8234682d3f1724527071431dbdc7511122728ccc5344848c532312dae684",
+      "packaging_changes": true,
+      "packaged_sha256": "b06de705485f5587283c3f04cb361112045c06916916785b1b63ead1a524fec8"
+    },
+    {
+      "file": "tools/deal_desk/launcher.py",
+      "origin": "integration/tools/deal_desk/launcher.py",
+      "source_sha256": "e50593a8f3906de0ef3e98839ab8b0302d6ce68529f5cbdbc6c005c7e6fdd856",
+      "packaging_changes": false,
+      "packaged_sha256": "e50593a8f3906de0ef3e98839ab8b0302d6ce68529f5cbdbc6c005c7e6fdd856"
+    },
+    {
+      "file": "tools/deal_desk/channels.py",
+      "origin": "integration/tools/deal_desk/channels.py",
+      "source_sha256": "5317d916de58fcdfbf481d7c4509d79a0efa264f5a4ad21c3ab0b9a11f63b6d7",
+      "packaging_changes": false,
+      "packaged_sha256": "5317d916de58fcdfbf481d7c4509d79a0efa264f5a4ad21c3ab0b9a11f63b6d7"
+    },
+    {
+      "file": "tools/deal_desk/production.py",
+      "origin": "integration/tools/deal_desk/production.py",
+      "source_sha256": "410607867c1f3529322bd7909b4fcda358ad271ebfd6a3f8805aff6c43a0f6af",
+      "packaging_changes": true,
+      "packaged_sha256": "2290ae2c2004d968d8d357e23dc74f1670b094c0999b19ff9d6b3354e2c8cba9"
+    },
+    {
+      "file": "tests/test_deal_desk_scheduled.py",
+      "origin": "integration/tests/test_deal_desk_scheduled.py",
+      "source_sha256": "9d1daf7596d38a68f5df3e9c197ef9ada46ee49f6e6c56c107a1e87ac3188c37",
+      "packaging_changes": true,
+      "packaged_sha256": "6beefd29fa191ac0e5f2ff48384c57b677eb891f367bc54a86d54c915cb4f26c"
+    },
+    {
+      "file": "tests/test_deal_desk_followup_integration.py",
+      "origin": "integration/tests/test_deal_desk_followup_integration.py",
+      "source_sha256": "62b7d882ac892ea55d349010cfa3e99f2629716c410736dc3961f071e7e2065e",
+      "packaging_changes": false,
+      "packaged_sha256": "62b7d882ac892ea55d349010cfa3e99f2629716c410736dc3961f071e7e2065e"
+    },
+    {
+      "file": "tests/test_deal_desk_production.py",
+      "origin": "integration/tests/test_deal_desk_production.py",
+      "source_sha256": "f0289fc420431a5a4f5c72b6466154eb4141d542f480bc3bf636b7913efb72f7",
+      "packaging_changes": true,
+      "packaged_sha256": "d086769b6f95b0f2136576005e602245d05ae71700be513d066fc32f9820e196"
+    },
+    {
+      "file": "tests/test_deal_desk_continuation.py",
+      "origin": "integration/tests/test_deal_desk_continuation.py",
+      "source_sha256": "c10785af9d3d085937c3eac26adaff3d329c608ab81ad9bea9209fc21da58549",
+      "packaging_changes": true,
+      "packaged_sha256": "ef2c00a193d845465a3222a85c01b3cad70fa67f7f8f2e9d538953c84bd79889"
+    },
+    {
+      "file": "tests/test_deal_desk_core.py",
+      "origin": "integration/tests/test_deal_desk_core.py",
+      "source_sha256": "b07cca79a038d2360c44b290d47c9c8768cee26e8516ce9c90f7d42a44ded401",
+      "packaging_changes": true,
+      "packaged_sha256": "be03cc9b57a9277fa9a8be2ce59dd7683fa7892308de92d2c80cebfdfad41808"
+    },
+    {
+      "file": "tests/test_deal_desk_source_health.py",
+      "origin": "integration/tests/test_deal_desk_source_health.py",
+      "source_sha256": "c64de667f0617b479123d53bf8c8ef72789851c04433c3ee16432920b873c2d2",
+      "packaging_changes": true,
+      "packaged_sha256": "b05482badc3753bbaf80f6e2770fe515ad458a884ce57dd2030c2f73f7115fa4"
+    },
+    {
+      "file": "tests/test_goal_context_r1.py",
+      "origin": "integration/tests/test_goal_context_r1.py",
+      "source_sha256": "fc3202d3665c01055990a405f7025ab341eb2f53bc5982649b62c11044a0a5c3",
+      "packaging_changes": false,
+      "packaged_sha256": "fc3202d3665c01055990a405f7025ab341eb2f53bc5982649b62c11044a0a5c3"
+    },
+    {
+      "file": "tests/test_deal_desk_profile_guard.py",
+      "origin": "integration/tests/test_deal_desk_profile_guard.py",
+      "source_sha256": "98d6e590e322785736123713bdcde2f301843cd1ccb356676f5b7344a5912ddc",
+      "packaging_changes": true,
+      "packaged_sha256": "26732ea8e59f2dfdc90094dfe412f5ecbd7e5973a643afbe7edcb4b9a5c88b15"
+    },
+    {
+      "file": "tests/test_deal_desk_followup.py",
+      "origin": "integration/tests/test_deal_desk_followup.py",
+      "source_sha256": "663f89432f72d731b073a96434d2d9e750996df6294e25978fb8bf3a1f7a90bc",
+      "packaging_changes": true,
+      "packaged_sha256": "d0f08b2dd36334bab79983e96036527b7c233eeacd84cfd33f999baee7752211"
+    },
+    {
+      "file": "tests/test_deal_desk_canary.py",
+      "origin": "integration/tests/test_deal_desk_canary.py",
+      "source_sha256": "1336f73313b72a8632edf086a80800a47c37b03830ae3b687f97471375d9df05",
+      "packaging_changes": false,
+      "packaged_sha256": "1336f73313b72a8632edf086a80800a47c37b03830ae3b687f97471375d9df05"
+    },
+    {
+      "file": "tests/test_deal_desk_outbound.py",
+      "origin": "integration/tests/test_deal_desk_outbound.py",
+      "source_sha256": "0e5c3a0975e2cd90917e6eb53ee94cd94355eacbd69b6b792273fdb717307784",
+      "packaging_changes": true,
+      "packaged_sha256": "38e5c1df7e8bbb7859c02486892b8713b5095e7896030eec0692f8b2850c3cbe"
+    },
+    {
+      "file": "tests/test_deal_desk_health.py",
+      "origin": "integration/tests/test_deal_desk_health.py",
+      "source_sha256": "7e46f304d2d10bcd9e521505b117f65acb3ce716e1be023d6e3072815db4c535",
+      "packaging_changes": true,
+      "packaged_sha256": "63ed12b9dc17f34e983fe6ebd616b0faa79eba87a6873e56d1c9617838793a60"
+    },
+    {
+      "file": "tests/test_goal_context.py",
+      "origin": "integration/tests/test_goal_context.py",
+      "source_sha256": "f3c57f703f6ecbcb7b84c293e1a648a4f657720431d6a9377841a34755d6e58d",
+      "packaging_changes": true,
+      "packaged_sha256": "6caae6f4ce96c349785cb808a2d64bc7a7896aa3bcd6d466804081d9250a9e6e"
+    },
+    {
+      "file": "tests/test_deal_desk_colony.py",
+      "origin": "integration/tests/test_deal_desk_colony.py",
+      "source_sha256": "4413bbffdc7248d83a59ab3384d50029511bd4a3fb1c9754ad5e124ec06269fe",
+      "packaging_changes": true,
+      "packaged_sha256": "3d3e80738469012e117b3b9aab385ba4ecc0bfd6580988f0c573be09ebe2fb21"
+    },
+    {
+      "file": "tests/test_deal_desk_launcher.py",
+      "origin": "integration/tests/test_deal_desk_launcher.py",
+      "source_sha256": "fdf5411bbd50e57c1b5368c4be50419cf230b9747b372c9bab1338ea32e99294",
+      "packaging_changes": false,
+      "packaged_sha256": "fdf5411bbd50e57c1b5368c4be50419cf230b9747b372c9bab1338ea32e99294"
+    },
+    {
+      "file": "tests/test_deal_desk_gmail.py",
+      "origin": "integration/tests/test_deal_desk_gmail.py",
+      "source_sha256": "ed81f7d450ec9d3eebec33c96ed47e91135d4c9a45443fe1be4a71a09d10d1b2",
+      "packaging_changes": true,
+      "packaged_sha256": "abe53379fccbf839464e5b025942ca3c216e026bb46a26cc999e9834ed68c60a"
+    },
+    {
+      "file": "tests/test_deal_desk_runtime.py",
+      "origin": "integration/tests/test_deal_desk_runtime.py",
+      "source_sha256": "c1c03cde9c835f946f82eafc2964c8814432353cce59bbba03a89c287d4228d4",
+      "packaging_changes": false,
+      "packaged_sha256": "c1c03cde9c835f946f82eafc2964c8814432353cce59bbba03a89c287d4228d4"
+    },
+    {
+      "file": "tests/test_deal_desk_repair.py",
+      "origin": "integration/tests/test_deal_desk_repair.py",
+      "source_sha256": "40767aa66226f5599e38c7592f31738e6fab6840a661dd515ba0933fc2eb1d12",
+      "packaging_changes": true,
+      "packaged_sha256": "ba13c1821e33e40a10ab268896b47bf2e87f7282be8e2928c7d782e3821d0fc1"
+    },
+    {
+      "file": "tests/test_deal_desk_channels.py",
+      "origin": "integration/tests/test_deal_desk_channels.py",
+      "source_sha256": "51d15b3951097c78785b7f0631471474db7f4c29f9f6175ae544627fb0f6df9c",
+      "packaging_changes": false,
+      "packaged_sha256": "51d15b3951097c78785b7f0631471474db7f4c29f9f6175ae544627fb0f6df9c"
+    },
+    {
+      "file": "tests/test_deal_desk_dispatcher.py",
+      "origin": "integration/tests/test_deal_desk_dispatcher.py",
+      "source_sha256": "ce662763b057dd248b59460d741a74479ec145c94ad3b9de4ae710bfcac07561",
+      "packaging_changes": true,
+      "packaged_sha256": "8ddfa1caf55283a89dd3cc9d314500f92fed9115a4cf57a77e7dc064310b4e8b"
+    },
+    {
+      "file": "tests/test_goal_context_multigoal.py",
+      "origin": "integration/tests/test_goal_context_multigoal.py",
+      "source_sha256": "53cbeaed83845a8555a2a54b3a6edabb431b9c2d0d55b8933a2bd5083b906cdb",
+      "packaging_changes": false,
+      "packaged_sha256": "53cbeaed83845a8555a2a54b3a6edabb431b9c2d0d55b8933a2bd5083b906cdb"
+    },
+    {
+      "file": "tests/test_deal_desk_monitor.py",
+      "origin": "integration/tests/test_deal_desk_monitor.py",
+      "source_sha256": "c2e692ce59ab8e544bf94d78e12122717773024306f18215ef5233e444b75baa",
+      "packaging_changes": false,
+      "packaged_sha256": "c2e692ce59ab8e544bf94d78e12122717773024306f18215ef5233e444b75baa"
+    },
+    {
+      "file": "tests/test_deal_desk_production_unreadable.py",
+      "origin": "integration/tests/test_deal_desk_production_unreadable.py",
+      "source_sha256": "90f4982eaf7cfbf98205495677473547ce780c9abbe4d2191279db6332870635",
+      "packaging_changes": false,
+      "packaged_sha256": "90f4982eaf7cfbf98205495677473547ce780c9abbe4d2191279db6332870635"
+    },
+    {
+      "file": "tests/test_controller.py",
+      "origin": "integration/tests/test_controller.py",
+      "source_sha256": "273ac565b0f68ff9fb7d544c7f64bc98421a61d63a7d9f569c1e3a3e6e589287",
+      "packaging_changes": false,
+      "packaged_sha256": "273ac565b0f68ff9fb7d544c7f64bc98421a61d63a7d9f569c1e3a3e6e589287"
+    },
+    {
+      "file": "integrations/hermes-goal-context/plugin.yaml",
+      "origin": "integration/goal-context/plugin.yaml",
+      "source_sha256": "ab32492bc7322fbda7fd1888c48897637b2776ee3d07bb2986e892089027bd78",
+      "packaging_changes": false,
+      "packaged_sha256": "ab32492bc7322fbda7fd1888c48897637b2776ee3d07bb2986e892089027bd78"
+    },
+    {
+      "file": "integrations/hermes-goal-context/__init__.py",
+      "origin": "integration/goal-context/__init__.py",
+      "source_sha256": "5561f5e1ff9b6c14716e8383949ae3058fed4c4ab14a6f331ff7caa23be2446c",
+      "packaging_changes": false,
+      "packaged_sha256": "5561f5e1ff9b6c14716e8383949ae3058fed4c4ab14a6f331ff7caa23be2446c"
+    },
+    {
+      "file": "integrations/archimedes-resource-meter/meter.py",
+      "origin": "profile/resource-meter/meter.py",
+      "source_sha256": "ef16d7e2e6565911e6227a082fc12cb4ae14527563b03bb159b42ba023775d13",
+      "packaging_changes": false,
+      "packaged_sha256": "ef16d7e2e6565911e6227a082fc12cb4ae14527563b03bb159b42ba023775d13"
+    },
+    {
+      "file": "integrations/archimedes-resource-meter/plugin.yaml",
+      "origin": "profile/resource-meter/plugin.yaml",
+      "source_sha256": "370d349ec2282deb00d334c19dc16cc156b73e1b943fe07de9f9906295d8be81",
+      "packaging_changes": false,
+      "packaged_sha256": "370d349ec2282deb00d334c19dc16cc156b73e1b943fe07de9f9906295d8be81"
+    },
+    {
+      "file": "integrations/archimedes-resource-meter/__init__.py",
+      "origin": "profile/resource-meter/__init__.py",
+      "source_sha256": "1947cf57624d4a2a3ff32578b2cc14d21776857cbe052c2f832d1b50b68c2bfe",
+      "packaging_changes": true,
+      "packaged_sha256": "4e7a8c6af0297e5ea7c50b25ad0e1d0b4827990deddd80c0415e6886a785d78f"
+    },
+    {
+      "file": "profiles/archimedes/goals/bin/goal_work.py",
+      "origin": "profile/goals/bin/goal_work.py",
+      "source_sha256": "93a81e271678a2053fb06bb6cdbd54881902e1fc027cbb020fbc32573cc359d8",
+      "packaging_changes": false,
+      "packaged_sha256": "93a81e271678a2053fb06bb6cdbd54881902e1fc027cbb020fbc32573cc359d8"
+    },
+    {
+      "file": "profiles/archimedes/goals/tests/test_goal_work.py",
+      "origin": "profile/goals/tests/test_goal_work.py",
+      "source_sha256": "57d05538978869ccb205fe66d314c1b16a68906816b9c5f419f4f13f395a0f7b",
+      "packaging_changes": false,
+      "packaged_sha256": "57d05538978869ccb205fe66d314c1b16a68906816b9c5f419f4f13f395a0f7b"
+    },
+    {
+      "file": "profiles/archimedes/goals/templates/project.example.json",
+      "origin": "profile/goals/templates/project.example.json",
+      "source_sha256": "a536522ab9a3056dc7b4179e4f210dcdee9b17b5ad76ffe8f6298d68d19bcf20",
+      "packaging_changes": false,
+      "packaged_sha256": "a536522ab9a3056dc7b4179e4f210dcdee9b17b5ad76ffe8f6298d68d19bcf20"
+    },
+    {
+      "file": "profiles/archimedes/goals/templates/task-package.example.json",
+      "origin": "profile/goals/templates/task-package.example.json",
+      "source_sha256": "f85f8bd8f1820bd65eb0f3713afa7d547a9abd36ac48d29360bc3858353f5310",
+      "packaging_changes": false,
+      "packaged_sha256": "f85f8bd8f1820bd65eb0f3713afa7d547a9abd36ac48d29360bc3858353f5310"
+    },
+    {
+      "file": "profiles/archimedes/goals/templates/update.example.json",
+      "origin": "profile/goals/templates/update.example.json",
+      "source_sha256": "a44aea172756eeccee9d431ccd42edbf8dfa4d71d69d9b1532b3a5f39114a00b",
+      "packaging_changes": false,
+      "packaged_sha256": "a44aea172756eeccee9d431ccd42edbf8dfa4d71d69d9b1532b3a5f39114a00b"
+    },
+    {
+      "file": "profiles/archimedes/goals/WORKFLOW.md",
+      "origin": "profile/goals/WORKFLOW.md",
+      "source_sha256": "48f7aaf575ffbea4b01f8fff51275e58cb5b1a5b13524e6b35f63aa0bbbef153",
+      "packaging_changes": false,
+      "packaged_sha256": "48f7aaf575ffbea4b01f8fff51275e58cb5b1a5b13524e6b35f63aa0bbbef153"
+    },
+    {
+      "file": "profiles/archimedes/SOUL.md",
+      "origin": "profile/SOUL.md",
+      "source_sha256": "0dbb4a77d08a5e470d926b32fb7082c96243f080f209b781c40f2804f282278a",
+      "packaging_changes": false,
+      "packaged_sha256": "0dbb4a77d08a5e470d926b32fb7082c96243f080f209b781c40f2804f282278a"
+    },
+    {
+      "file": "profiles/archimedes/knowledge/economics/GENERAL_ECONOMICS.md",
+      "origin": "profile/knowledge/economics/GENERAL_ECONOMICS.md",
+      "source_sha256": "503a8e6d15b41fdd2dadd3912b4323e487ec01d9c697d4ff5ce8fcf1a2da419f",
+      "packaging_changes": true,
+      "packaged_sha256": "e9c9db96777da49b4b8042d9a68473ea10d3f1306c1548dc868f3024782afe9f"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/orientation.py",
+      "origin": "profile/behavioral-memory/orientation.py",
+      "source_sha256": "a4bc07b9c980f2e1ba4e7344741f135e8939bb029f4ecb7c63036d3aa274fd8a",
+      "packaging_changes": false,
+      "packaged_sha256": "a4bc07b9c980f2e1ba4e7344741f135e8939bb029f4ecb7c63036d3aa274fd8a"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/decision_eval.py",
+      "origin": "profile/behavioral-memory/decision_eval.py",
+      "source_sha256": "c4f65e24698b57db160be2abb1cc8d3177dfac18516b1f70d79cf126cd2fe0ef",
+      "packaging_changes": false,
+      "packaged_sha256": "c4f65e24698b57db160be2abb1cc8d3177dfac18516b1f70d79cf126cd2fe0ef"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/native_probe.py",
+      "origin": "profile/behavioral-memory/native_probe.py",
+      "source_sha256": "a76548e8af7c021a4c3af2bc704a72cfcea1cb780e8812672f8216f6b7c9d43f",
+      "packaging_changes": false,
+      "packaged_sha256": "a76548e8af7c021a4c3af2bc704a72cfcea1cb780e8812672f8216f6b7c9d43f"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/memory_cli.py",
+      "origin": "profile/behavioral-memory/memory_cli.py",
+      "source_sha256": "662b820f243dca70a1b6c0cb4e0bd10089500db8254019845d64867ea9e9643c",
+      "packaging_changes": false,
+      "packaged_sha256": "662b820f243dca70a1b6c0cb4e0bd10089500db8254019845d64867ea9e9643c"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/model_transport.py",
+      "origin": "profile/behavioral-memory/model_transport.py",
+      "source_sha256": "2283d7a5a8c0240dd2b480b33b03a61e783aceb7ff6f1abce9c72ef72ec288fa",
+      "packaging_changes": false,
+      "packaged_sha256": "2283d7a5a8c0240dd2b480b33b03a61e783aceb7ff6f1abce9c72ef72ec288fa"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_decision_eval.py",
+      "origin": "profile/behavioral-memory/tests/test_decision_eval.py",
+      "source_sha256": "734ec8eb5996dc80e22d65f4ce38afe148bf0150c76449013a6bec3fceb5dd6f",
+      "packaging_changes": false,
+      "packaged_sha256": "734ec8eb5996dc80e22d65f4ce38afe148bf0150c76449013a6bec3fceb5dd6f"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_native_probe.py",
+      "origin": "profile/behavioral-memory/tests/test_native_probe.py",
+      "source_sha256": "e9ec94b0eaa2e10fec723205fd3991a14fe24e40f92323868b660213d628a90d",
+      "packaging_changes": false,
+      "packaged_sha256": "e9ec94b0eaa2e10fec723205fd3991a14fe24e40f92323868b660213d628a90d"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_loop.py",
+      "origin": "profile/behavioral-memory/tests/test_loop.py",
+      "source_sha256": "31a4398eae4aa3c4de840d02c908158f400d2a652e8dd07307674e9837266a46",
+      "packaging_changes": false,
+      "packaged_sha256": "31a4398eae4aa3c4de840d02c908158f400d2a652e8dd07307674e9837266a46"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_transport.py",
+      "origin": "profile/behavioral-memory/tests/test_transport.py",
+      "source_sha256": "5f0cdf3db580d49b49767d7572c3d13f8a20f81e78a6e2675a66eaa9ade1a7bc",
+      "packaging_changes": false,
+      "packaged_sha256": "5f0cdf3db580d49b49767d7572c3d13f8a20f81e78a6e2675a66eaa9ade1a7bc"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_guards.py",
+      "origin": "profile/behavioral-memory/tests/test_guards.py",
+      "source_sha256": "8186e23953205686b3c6e6af05f4517509a71c23153aeb5f45a5b546cfd8f43d",
+      "packaging_changes": false,
+      "packaged_sha256": "8186e23953205686b3c6e6af05f4517509a71c23153aeb5f45a5b546cfd8f43d"
+    },
+    {
+      "file": "mechanisms/behavioral-memory/tests/test_cli.py",
+      "origin": "profile/behavioral-memory/tests/test_cli.py",
+      "source_sha256": "d9b8808dc0a8e03f0472a817d9dc248eab07cb4292c9c9e0d1d7970579bfeb27",
+      "packaging_changes": false,
+      "packaged_sha256": "d9b8808dc0a8e03f0472a817d9dc248eab07cb4292c9c9e0d1d7970579bfeb27"
+    },
+    {
+      "file": "mechanisms/awareness/keep_pilot_attached.py",
+      "origin": "profile/awareness/keep_pilot_attached.py",
+      "source_sha256": "89dcbc82a845aae62cc94e73ce22b2ad00fe848476970ce13d21c0175d1cf08a",
+      "packaging_changes": true,
+      "packaged_sha256": "0dd607011fe82accae39ebbec1b696d890af797850321a070e37cbd3115ba74b"
+    },
+    {
+      "file": "mechanisms/awareness/tests/test_keeper.py",
+      "origin": "profile/awareness/tests/test_keeper.py",
+      "source_sha256": "76ccf5106a1433a3554aec1a0abc805183d34406c29334a495bfab75a1056d68",
+      "packaging_changes": true,
+      "packaged_sha256": "419da0e9ba00bec827c8a9b67bb07b4e28d2d2dda8e3927b5bc91a96c3b11605"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "source_sha256": "330ced267c7252fde696e7cb2fbb2d2bcd8e86e66ad2d9214c5b414035ef147d",
+      "packaging_changes": true,
+      "packaged_sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
+      "source_sha256": "19704d5ed7f1b08af7035dc1dbea07e74178ab177e35c40542e1f1b5069a612e",
+      "packaging_changes": false,
+      "packaged_sha256": "19704d5ed7f1b08af7035dc1dbea07e74178ab177e35c40542e1f1b5069a612e"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
+      "source_sha256": "2c3acebe0c3473274d6e30182064e314efa194a575b906e8c0123a761b23637c",
+      "packaging_changes": false,
+      "packaged_sha256": "2c3acebe0c3473274d6e30182064e314efa194a575b906e8c0123a761b23637c"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/cli-reference.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/cli-reference.md",
+      "source_sha256": "d1ceaa55fd1cb0ed11c1b15dde254ea755850924b477fbdac0a2a3fe5a537f27",
+      "packaging_changes": false,
+      "packaged_sha256": "d1ceaa55fd1cb0ed11c1b15dde254ea755850924b477fbdac0a2a3fe5a537f27"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/configuration.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/configuration.md",
+      "source_sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2",
+      "packaging_changes": false,
+      "packaged_sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/contributor-guide.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/contributor-guide.md",
+      "source_sha256": "e16615e83afda807086eb90a85ba2564ae1eecedd12f899ce12fe195a623c2f6",
+      "packaging_changes": false,
+      "packaged_sha256": "e16615e83afda807086eb90a85ba2564ae1eecedd12f899ce12fe195a623c2f6"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/delegate-task-concurrency-diagnosis.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/delegate-task-concurrency-diagnosis.md",
+      "source_sha256": "62033f7cc2b0f8c588fb5dc7117190c0682842d7659bb3475e94102a42728957",
+      "packaging_changes": false,
+      "packaged_sha256": "62033f7cc2b0f8c588fb5dc7117190c0682842d7659bb3475e94102a42728957"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/desktop-plugins.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/desktop-plugins.md",
+      "source_sha256": "23d08d2f3f7ba865890557ff5e70ff6238dbe13167f3193c909ae3779563f8bb",
+      "packaging_changes": false,
+      "packaged_sha256": "23d08d2f3f7ba865890557ff5e70ff6238dbe13167f3193c909ae3779563f8bb"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/messaging-capability-verification.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/messaging-capability-verification.md",
+      "source_sha256": "8d2d632c405a8246a15b445ba2894c65d9b49bc2f4e0af1f2644aab7e8d29605",
+      "packaging_changes": false,
+      "packaged_sha256": "8d2d632c405a8246a15b445ba2894c65d9b49bc2f4e0af1f2644aab7e8d29605"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
+      "source_sha256": "1143ce44e511c13376200a961697c7eb197f0adc9b83bccaa7f24b2d8150f09d",
+      "packaging_changes": true,
+      "packaged_sha256": "83590782add3c52abd45ed908e4e6a65b5909c6de33f5136cd04c995b513b2c5"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "source_sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77",
+      "packaging_changes": false,
+      "packaged_sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/portal-auth-for-third-party-apps.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/portal-auth-for-third-party-apps.md",
+      "source_sha256": "4890617a80d8c70fc388a49201d5a718049a64c0ddd5fac3f35754641f063b99",
+      "packaging_changes": false,
+      "packaged_sha256": "4890617a80d8c70fc388a49201d5a718049a64c0ddd5fac3f35754641f063b99"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md",
+      "source_sha256": "20b51406102e6498f62ed837978e5c67ebd91a917b985de7bbddfaaf23c1f593",
+      "packaging_changes": false,
+      "packaged_sha256": "20b51406102e6498f62ed837978e5c67ebd91a917b985de7bbddfaaf23c1f593"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/projects-and-folders.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/projects-and-folders.md",
+      "source_sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a",
+      "packaging_changes": false,
+      "packaged_sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
+      "source_sha256": "902abd46b3b4cdaf33cc2acedeae15e2e1fe9a43660dbe87de6f66779e205a0f",
+      "packaging_changes": false,
+      "packaged_sha256": "902abd46b3b4cdaf33cc2acedeae15e2e1fe9a43660dbe87de6f66779e205a0f"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
+      "source_sha256": "4888619626d2f2eb5a8252836a8416a2890146e03860f8985868b2cfe8195ef2",
+      "packaging_changes": false,
+      "packaged_sha256": "4888619626d2f2eb5a8252836a8416a2890146e03860f8985868b2cfe8195ef2"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
+      "source_sha256": "f27913f7775915d8065b2dea782197907ff90cf37f07b865135c7f61aee98e83",
+      "packaging_changes": true,
+      "packaged_sha256": "a9c436235a707e557bc5c7f211d73e36a0297ae7fd0a3c92fce1d1c6b35791c1"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/slash-commands.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/slash-commands.md",
+      "source_sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0",
+      "packaging_changes": false,
+      "packaged_sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
+      "source_sha256": "06d478cd0c9d7f6a829db43ffaf2773eae43fc79df63eb60e771cc5a23408519",
+      "packaging_changes": false,
+      "packaged_sha256": "06d478cd0c9d7f6a829db43ffaf2773eae43fc79df63eb60e771cc5a23408519"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/themes.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/themes.md",
+      "source_sha256": "f5a8269a7312173f0caa6736156a3f76d32e56b4e15511e84dc2e902f48e8157",
+      "packaging_changes": false,
+      "packaged_sha256": "f5a8269a7312173f0caa6736156a3f76d32e56b4e15511e84dc2e902f48e8157"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
+      "source_sha256": "87f764971b4c25d099b88de8db56d00d1265a1bf57db5baf0dbc8e8663f0fb5c",
+      "packaging_changes": true,
+      "packaged_sha256": "158f2f0aad5ab65e9a1866646b7d79d8c002fdab6af3e4f4a3c038ba6502eac1"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/tui-widgets.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/tui-widgets.md",
+      "source_sha256": "20e21aabb757a9d3c7d895db8f05a3782fe8b28feef3768ac5550c8860b4a3db",
+      "packaging_changes": false,
+      "packaged_sha256": "20e21aabb757a9d3c7d895db8f05a3782fe8b28feef3768ac5550c8860b4a3db"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/webhooks.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/webhooks.md",
+      "source_sha256": "0fbf8b1dd05fd9d7fce7c3ddfad9153ad35269809cc3070ff24b01966d16a428",
+      "packaging_changes": false,
+      "packaged_sha256": "0fbf8b1dd05fd9d7fce7c3ddfad9153ad35269809cc3070ff24b01966d16a428"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
+      "source_sha256": "4af2c0907983376f1b21d2164de17f1229faeb0609c61762cfc026b806bc5501",
+      "packaging_changes": true,
+      "packaged_sha256": "8c39dcd8b49c3ba9438847b6a4ef047d0ecc1fb687e38d7ce172c2552f9b9d07"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/clock.mjs",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/templates/clock.mjs",
+      "source_sha256": "44ec25d560e16c7815a633039a783ddbba2d8e8cf1659560c0cd1cddec83f89d",
+      "packaging_changes": false,
+      "packaged_sha256": "44ec25d560e16c7815a633039a783ddbba2d8e8cf1659560c0cd1cddec83f89d"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/plugin.js",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/templates/plugin.js",
+      "source_sha256": "a63c8f879756854b45373f5d6b1ae0a7fefcdd4a5af840be8a60d83b64724744",
+      "packaging_changes": false,
+      "packaged_sha256": "a63c8f879756854b45373f5d6b1ae0a7fefcdd4a5af840be8a60d83b64724744"
+    },
+    {
+      "file": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/skin.yaml",
+      "origin": "profile/skills/autonomous-ai-agents/hermes-agent/templates/skin.yaml",
+      "source_sha256": "bc8fddd7e5373b074c1c7dd423bb59d6e04769977e8a18354e3a6b3983209994",
+      "packaging_changes": false,
+      "packaged_sha256": "bc8fddd7e5373b074c1c7dd423bb59d6e04769977e8a18354e3a6b3983209994"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/LICENSE",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/LICENSE",
+      "source_sha256": "dc2fe4113b3c7dc5c7d1718f92607153e75034738ead126d6adafcb7a72e576d",
+      "packaging_changes": false,
+      "packaged_sha256": "dc2fe4113b3c7dc5c7d1718f92607153e75034738ead126d6adafcb7a72e576d"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/README.md",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/README.md",
+      "source_sha256": "1ac89b5bd00568e7aea50d52ee8fcec48e6b95708db3ffbebd94c9038166289e",
+      "packaging_changes": true,
+      "packaged_sha256": "f9535c844eeaf25e897bc34663bab0c620a784d063bcaf5042cc92370b17344c"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/SKILL.md",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/SKILL.md",
+      "source_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
+      "packaging_changes": false,
+      "packaged_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/agents/openai.yaml",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/agents/openai.yaml",
+      "source_sha256": "784ae241781a76ef8ac72136e789692e96ed109a9bbe38c907603cb9c61f1818",
+      "packaging_changes": false,
+      "packaged_sha256": "784ae241781a76ef8ac72136e789692e96ed109a9bbe38c907603cb9c61f1818"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/batch.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/batch.py",
+      "source_sha256": "a3974938e08742a96dbd1eae3366fe613dd96e962ff47931c679726d05b882e0",
+      "packaging_changes": false,
+      "packaged_sha256": "a3974938e08742a96dbd1eae3366fe613dd96e962ff47931c679726d05b882e0"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_more.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/fx_more.py",
+      "source_sha256": "15153ae6d75d7d67588ab101c1cec1b220afea02d9bd560d2a79d597f4f93977",
+      "packaging_changes": false,
+      "packaged_sha256": "15153ae6d75d7d67588ab101c1cec1b220afea02d9bd560d2a79d597f4f93977"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_new.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/fx_new.py",
+      "source_sha256": "b5071c946a80e45a9dcfb735ad7ec7027201513de3c4c9a501683231db8fd4a0",
+      "packaging_changes": false,
+      "packaged_sha256": "b5071c946a80e45a9dcfb735ad7ec7027201513de3c4c9a501683231db8fd4a0"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_v04.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/fx_v04.py",
+      "source_sha256": "7aa3832b42b7b510814ca182d9438f6c33b09f9e5e93a2232c36bd655febc0c8",
+      "packaging_changes": false,
+      "packaged_sha256": "7aa3832b42b7b510814ca182d9438f6c33b09f9e5e93a2232c36bd655febc0c8"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_v04b.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/fx_v04b.py",
+      "source_sha256": "e69ef860d3cdfa3130cda9d2165b7ee17d242ad53602d55dab63bb65d201d2da",
+      "packaging_changes": false,
+      "packaged_sha256": "e69ef860d3cdfa3130cda9d2165b7ee17d242ad53602d55dab63bb65d201d2da"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/renderer.py",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/renderer.py",
+      "source_sha256": "bc8909cd049474af72de2a4bf1f7b067db44803523e1fafd81fd274c563dbb1d",
+      "packaging_changes": false,
+      "packaged_sha256": "bc8909cd049474af72de2a4bf1f7b067db44803523e1fafd81fd274c563dbb1d"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/requirements.txt",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/assets/requirements.txt",
+      "source_sha256": "3749d071654b6e6435abb7d6e77ac74185348cd85751ce74c81d0d10e77b35ac",
+      "packaging_changes": false,
+      "packaged_sha256": "3749d071654b6e6435abb7d6e77ac74185348cd85751ce74c81d0d10e77b35ac"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/references/hermes-runtime.md",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/references/hermes-runtime.md",
+      "source_sha256": "42d0f84b078ae682873d1963fcdfe34bda6e3c4089ccd5b912cf957e678c5c1a",
+      "packaging_changes": false,
+      "packaged_sha256": "42d0f84b078ae682873d1963fcdfe34bda6e3c4089ccd5b912cf957e678c5c1a"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/ffmpeg-motion-director/skill.meta.json",
+      "origin": "profile/skills/creative/ffmpeg-motion-director/skill.meta.json",
+      "source_sha256": "4018ba700d49a4e25f5ee00f70370089aeef1f141f6025253a54e99eeb1b2ee5",
+      "packaging_changes": false,
+      "packaged_sha256": "4018ba700d49a4e25f5ee00f70370089aeef1f141f6025253a54e99eeb1b2ee5"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/LICENSE",
+      "origin": "profile/skills/creative/hallmark-web-design/LICENSE",
+      "source_sha256": "845ef3532e8aee5f9df7a8ee81abffe3dd6a446ef4ce8c63617c73178cd76aa1",
+      "packaging_changes": false,
+      "packaged_sha256": "845ef3532e8aee5f9df7a8ee81abffe3dd6a446ef4ce8c63617c73178cd76aa1"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/LICENSE.upstream",
+      "origin": "profile/skills/creative/hallmark-web-design/LICENSE.upstream",
+      "source_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+      "packaging_changes": false,
+      "packaged_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/README.md",
+      "origin": "profile/skills/creative/hallmark-web-design/README.md",
+      "source_sha256": "9cc12cd2bb6ce88ea1333d8556f4d44237a46ccefe0394272ad9833c33f07458",
+      "packaging_changes": false,
+      "packaged_sha256": "9cc12cd2bb6ce88ea1333d8556f4d44237a46ccefe0394272ad9833c33f07458"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/SKILL.md",
+      "origin": "profile/skills/creative/hallmark-web-design/SKILL.md",
+      "source_sha256": "f1758741740086833875a9bf192bb9e32146fa95b078612e34bab286548c780d",
+      "packaging_changes": false,
+      "packaged_sha256": "f1758741740086833875a9bf192bb9e32146fa95b078612e34bab286548c780d"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/references/hermes-runtime.md",
+      "origin": "profile/skills/creative/hallmark-web-design/references/hermes-runtime.md",
+      "source_sha256": "8a3dba1ca987632e8f089b121b2b74bae513785a51d243f468b5299a880b52ee",
+      "packaging_changes": false,
+      "packaged_sha256": "8a3dba1ca987632e8f089b121b2b74bae513785a51d243f468b5299a880b52ee"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/references/themes-catalog.md",
+      "origin": "profile/skills/creative/hallmark-web-design/references/themes-catalog.md",
+      "source_sha256": "96bf09486c68668fc8f5d2cd6473f92b36d1322c1d5974bea76f3b18db165b42",
+      "packaging_changes": false,
+      "packaged_sha256": "96bf09486c68668fc8f5d2cd6473f92b36d1322c1d5974bea76f3b18db165b42"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/references/unified-design-contract.md",
+      "origin": "profile/skills/creative/hallmark-web-design/references/unified-design-contract.md",
+      "source_sha256": "9a0c95df5ea4550072cd8dbad73e1c3ceb09e80439a0183227bd2ab61248da53",
+      "packaging_changes": false,
+      "packaged_sha256": "9a0c95df5ea4550072cd8dbad73e1c3ceb09e80439a0183227bd2ab61248da53"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/references/upstream-parity.md",
+      "origin": "profile/skills/creative/hallmark-web-design/references/upstream-parity.md",
+      "source_sha256": "215963720773345ed8a00c5ed9ba0d285f3217d58bf64d8749a5fe6a9daeb3c2",
+      "packaging_changes": false,
+      "packaged_sha256": "215963720773345ed8a00c5ed9ba0d285f3217d58bf64d8749a5fe6a9daeb3c2"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/bootstrap-full-hallmark.sh",
+      "origin": "profile/skills/creative/hallmark-web-design/scripts/bootstrap-full-hallmark.sh",
+      "source_sha256": "b280437691658ed20c2df77a9a2719731922d6258f1449b8b8183de70c75edf8",
+      "packaging_changes": false,
+      "packaged_sha256": "b280437691658ed20c2df77a9a2719731922d6258f1449b8b8183de70c75edf8"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/install-upstream.sh",
+      "origin": "profile/skills/creative/hallmark-web-design/scripts/install-upstream.sh",
+      "source_sha256": "8bea015cbca29e8dc7d974097be270b3a9b96486cb78755c26ee33ae2db8bae9",
+      "packaging_changes": false,
+      "packaged_sha256": "8bea015cbca29e8dc7d974097be270b3a9b96486cb78755c26ee33ae2db8bae9"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/verify-full-source.py",
+      "origin": "profile/skills/creative/hallmark-web-design/scripts/verify-full-source.py",
+      "source_sha256": "9ef81fa6b791d25405c194091fd308ef82820daf302078a3f4f320352f286ed0",
+      "packaging_changes": false,
+      "packaged_sha256": "9ef81fa6b791d25405c194091fd308ef82820daf302078a3f4f320352f286ed0"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hallmark-web-design/skill.meta.json",
+      "origin": "profile/skills/creative/hallmark-web-design/skill.meta.json",
+      "source_sha256": "49cb111658e5c869a7b103a82acd9028ea09e50aa282e156ac2e81f1072ec1f9",
+      "packaging_changes": false,
+      "packaged_sha256": "49cb111658e5c869a7b103a82acd9028ea09e50aa282e156ac2e81f1072ec1f9"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/LICENSE",
+      "origin": "profile/skills/creative/hanyu-visual-lab/LICENSE",
+      "source_sha256": "6bcd3f182e84952fe9fde7217cb91b603d5107f449b63d4c2fe6fbfcafe1a707",
+      "packaging_changes": false,
+      "packaged_sha256": "6bcd3f182e84952fe9fde7217cb91b603d5107f449b63d4c2fe6fbfcafe1a707"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/README.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/README.md",
+      "source_sha256": "5a5d9b2d936ef0e783b193b01a11a511657755f683c8a35bfe405f8597933c8a",
+      "packaging_changes": false,
+      "packaged_sha256": "5a5d9b2d936ef0e783b193b01a11a511657755f683c8a35bfe405f8597933c8a"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/SKILL.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/SKILL.md",
+      "source_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
+      "packaging_changes": false,
+      "packaged_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/home-leisure.json",
+      "origin": "profile/skills/creative/hanyu-visual-lab/examples/home-leisure.json",
+      "source_sha256": "44d0bbb123457e073bd55c891ef49746c3976050ab9bbf1df2ddef50b2a8998b",
+      "packaging_changes": true,
+      "packaged_sha256": "2876ee004bf0605869c067fb6e8993f6bb8642b42ffcd6e8f3775f81a4770bdb"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/short-table.tsv",
+      "origin": "profile/skills/creative/hanyu-visual-lab/examples/short-table.tsv",
+      "source_sha256": "ab4f36b78083dc9f4d027a722e19a1d2c8215cb35ca74ee69f108033e13c2794",
+      "packaging_changes": false,
+      "packaged_sha256": "ab4f36b78083dc9f4d027a722e19a1d2c8215cb35ca74ee69f108033e13c2794"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
+      "origin": "profile/skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
+      "source_sha256": "231f68b617ee69dd7758ae1f37fddb3dd50c4cd8cb82600a2513f1796bad75ad",
+      "packaging_changes": true,
+      "packaged_sha256": "9807033f0f5d2cf223f4581f48ab88fbad1171718533e7b0a03036e6e7ef6804"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/ART_PROVIDER.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/references/ART_PROVIDER.md",
+      "source_sha256": "261c063d114b2832de671ef6b7ecbb9a0f2efe4d6bcefb4a2b449a0b406ce29a",
+      "packaging_changes": false,
+      "packaged_sha256": "261c063d114b2832de671ef6b7ecbb9a0f2efe4d6bcefb4a2b449a0b406ce29a"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/DESIGN_CANON.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/references/DESIGN_CANON.md",
+      "source_sha256": "e82964ab3eee966879c5420774368f4df9245ce2fa14fb1a9305d0d561e9238c",
+      "packaging_changes": false,
+      "packaged_sha256": "e82964ab3eee966879c5420774368f4df9245ce2fa14fb1a9305d0d561e9238c"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/LANGUAGE_QA.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/references/LANGUAGE_QA.md",
+      "source_sha256": "e36627b4bf8685e8376aae4fc1ab99c8b62405dc0081685d6f15df3cf4f424f0",
+      "packaging_changes": false,
+      "packaged_sha256": "e36627b4bf8685e8376aae4fc1ab99c8b62405dc0081685d6f15df3cf4f424f0"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/LESSON_SCHEMA.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/references/LESSON_SCHEMA.md",
+      "source_sha256": "8acb8c8dee341444d70a219339e647cb0bf2af62c7e4f362d601d8e3d6de0a93",
+      "packaging_changes": false,
+      "packaged_sha256": "8acb8c8dee341444d70a219339e647cb0bf2af62c7e4f362d601d8e3d6de0a93"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/hermes-runtime.md",
+      "origin": "profile/skills/creative/hanyu-visual-lab/references/hermes-runtime.md",
+      "source_sha256": "78e32ebb6454ba934f0d97f9b3632455b264272c7709b833dcb761e904b537fd",
+      "packaging_changes": false,
+      "packaged_sha256": "78e32ebb6454ba934f0d97f9b3632455b264272c7709b833dcb761e904b537fd"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/scripts/render.py",
+      "origin": "profile/skills/creative/hanyu-visual-lab/scripts/render.py",
+      "source_sha256": "bbbf6cd519862c6b00b696a689ce1c5baf952e4ac3b15b7e064c80415dd697b9",
+      "packaging_changes": false,
+      "packaged_sha256": "bbbf6cd519862c6b00b696a689ce1c5baf952e4ac3b15b7e064c80415dd697b9"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/scripts/slice_art_sheet.py",
+      "origin": "profile/skills/creative/hanyu-visual-lab/scripts/slice_art_sheet.py",
+      "source_sha256": "d1c80ca8a42cfbdfa9ab16838929652283693b665bc834448f618967c075023e",
+      "packaging_changes": false,
+      "packaged_sha256": "d1c80ca8a42cfbdfa9ab16838929652283693b665bc834448f618967c075023e"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/skill.meta.json",
+      "origin": "profile/skills/creative/hanyu-visual-lab/skill.meta.json",
+      "source_sha256": "91198eeb9f806e80895bb64055666488a0f2bf671245f568a802c5701f9eb4ec",
+      "packaging_changes": false,
+      "packaged_sha256": "91198eeb9f806e80895bb64055666488a0f2bf671245f568a802c5701f9eb4ec"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/hanyu-visual-lab/tests/test_pipeline.py",
+      "origin": "profile/skills/creative/hanyu-visual-lab/tests/test_pipeline.py",
+      "source_sha256": "c5649ebebec5bd8eb5779545e8e6a3ddfbfaf880f35165f2576d83a70f150be7",
+      "packaging_changes": false,
+      "packaged_sha256": "c5649ebebec5bd8eb5779545e8e6a3ddfbfaf880f35165f2576d83a70f150be7"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/LICENSE",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/LICENSE",
+      "source_sha256": "5e992b2f51c53e4da53c011af5a7bd961a64f8e77bc9aa319690f9bc8721e8d3",
+      "packaging_changes": false,
+      "packaged_sha256": "5e992b2f51c53e4da53c011af5a7bd961a64f8e77bc9aa319690f9bc8721e8d3"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/README.md",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/README.md",
+      "source_sha256": "1f645bb369afb749fb96d16880316566cf3b638cbf3630de2c2db337483161dc",
+      "packaging_changes": false,
+      "packaged_sha256": "1f645bb369afb749fb96d16880316566cf3b638cbf3630de2c2db337483161dc"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/SKILL.md",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/SKILL.md",
+      "source_sha256": "af4f8ebbbca72bbc1bb8e0e2cd7ca1eacd8440848fd7d3420472bf163ee4ca62",
+      "packaging_changes": false,
+      "packaged_sha256": "af4f8ebbbca72bbc1bb8e0e2cd7ca1eacd8440848fd7d3420472bf163ee4ca62"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/provider-notes.md",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/references/provider-notes.md",
+      "source_sha256": "09197c31296c9e479c201befe75a5a139c762c73016d757148a27276dd3524ab",
+      "packaging_changes": false,
+      "packaged_sha256": "09197c31296c9e479c201befe75a5a139c762c73016d757148a27276dd3524ab"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/style-canon.md",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/references/style-canon.md",
+      "source_sha256": "6949e56db326656782dcf1f0d0695d8f02a1beb2245e4852bb158e88ab0ad8a6",
+      "packaging_changes": false,
+      "packaged_sha256": "6949e56db326656782dcf1f0d0695d8f02a1beb2245e4852bb158e88ab0ad8a6"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/visual-qa.md",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/references/visual-qa.md",
+      "source_sha256": "1de0d6822a80af45b58e5f4974914f3198192e5667661a4ecfbcd16adf787b0d",
+      "packaging_changes": false,
+      "packaged_sha256": "1de0d6822a80af45b58e5f4974914f3198192e5667661a4ecfbcd16adf787b0d"
+    },
+    {
+      "file": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/skill.meta.json",
+      "origin": "profile/skills/creative/wonderanime-gouache-grungecel-image/skill.meta.json",
+      "source_sha256": "2ac808df1c025e2e74ef01215e9ac883e038c87c598a3554dd0ed75ab4a4c78d",
+      "packaging_changes": false,
+      "packaged_sha256": "2ac808df1c025e2e74ef01215e9ac883e038c87c598a3554dd0ed75ab4a4c78d"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-exploration/SKILL.md",
+      "origin": "profile/skills/economics/economic-exploration/SKILL.md",
+      "source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "packaging_changes": true,
+      "packaged_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-exploration/references/buyer-demand-qualification.md",
+      "origin": "profile/skills/economics/economic-exploration/references/buyer-demand-qualification.md",
+      "source_sha256": "0fc14700cb8989865420de912acc66b62a285e7f864568eeb6ef8c0f95eca413",
+      "packaging_changes": true,
+      "packaged_sha256": "758ccd88896e86e663c39e5ea00df1b2b1bd9150d2896eb09e19ac4af2f766bc"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-exploration/references/colony-agent-access.md",
+      "origin": "profile/skills/economics/economic-exploration/references/colony-agent-access.md",
+      "source_sha256": "a09773fedd6088e9184b3288608986c8d7e4f30917f210f3dc26b817dfad135f",
+      "packaging_changes": false,
+      "packaged_sha256": "a09773fedd6088e9184b3288608986c8d7e4f30917f210f3dc26b817dfad135f"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-exploration/references/conservation-and-public-benefit.md",
+      "origin": "profile/skills/economics/economic-exploration/references/conservation-and-public-benefit.md",
+      "source_sha256": "a2579c29135f9f22a197d1cdc73a5225680e2154da18ce4c5c33abe0c686e94a",
+      "packaging_changes": false,
+      "packaged_sha256": "a2579c29135f9f22a197d1cdc73a5225680e2154da18ce4c5c33abe0c686e94a"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-scout-round/SKILL.md",
+      "origin": "profile/skills/economics/economic-scout-round/SKILL.md",
+      "source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "packaging_changes": true,
+      "packaged_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-scout-round/references/acceptance-scenarios.md",
+      "origin": "profile/skills/economics/economic-scout-round/references/acceptance-scenarios.md",
+      "source_sha256": "c168fefbe7cd744ed7923cd582648a6fc473f0174f574221e6d4bc716bbd6010",
+      "packaging_changes": false,
+      "packaged_sha256": "c168fefbe7cd744ed7923cd582648a6fc473f0174f574221e6d4bc716bbd6010"
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-scout-round/references/screening-checkpoint.md",
+      "origin": "profile/skills/economics/economic-scout-round/references/screening-checkpoint.md",
+      "source_sha256": "d627917d161aa9bb442bb91211c2f602b16f4e46e7471486892eca05e605ab8f",
+      "packaging_changes": true,
+      "packaged_sha256": "fb3ee2948ea0575a99408ee811a899bf0a6a5fb7025e62c0f514b1839f602f54"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/LICENSE",
+      "origin": "profile/skills/productivity/universal-project-repository/LICENSE",
+      "source_sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00",
+      "packaging_changes": false,
+      "packaged_sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/RIGHTS.md",
+      "origin": "profile/skills/productivity/universal-project-repository/RIGHTS.md",
+      "source_sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee",
+      "packaging_changes": false,
+      "packaged_sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/SKILL.md",
+      "origin": "profile/skills/productivity/universal-project-repository/SKILL.md",
+      "source_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "packaging_changes": false,
+      "packaged_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/agents/openai.yaml",
+      "origin": "profile/skills/productivity/universal-project-repository/agents/openai.yaml",
+      "source_sha256": "ff27687855faae1ee088c7e4c858de2a4610ca22549e22ba25689c0a8d2bf461",
+      "packaging_changes": false,
+      "packaged_sha256": "ff27687855faae1ee088c7e4c858de2a4610ca22549e22ba25689c0a8d2bf461"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/assets/icon.svg",
+      "origin": "profile/skills/productivity/universal-project-repository/assets/icon.svg",
+      "source_sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "packaging_changes": false,
+      "packaged_sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/assets/record-templates.md",
+      "origin": "profile/skills/productivity/universal-project-repository/assets/record-templates.md",
+      "source_sha256": "8e9549070b5e726f053509053ea9718f81eafc3bcbe437a74f3317234f466528",
+      "packaging_changes": false,
+      "packaged_sha256": "8e9549070b5e726f053509053ea9718f81eafc3bcbe437a74f3317234f466528"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/domain-profiles.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/domain-profiles.md",
+      "source_sha256": "f703760fe7db70873c7dee3f1f40745bccb13d17365942094e47d3fe76eee80e",
+      "packaging_changes": false,
+      "packaged_sha256": "f703760fe7db70873c7dee3f1f40745bccb13d17365942094e47d3fe76eee80e"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/independent-review.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/independent-review.md",
+      "source_sha256": "c154c98f6a9247ab040c32161f93efcd530404df41060c712658a4cc7085efc7",
+      "packaging_changes": false,
+      "packaged_sha256": "c154c98f6a9247ab040c32161f93efcd530404df41060c712658a4cc7085efc7"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/migration-and-portfolio.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/migration-and-portfolio.md",
+      "source_sha256": "4a0fbc5e8669cbe2158501219048de9e26c72301eed466b3139c3d4e77b555e5",
+      "packaging_changes": false,
+      "packaged_sha256": "4a0fbc5e8669cbe2158501219048de9e26c72301eed466b3139c3d4e77b555e5"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/privacy-and-assets.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/privacy-and-assets.md",
+      "source_sha256": "09d916a62eebaf09470f21394268fe2ee5e5f1affe99f3d93fbecfd79294f2f3",
+      "packaging_changes": false,
+      "packaged_sha256": "09d916a62eebaf09470f21394268fe2ee5e5f1affe99f3d93fbecfd79294f2f3"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/repository-contract.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/repository-contract.md",
+      "source_sha256": "9bb322aa10f0a2518bdb1133b5ac79ea238bbc4545c8477186522f340944afa1",
+      "packaging_changes": true,
+      "packaged_sha256": "3e65f2d15d2159cd63fbec5364cfdf9bfe56d8b72aac91ea977c84e8cdccc9dd"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/software-floor.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/software-floor.md",
+      "source_sha256": "1a6670db7dfe1aa70aebdc6e5790d1fcc25c8166c601bca2c6dd8f1e938b29a7",
+      "packaging_changes": false,
+      "packaged_sha256": "1a6670db7dfe1aa70aebdc6e5790d1fcc25c8166c601bca2c6dd8f1e938b29a7"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/references/workflows.md",
+      "origin": "profile/skills/productivity/universal-project-repository/references/workflows.md",
+      "source_sha256": "02789df19cd5631621460835dfd72f81bdfdfeac6289e4d8e73143922bce1748",
+      "packaging_changes": false,
+      "packaged_sha256": "02789df19cd5631621460835dfd72f81bdfdfeac6289e4d8e73143922bce1748"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/scripts/test_upr.py",
+      "origin": "profile/skills/productivity/universal-project-repository/scripts/test_upr.py",
+      "source_sha256": "6b1a6680c74487b2657e08363074f33ab9fa2190718df55309270a86afca0b61",
+      "packaging_changes": false,
+      "packaged_sha256": "6b1a6680c74487b2657e08363074f33ab9fa2190718df55309270a86afca0b61"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/scripts/upr.py",
+      "origin": "profile/skills/productivity/universal-project-repository/scripts/upr.py",
+      "source_sha256": "f0350e8ef878ec962379b8d218e56285539a806ddb6ab210d200de2ed350535a",
+      "packaging_changes": false,
+      "packaged_sha256": "f0350e8ef878ec962379b8d218e56285539a806ddb6ab210d200de2ed350535a"
+    },
+    {
+      "file": "profiles/archimedes/skills/productivity/universal-project-repository/skill.meta.json",
+      "origin": "profile/skills/productivity/universal-project-repository/skill.meta.json",
+      "source_sha256": "13b81274f9e7039a89f0f64c6f8090ca4dbe0b8b93beeb3f01aa2acf6ca88b80",
+      "packaging_changes": false,
+      "packaged_sha256": "13b81274f9e7039a89f0f64c6f8090ca4dbe0b8b93beeb3f01aa2acf6ca88b80"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/behavioral-memory-lab/SKILL.md",
+      "origin": "profile/skills/research/behavioral-memory-lab/SKILL.md",
+      "source_sha256": "21846a0c3a07ecf4213efa5018de30f637c43e0f49897e8d1c1a75ba7898641a",
+      "packaging_changes": true,
+      "packaged_sha256": "2d8c11642107f6f2bf4a86d1a42a864ba6032960de661af8fa0fc508089d62d3"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/grounded-citations/SKILL.md",
+      "origin": "profile/skills/research/grounded-citations/SKILL.md",
+      "source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "packaging_changes": false,
+      "packaged_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/grounded-citations/references/citation-formats.md",
+      "origin": "profile/skills/research/grounded-citations/references/citation-formats.md",
+      "source_sha256": "0cf381542b4c636cc7e365f9213e41d284d346b14eebe0abea4cfa78e728b1ae",
+      "packaging_changes": false,
+      "packaged_sha256": "0cf381542b4c636cc7e365f9213e41d284d346b14eebe0abea4cfa78e728b1ae"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/grounded-citations/references/grounding-rationale.md",
+      "origin": "profile/skills/research/grounded-citations/references/grounding-rationale.md",
+      "source_sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1",
+      "packaging_changes": false,
+      "packaged_sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/grounded-citations/scripts/_hermes_home.py",
+      "origin": "profile/skills/research/grounded-citations/scripts/_hermes_home.py",
+      "source_sha256": "e2fba7b30ee22afdb21e8411b6a18431da6efc9ec3ef55e2223481bf906f4376",
+      "packaging_changes": false,
+      "packaged_sha256": "e2fba7b30ee22afdb21e8411b6a18431da6efc9ec3ef55e2223481bf906f4376"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/grounded-citations/scripts/sources.py",
+      "origin": "profile/skills/research/grounded-citations/scripts/sources.py",
+      "source_sha256": "0c216e29e092faedcaa1ebae129db15dfc100465169490704b3628446db96788",
+      "packaging_changes": false,
+      "packaged_sha256": "0c216e29e092faedcaa1ebae129db15dfc100465169490704b3628446db96788"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/LICENSE",
+      "origin": "profile/skills/research/klein-explorer/LICENSE",
+      "source_sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00",
+      "packaging_changes": false,
+      "packaged_sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/RIGHTS.md",
+      "origin": "profile/skills/research/klein-explorer/RIGHTS.md",
+      "source_sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee",
+      "packaging_changes": false,
+      "packaged_sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/SKILL.md",
+      "origin": "profile/skills/research/klein-explorer/SKILL.md",
+      "source_sha256": "f80a6d9fc97a81328ad7a88b78c3de67d81478d5303cf5bc1f5d026235474bd5",
+      "packaging_changes": true,
+      "packaged_sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/adapters.md",
+      "origin": "profile/skills/research/klein-explorer/references/adapters.md",
+      "source_sha256": "b802e2fb80f66fd223e443b9feb37d82a4fc884f5230fb3d529e721bbedd579b",
+      "packaging_changes": false,
+      "packaged_sha256": "b802e2fb80f66fd223e443b9feb37d82a4fc884f5230fb3d529e721bbedd579b"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/challenge.md",
+      "origin": "profile/skills/research/klein-explorer/references/challenge.md",
+      "source_sha256": "f46bb3e69af5293cb9bebfe09a246ddd98e95f5391e47932fef8e2860d70c5f8",
+      "packaging_changes": false,
+      "packaged_sha256": "f46bb3e69af5293cb9bebfe09a246ddd98e95f5391e47932fef8e2860d70c5f8"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/evaluation.md",
+      "origin": "profile/skills/research/klein-explorer/references/evaluation.md",
+      "source_sha256": "1dbb11f287264cef5371270bb23ed5ee4f479c0497a67ac2386cc08127d2a977",
+      "packaging_changes": false,
+      "packaged_sha256": "1dbb11f287264cef5371270bb23ed5ee4f479c0497a67ac2386cc08127d2a977"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/expand.md",
+      "origin": "profile/skills/research/klein-explorer/references/expand.md",
+      "source_sha256": "f59a2adf3c279b9650dc93ee9f760667b6ff0dfd1e36931ae5b3f3c767c92be6",
+      "packaging_changes": false,
+      "packaged_sha256": "f59a2adf3c279b9650dc93ee9f760667b6ff0dfd1e36931ae5b3f3c767c92be6"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/investigate.md",
+      "origin": "profile/skills/research/klein-explorer/references/investigate.md",
+      "source_sha256": "08e8eb78c4e8f04733f822e095919e060fc0e02fdf95af34862ba4de3e8d31c0",
+      "packaging_changes": false,
+      "packaged_sha256": "08e8eb78c4e8f04733f822e095919e060fc0e02fdf95af34862ba4de3e8d31c0"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/quality-gates.md",
+      "origin": "profile/skills/research/klein-explorer/references/quality-gates.md",
+      "source_sha256": "07eee52971d634f04cf97a50fd1cc056440f287011f19d1311b82d73e1a43c43",
+      "packaging_changes": false,
+      "packaged_sha256": "07eee52971d634f04cf97a50fd1cc056440f287011f19d1311b82d73e1a43c43"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/source-routing.md",
+      "origin": "profile/skills/research/klein-explorer/references/source-routing.md",
+      "source_sha256": "b135faec3d82104c0d1186b0504c97ebc34b96d7892c511f0e3e72f19ecb2af4",
+      "packaging_changes": false,
+      "packaged_sha256": "b135faec3d82104c0d1186b0504c97ebc34b96d7892c511f0e3e72f19ecb2af4"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/references/synthesize.md",
+      "origin": "profile/skills/research/klein-explorer/references/synthesize.md",
+      "source_sha256": "47bfbbd65ef71a926477b8a7739f1738924eb57a7bb973a8fcdc937d44e0b6a9",
+      "packaging_changes": false,
+      "packaged_sha256": "47bfbbd65ef71a926477b8a7739f1738924eb57a7bb973a8fcdc937d44e0b6a9"
+    },
+    {
+      "file": "profiles/archimedes/skills/research/klein-explorer/skill.meta.json",
+      "origin": "profile/skills/research/klein-explorer/skill.meta.json",
+      "source_sha256": "8d9a78d91b27db17043f14cb2a8698dcfff6bb5d8ae552f46a6cda1d95b413cc",
+      "packaging_changes": false,
+      "packaged_sha256": "8d9a78d91b27db17043f14cb2a8698dcfff6bb5d8ae552f46a6cda1d95b413cc"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/deal-desk-watchers/SKILL.md",
+      "origin": "profile/skills/software-development/deal-desk-watchers/SKILL.md",
+      "source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "packaging_changes": true,
+      "packaged_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/deal-continuity.md",
+      "origin": "profile/skills/software-development/deal-desk-watchers/references/deal-continuity.md",
+      "source_sha256": "a4f9e570394e57aa784f7cca612c9c03dc82e91ae51685bd63f46aa43ab10d72",
+      "packaging_changes": false,
+      "packaged_sha256": "a4f9e570394e57aa784f7cca612c9c03dc82e91ae51685bd63f46aa43ab10d72"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
+      "origin": "profile/skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
+      "source_sha256": "e8649095c4140010e86899757ae3279f78a478b6e57308b37559ccc7d0a8f2be",
+      "packaging_changes": false,
+      "packaged_sha256": "e8649095c4140010e86899757ae3279f78a478b6e57308b37559ccc7d0a8f2be"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/requesting-code-review/SKILL.md",
+      "origin": "profile/skills/software-development/requesting-code-review/SKILL.md",
+      "source_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "packaging_changes": false,
+      "packaged_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/systematic-debugging/SKILL.md",
+      "origin": "profile/skills/software-development/systematic-debugging/SKILL.md",
+      "source_sha256": "ded2ff04104f93616a347e37d0fd50d7a9f0c2ed4a297db376aa7e60a702d0fe",
+      "packaging_changes": false,
+      "packaged_sha256": "ded2ff04104f93616a347e37d0fd50d7a9f0c2ed4a297db376aa7e60a702d0fe"
+    },
+    {
+      "file": "profiles/archimedes/skills/software-development/test-driven-development/SKILL.md",
+      "origin": "profile/skills/software-development/test-driven-development/SKILL.md",
+      "source_sha256": "632777531687c322ba5134f140a40a122cd850094c706e24c705376cfa8abef3",
+      "packaging_changes": false,
+      "packaged_sha256": "632777531687c322ba5134f140a40a122cd850094c706e24c705376cfa8abef3"
+    },
+    {
+      "file": "profiles/archimedes/skills/web/blocked-page-recovery/SKILL.md",
+      "origin": "profile/skills/web/blocked-page-recovery/SKILL.md",
+      "source_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b",
+      "packaging_changes": false,
+      "packaged_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b"
+    },
+    {
+      "file": "profiles/archimedes/skills/web/blocked-page-recovery/scripts/recover_page.py",
+      "origin": "profile/skills/web/blocked-page-recovery/scripts/recover_page.py",
+      "source_sha256": "22b996996ae2bf252b31cfd2636231f08936729a381dce7ba8bfa4afb8ffe8c6",
+      "packaging_changes": false,
+      "packaged_sha256": "22b996996ae2bf252b31cfd2636231f08936729a381dce7ba8bfa4afb8ffe8c6"
+    },
+    {
+      "file": "tools/deal_desk/production_wrapper.py",
+      "origin": "integration/tools/deal_desk/production_wrapper.py",
+      "source_sha256": "84509a8b3263e63ccc1acd5805334d8c0a38ce201aadbb94d86dd7d0a682fd52",
+      "packaging_changes": true,
+      "packaged_sha256": "c6f2843708a5bd38b6945d09028af0854529455fe47c27394f642ab29af42a0c"
+    },
+    {
+      "file": "tools/deal_desk/email_auth.py",
+      "origin": "hermes@a428f534/plugins/platforms/email/adapter.py (pure parser extraction)",
+      "source_sha256": "bc5d9e974b0a484f39e763ab7ba4005468a23aba4c11f4402d7ed84302f8ef0d",
+      "packaging_changes": true,
+      "packaged_sha256": "fe77e8cda4aac06a92546727c662acc16ae78e467ff08aeab1cc899ff3b53e22"
+    }
+  ],
+  "new_files": "Bootstrap, deployment docs, profile discovery/authority templates, packaging and their tests were authored for this distribution.",
+  "changes": "Profile-local roots and operator-provisioned accounts replace device identities; synthetic fixtures replace case identities; goals/procedures exclude instance history; legacy imports require explicit enrollment; a pure MIT host email-auth parser is extracted with attribution."
+}

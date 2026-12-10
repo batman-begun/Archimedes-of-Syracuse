@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "category": "research",
+  "tags": [
+    "research",
+    "discovery",
+    "source-verification",
+    "critical-thinking"
+  ],
+  "runtime_requirements": [
+    "web-search-or-source-access-for-external-research"
+  ],
+  "license": "MIT"
+}

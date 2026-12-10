@@ -101,3 +101,7 @@ release, settings and cost boundaries.
 
 No experiment result, deployed service, validated business opportunity or
 release is claimed by this roadmap.
+
+## Distribution frontier — 2026-12-10
+
+The local packaging slice now supersedes the documentation-only frontier for repository preparation. See [deployment](DEPLOYMENT.md), [capability coverage](CAPABILITY_MAP.md) and [verification](PACKAGING_VERIFICATION.md). Next operational testing remains a separate bounded clean-device/startup/workflow validation; packaging does not commission runtime or commercial work.

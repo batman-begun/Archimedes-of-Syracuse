@@ -1,0 +1,8 @@
+Archimedes of Syracuse
+Copyright 2026 Archimedes contributors
+
+Original Archimedes code and packaging are licensed under Apache License 2.0.
+Hermes Agent is an external MIT-licensed dependency. The pure email Authentication-Results parser and modified host skills include MIT material; see licenses/Hermes-MIT.txt and retained skill notices.
+HeartBeat 2.0 is an external Apache-2.0 dependency.
+Bundled skill trees may retain MIT or other notices in their LICENSE files;
+those notices govern their original material. Apache-2.0 covers new owner-authorized additions and does not replace third-party terms.

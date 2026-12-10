@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "path": "apple/apple-notes",
+      "source_sha256": "1ba042cb17e3aca06a68415526e926ada464bf873c8592c3326125cd72cb397f",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "apple/apple-reminders",
+      "source_sha256": "ee5084f2d7ec196488bef2c74248fb3d8328d1b2e3277ddda3f0de9da6fc7131",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "apple/findmy",
+      "source_sha256": "e35d4d165daadfd066661df59a202a4159c5df41b77642884d3656830054d6bc",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "apple/imessage",
+      "source_sha256": "bc68b1648e301409bc25b1084ec26766213ca9f3c1b2fd3d3d6ebe3dbde9e967",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "autonomous-ai-agents/claude-code",
+      "source_sha256": "5a5cc2dca7d600700c7c182c5b54a2e427c5d1ec37f70ca84a28d28c83cb44ac",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "autonomous-ai-agents/codex",
+      "source_sha256": "1b15b57bcaba128b83ebe9f050b6873958198a1570bc801d4ca0406fb7e3271d",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "autonomous-ai-agents/computer-use",
+      "source_sha256": "1285c93412beed3b8851595d71f49346aca99b1192b10d913b539035fedd2056",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "autonomous-ai-agents/hermes-agent",
+      "source_sha256": "330ced267c7252fde696e7cb2fbb2d2bcd8e86e66ad2d9214c5b414035ef147d",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a"
+    },
+    {
+      "path": "creative/architecture-diagram",
+      "source_sha256": "0e7e2736aafe052e409c2ad27863d51ef3007c116711e584033787ccb5d99d3f",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/ascii-video",
+      "source_sha256": "3bd3f39985a52954e2693866608bd8105f4dc0efbca5b6baa3045c2b641bda26",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/baoyu-infographic",
+      "source_sha256": "2922677ca6d3c75646cc7bc455ea4f5f6314fc148060ca84d679d624bfdc52ee",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/claude-design",
+      "source_sha256": "7f298ce7f6b6c8bec086821fde283f41b02b10b15caa587c739ad0fe80e96ce7",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/ffmpeg-motion-director",
+      "source_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583"
+    },
+    {
+      "path": "creative/hallmark-web-design",
+      "source_sha256": "f1758741740086833875a9bf192bb9e32146fa95b078612e34bab286548c780d",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "f1758741740086833875a9bf192bb9e32146fa95b078612e34bab286548c780d"
+    },
+    {
+      "path": "creative/hanyu-visual-lab",
+      "source_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf"
+    },
+    {
+      "path": "creative/humanizer",
+      "source_sha256": "887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/manim-video",
+      "source_sha256": "1d01dac6609458644c857adc8f800354ea15ea976ca6ad9e395572470d7298bf",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/p5js",
+      "source_sha256": "3b39b75303e082af69b3f4e2deab7a55b27d60293eff6a561fb627188194a33e",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/popular-web-designs",
+      "source_sha256": "3551eba639022a414cce013b96458bd595bfd6fa1d4c71ad819d36ae8b03edfc",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/songwriting-and-ai-music",
+      "source_sha256": "5dbf92dc336e9b17be45c35c92a5bb307e4655e39a86617f07b7654678f92583",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "creative/wonderanime-gouache-grungecel-image",
+      "source_sha256": "af4f8ebbbca72bbc1bb8e0e2cd7ca1eacd8440848fd7d3420472bf163ee4ca62",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "af4f8ebbbca72bbc1bb8e0e2cd7ca1eacd8440848fd7d3420472bf163ee4ca62"
+    },
+    {
+      "path": "devops/sdlc-review",
+      "source_sha256": "ce90e8a3e145cce69c62880dc85921700110879f9290952d6cec28218503155f",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "economics/economic-exploration",
+      "source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
+    },
+    {
+      "path": "economics/economic-scout-round",
+      "source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
+    },
+    {
+      "path": "email/email-inbox-triage",
+      "source_sha256": "deeade1bb70f8835b2f3158980030b8aa41bb1ea6f798631451c89cfd632bcc8",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "email/himalaya",
+      "source_sha256": "0f6c9bb4c0a5c4f4627e139b6beb2b1ba0addd7145895196528b8125929e3837",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "media/youtube-content",
+      "source_sha256": "b556a0d2a220b46b80eb011619f0c951404f4d6e2edcc8b4847faec512b55132",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "note-taking/obsidian",
+      "source_sha256": "7aea4e8f89f94ab2876d79898d10a5d4cdab31390c53f72ad6934b071179f826",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/document-to-action-items",
+      "source_sha256": "033f65062760ad4a58e6e4fc12340d4fef1c9556dbb075ad93fb4edb333a80ad",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/google-workspace",
+      "source_sha256": "4ab062fe5131d123a6c4f1297e58c7f75b8d517fd282b68547da7ebfabb2a0b9",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/maps",
+      "source_sha256": "775ef9f79be9cd147bc81e0c4a4ef952230a04736a6082f44dbac78554ef89ab",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/meeting-action-items",
+      "source_sha256": "aeeb8fee863a9fc43682d846e39ad35246f891c8b9f84e2696caf5b0f841aeaf",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/microsoft-office",
+      "source_sha256": "4480fab452a19e4342a753f05d0a8036a65260023695ea7b7764d22b6a98dd22",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/pdf",
+      "source_sha256": "11126ee5460ff6b0699514198a46ac7c2ff2dd4c6c03ac99b81ac3f5b9d37cf3",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/product-price-monitor",
+      "source_sha256": "34f52bd40d41e9713918fd88a831d2b457f147e51e1f67a0a07d1d2e05a6917a",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/teams-meeting-pipeline",
+      "source_sha256": "ae1b08f044d7dfd9abb01c643cac3b69e4a3a1cbe7fd5782dd17785964cdc441",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "productivity/universal-project-repository",
+      "source_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096"
+    },
+    {
+      "path": "productivity/weekly-review-planning",
+      "source_sha256": "4c940236f93e3b23f131f776e0f020af2728fe41e06161b327517899a67716e6",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "research/arxiv",
+      "source_sha256": "9b41877bcb64166dc2355a43aedd3198c3e5214af67f09e1d1b717a989d92f72",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "research/behavioral-memory-lab",
+      "source_sha256": "21846a0c3a07ecf4213efa5018de30f637c43e0f49897e8d1c1a75ba7898641a",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "2d8c11642107f6f2bf4a86d1a42a864ba6032960de661af8fa0fc508089d62d3"
+    },
+    {
+      "path": "research/competitor-news-monitor",
+      "source_sha256": "d8fd2a3a26ff45455709595132a092825a48f6c9dd3bcc98b06c1a43eaa7fcca",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "research/grounded-citations",
+      "source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
+    },
+    {
+      "path": "research/klein-explorer",
+      "source_sha256": "f80a6d9fc97a81328ad7a88b78c3de67d81478d5303cf5bc1f5d026235474bd5",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec"
+    },
+    {
+      "path": "social-media/xurl",
+      "source_sha256": "5457319ee337284b1152dc9f60146c72685ade489299afed08e0b46ca5a97080",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/codebase-inspection",
+      "source_sha256": "d62554263461919dff7d77c3c0c284c2190c894f312a84d7a770a030dab642dc",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/deal-desk-watchers",
+      "source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "delivery": "included-custom",
+      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
+      "packaged_skill_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
+    },
+    {
+      "path": "software-development/dogfood",
+      "source_sha256": "b0c93d87d160da63ad489743880bdcee634ccb7f5b68c15a668ef80048b37916",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/github",
+      "source_sha256": "9d70e7c842fe7db75b5a50526552a69862f5bcfc1e59aa93785241649a09d5a3",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/requesting-code-review",
+      "source_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33"
+    },
+    {
+      "path": "software-development/simplify-code",
+      "source_sha256": "cccb4606a8e156f420707fc82d3bc16b6377967519792f53da599260899bd27a",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/spike",
+      "source_sha256": "573d8fc0d6699eaf5308e742402bc02c883152ffeebe14607f164c6c538495c2",
+      "delivery": "hermes-pinned",
+      "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
+    },
+    {
+      "path": "software-development/systematic-debugging",
+      "source_sha256": "ded2ff04104f93616a347e37d0fd50d7a9f0c2ed4a297db376aa7e60a702d0fe",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "ded2ff04104f93616a347e37d0fd50d7a9f0c2ed4a297db376aa7e60a702d0fe"
+    },
+    {
+      "path": "software-development/test-driven-development",
+      "source_sha256": "632777531687c322ba5134f140a40a122cd850094c706e24c705376cfa8abef3",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "632777531687c322ba5134f140a40a122cd850094c706e24c705376cfa8abef3"
+    },
+    {
+      "path": "web/blocked-page-recovery",
+      "source_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b",
+      "delivery": "included-custom",
+      "upstream_license": "MIT",
+      "packaged_skill_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "entrypoint": "goals/README.md",
+  "authority_rule": "Orientation templates are not live permission or progress.",
+  "goals": [
+    {
+      "goal_id": 1,
+      "record_id": "ARCHIMEDES-GOAL-1",
+      "section": "archimedes.goal1",
+      "canonical": "goals/GOAL_1/GOAL_1_MAKE_MONEY.md",
+      "revision": 1,
+      "sha256": "5edc2ddb811ad1d3d447bd35a275aa9732180b323ef3a495845f16bcae93f608"
+    },
+    {
+      "goal_id": 2,
+      "record_id": "ARCHIMEDES-GOAL-2",
+      "section": "archimedes.goal2",
+      "canonical": "awareness/GOAL_2.md",
+      "revision": 1,
+      "sha256": "88983998f5b83fe0d950479a4cd6a9285a04cdd6ad5d36c8945480b80f528c46"
+    },
+    {
+      "goal_id": 3,
+      "record_id": "ARCHIMEDES-GOAL-3",
+      "section": "archimedes.goal3",
+      "canonical": "goals/GOAL_3/GOAL_3_OWNED_TIME.md",
+      "revision": 1,
+      "sha256": "2de23c197545c56b4842a8d831e0649f322bf3e2518efa548c1f88e5fdd9c5e0"
+    }
+  ]
+}

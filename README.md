@@ -1,28 +1,43 @@
 # Archimedes of Syracuse
 
-> Give intelligence room to wonder, not just work to do.
+Archimedes combines legitimate economic work, source-grounded continuity and protected discretionary exploration. This repository packages its reusable mechanisms and clean profile templates for a **new Hermes instance**. Original Archimedes code is Apache-2.0; bundled notices and dependency licenses retain their scope.
 
-**Live-agent design proposal v0.2 — 2026-11-28.** Status: conceptual objectives accepted; detailed operating design packaged for founder review. Implementation not started. No runtime, profile, plugin, market access, commercial activity, account, payment or autonomous execution is authorized. Project ID: `ARCHIMEDES`.
+The package includes identity/goals, versioned projects/subgoals/tasks, an offline controller, Deal Desk storage and adapters, behavioral-memory experiments, metadata-only metering, custom skills, pinned Hermes/HeartBeat sources, bootstrap, doctor, update and rollback. It contains no instance tasks, jobs, sessions, learned memory entries, buyer records, credentials or logs.
 
-## Mission
-Archimedes is a persistent AI agent intended to (1) discover and pursue legitimate ways to create value in the economy, (2) continue responsibilities and open loops between human messages, and (3) retain protected discretionary time for reflection, wandering, play and creation. This is a behavioral and operational design, not an assertion of consciousness or intrinsic desire.
+## Prepare a new installation
 
-The project has no configured income target. The former USD 200 figure was a dummy planning value and is retired. Economic results must distinguish receipts, costs, founder subsidy, human labor, intervention and repeatability. Familiar work is allowed; unusual or semi-physical opportunities may be explored without being privileged merely for novelty. Revenue never grants the agent a right to continue operating.
+Initial target: macOS arm64. Bootstrap/offline checks need Python 3.11+ and Git; the pinned Hermes host needs Python 3.14 and its upstream dependency environment. Linux, Windows, clean-device runtime and model efficacy have not been validated.
 
-Fixed 20/30/50 allocation is retired. The proposed policy is a protected own-time floor plus an adaptive pool: committed work is handled first, livelihood work competes for flexible capacity, and at least one bounded own-time block per review window is preserved unless the founder explicitly changes the policy. See [live-agent design](docs/07_LIVE_AGENT_DESIGN.md).
+```sh
+git clone https://github.com/batman-begun/Archimedes-of-Syracuse.git
+cd Archimedes-of-Syracuse
+python3 bootstrap.py verify
+python3 bootstrap.py fetch-dependencies --destination "$HOME/.local/share/archimedes/dependencies"
+python3 bootstrap.py plan --home "$HOME/.hermes/profiles/archimedes" \
+  --dependencies "$HOME/.local/share/archimedes/dependencies"
+python3 bootstrap.py install --home "$HOME/.hermes/profiles/archimedes" \
+  --dependencies "$HOME/.local/share/archimedes/dependencies"
+python3 bootstrap.py doctor --home "$HOME/.hermes/profiles/archimedes"
+```
 
-## Reading order
-1. [Research charter](docs/01_RESEARCH_CHARTER.md)
-2. [Conceptual architecture](docs/02_ARCHITECTURE.md)
-3. [Governance and treasury](docs/03_GOVERNANCE_TREASURY.md)
-4. [Experimental protocol](docs/04_EXPERIMENT_PROTOCOL.md)
-5. [Roadmap and handoff](docs/05_ROADMAP.md)
-6. [Decision register](docs/06_DECISIONS.md)
-7. [Live-agent design proposal](docs/07_LIVE_AGENT_DESIGN.md)
+Install requires a **new path**. If that profile already exists, choose a different disposable path for evaluation. Read [DEPLOYMENT.md](docs/DEPLOYMENT.md) for dependency installation, provider onboarding, the manual startup gate and update/rollback. Downloading a ZIP also works: the package bootstrap does not require Git history in this repository; Git is used to fetch pinned external sources.
 
-## Scope
-One logical agent; Hermes is the candidate runtime and HeartBeat 2.0 is the preferred scheduling candidate, both requiring implementation-time verification. The initial slices remain offline and read-only. Later external activity, if approved, proceeds through a staged capability envelope: public reconnaissance, exact-revision human approval, narrow delegated actions, and named human/service partners for semi-physical work. A clean Hermes profile is the chosen initial context boundary, not a security sandbox. Human authority over lifecycle, credentials, spending, approvals, revocation and stop is unconditional. No live activity is authorized by this document.
+Bootstrap creates files only. HeartBeat, background review and curator start disabled; there are no jobs or connector/model settings. No service, model call or external action starts during installation. A profile is a context boundary, not a host sandbox.
 
-## Current handoff
+## Inspect and verify
 
-Start with [STATE.md](STATE.md), then use [PROJECT.json](PROJECT.json) or [AGENTS.md](AGENTS.md) to find the governing records.
+```sh
+python3 -B packaging/run_offline.py core
+python3 -B packaging/run_offline.py work
+python3 -B packaging/run_offline.py memory
+python3 -B packaging/run_offline.py awareness
+```
+
+These commands use isolated homes, synthetic data and denied network/native execution. [Verification evidence and limits](docs/PACKAGING_VERIFICATION.md) distinguish an offline package check from a fresh-device runtime test.
+
+- [Capability and source map](docs/CAPABILITY_MAP.md): what is shipped, inherited and still unverified.
+- [Deployment and operations](docs/DEPLOYMENT.md): reconstruct, provision, diagnose, update and roll back.
+- [Manifest](packaging/MANIFEST.json), [source provenance](packaging/SOURCE_PROVENANCE.json), [skills](packaging/SKILLS.json), [dependency pins](dependencies.lock.json).
+- [Current handoff](STATE.md), [charter](docs/01_RESEARCH_CHARTER.md), [governance](docs/03_GOVERNANCE_TREASURY.md), [decisions](docs/06_DECISIONS.md).
+
+Historical design documents remain for provenance. The distribution does not claim autonomous income, continuous cognition, measured learning gains, enterprise readiness or operation without Hermes.

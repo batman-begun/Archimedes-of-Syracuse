@@ -1,0 +1,14 @@
+{
+  "version": "1.2.0",
+  "category": "project-management",
+  "tags": [
+    "project-management",
+    "handoff",
+    "repository",
+    "verification"
+  ],
+  "runtime_requirements": [
+    "optional:python3-for-cli"
+  ],
+  "license": "MIT"
+}

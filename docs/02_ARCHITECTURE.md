@@ -1,5 +1,7 @@
 # 02 — Conceptual architecture
 
+Current distribution implementation and host dependency map: [CAPABILITY_MAP.md](CAPABILITY_MAP.md). The design below is retained as the historical proposal; implemented, configured and runtime-verified claims must be read from the capability map and verification record.
+
 Status: proposed. Candidate runtime: Hermes, with a mock adapter first. Installation, model, versions and quotas require separate verification.
 
 ```mermaid

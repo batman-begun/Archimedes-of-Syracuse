@@ -1,0 +1,33 @@
+---
+name: behavioral-memory-lab
+description: Use when testing learned work behavior. Compare choices.
+version: 0.1.0
+author: Archimedes
+license: Apache-2.0
+metadata:
+  hermes:
+    tags: [continuity, evaluation, work]
+    related_skills: [klein-explorer, hermes-agent]
+---
+# Behavioral Memory Lab
+
+## When to Use
+When an authorized work task is testing whether an observed correction changes later choices, or inspecting this lab's experimental state.
+
+Profile-local Archimedes work experiment: `$HERMES_HOME/mechanisms/behavioral-memory/README.md` and `STATE.md`. This skill makes the harness discoverable; the skill is not the memory store, permission, or a trigger.
+
+- Keep this in the work lane. Do not load/use it in owned-time, schedule it, harvest transcripts, reactivate the stopped G2 pilot, or alter canonical instructions. No archive cleanup is part of the lab.
+## Evaluate changed choices, not accumulated records
+
+1. Start with one sourced prior mis-choice and the later decision it should change. Sanitize a short work-note paraphrase; keep raw transcripts, private material and owned-time content out of experiment inputs. Reuse existing state and evaluation mechanisms before building another memory layer, because an archive or startup readback does not establish changed behavior.
+2. Freeze the candidate advisory before inspecting held-out cases. When an independent author is available, give that author the sanitized failure and acceptance criteria, not the candidate text or outcomes. Freeze cases, key and scoring before live calls; record their byte hashes and the author's actual context/isolation limits. Include novel matching cases, near-miss exceptions, literal-source-recall cases and authority boundaries. Do not tune cases or the rule after seeing outcomes.
+3. Validate the actual case schema, action-ID uniqueness, case/key coverage and admissible expected choices before launching. Keep the sealed key, category labels and scoring rationale out of model queries; tests must reject accidental key fields. Use a short selected action and decision justification, not a reasoning trace. Fixture passes establish evaluator wiring only.
+4. Compare against the functioning current-context baseline, not deliberately weakened startup. Keep model, route, tool exposure and dependency closure identical across fresh sessions; vary only the candidate advisory and counterbalance call order. For native launches, check the installed admission contract—including allowed source labels—before writing a runner; a plausible CLI flag value is not evidence it is accepted. Verify saved inputs, prompt identity, actual route and tool events rather than trusting launch arguments. Label tool-free choice tests separately from completed tool-using work and manual fresh-context return separately from autonomous wake or reboot recovery.
+5. Separate loaded dependencies from broad filesystem inventories before admission: mutable usage counters and unopened skill references are not necessarily model context. Pin actual serialized native system prompts and tool snapshots as well as authored inputs. If a guard halts on drift, preserve its original record; reconcile exact completed sessions and effects before any continuation, and disclose a scoped gate correction rather than silently changing expected hashes. Never reinterpret an operator stop as a technical guard exception.
+6. Freeze and enforce the sequential-admission lifecycle criterion before launch; if the contract requires finalization, verify ended_at before the next admission rather than equating stream success/no worker lease with closure. Later cleanup reconciles current state but cannot retroactively satisfy a missing earlier gate. Close out from canonical read-only evidence before attempting cleanup: a zero-exit one-shot with no worker/turn lease may still have ended_at unset and later finalize through native orphan cleanup. Generate an additive timestamped final readback, preserve earlier receipts, and skip cleanup RPCs when every exact target is already finalized with no active work. If cleanup remains necessary and authorized, use supported profile-explicit APIs; never forge DB status or resend a prompt. Normalize cached/noncached token conventions before comparisons, and keep subscription metadata separate from actual bills and host/reviewer overhead. Load `hermes-agent` and follow **Native-run closeout and finalization** in its linked **Durable & Background Systems** reference for the ordered verification recipe.
+7. Reject failed, partial, tool-using or malformed runs as ineligible; leave missing pairs incomplete rather than scoring them as wrong or zero. Recompute the comparison from exact eligible outputs and the frozen key, verify it against the saved summary, and report paired choices/gains/regressions by matching/exception/boundary group. Keep the baseline when gain is absent, measurement is invalid or an exception regresses. When both arms reach the ceiling, report no measured incremental gain on a nondiscriminating set—not that learning is impossible or the original work error is solved. Preserve the frozen set instead of tuning it or spending unused admissions to obtain a positive result. A small positive result warrants independent review, not global promotion; recall improvement, successful startup and more records are not transfer evidence.
+8. Record a material negative result as a sourced learning delta: prior expectation, observed comparison, revised understanding and the next choice it changes. Keep this separate from task progress and receipts, and do not manufacture an episode for an uneventful run. Separate independently accepted repairs from an experimental gate still under review; neither partial acceptance nor a good response closes the whole package.
+
+## Existing lab operations
+- Run `python3 -B memory_cli.py demo` from the lab for a disposable mechanical check; `./run_live.sh live-probe --scope planning` sends only the built-in generic fiction to the existing subscription. Any other submitted material must be an explicitly admitted, reviewed and sanitized short work note, never raw chat or owned content. Default to shadow evaluation; no global adoption from a tiny smoke test.
+- An explicitly authorized work task may render the applicable packet via `python3 -B memory_cli.py render --lane work --scope <planning|delivery|economics>`. Use only nonempty output, as advisory context subordinate to current authority. Empty is a valid result; do not restore a rule from an old transcript or receipt. Confirm state using `status`; `stop` disables new rendering and commits, and `rollback` does not turn a stopped store back on.

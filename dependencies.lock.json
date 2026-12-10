@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "dependencies": {
+    "hermes-agent": {
+      "repository": "https://github.com/NousResearch/hermes-agent.git",
+      "commit": "a428f5344f777ccafe389c79d5b09384abef1437",
+      "version": "0.23.5",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "pyproject.toml": "d018a56c3a520b9afeb92e2211501eb98451dd0d3658db899bc58343c8d781eb",
+        "uv.lock": "3501084a326b186971ee09b03a202a6972019dff89dc127bf8506153d05c9b11"
+      }
+    },
+    "heartbeat2": {
+      "repository": "https://github.com/electricsheephq/heartbeat2.git",
+      "commit": "0203250ece2a9c6e0ce0a7cbd5a4448f29800a49",
+      "version": "0.5.3",
+      "license": "Apache-2.0",
+      "files": {
+        "LICENSE": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+        "plugin.yaml": "13f6b43e01cfb30887618474d14979a7e2d14609d5a36d3208d682110bc5d6a7"
+      }
+    }
+  },
+  "python": "3.14 for the pinned Hermes host; >=3.11 for stdlib offline bootstrap",
+  "initial_target": "macOS arm64; other POSIX targets unverified"
+}

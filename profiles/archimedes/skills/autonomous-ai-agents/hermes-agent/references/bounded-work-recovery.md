@@ -1,0 +1,47 @@
+# Completion-first work packages and exceptional recovery
+
+Use when designing bounded agent-managed work or diagnosing execution limits and interruptions. This is methodology, not authority to launch automation.
+
+## Primary path: finish a meaningful package
+
+- Organize normal execution around small, independently acceptable outcomes, not rescue of an oversized unfinished task. Treat recovery as an exceptional branch. Preserve this user's distinction explicitly when discussing the architecture.
+- Define a package by ready inputs/source versions, one useful output, scoped effects/write-set, affordable acceptance checks and a resource envelope including orientation, execution, verification and commit. Match detail to consequence; do not require a large manifest for a trivial local action.
+- Split on outcome and uncertainty boundaries, not individual tool calls. Keep minimum verification with implementation. If the method is unknown, first admit a bounded discovery package with a specific question and finite evidence/search scope. Unknown or blocked is not done unless an evidence-limited conclusion was an explicit discovery deliverable.
+- Preserve end-to-end project acceptance. Local package success is not integrated-system success. Use explicit dependencies so only ready packages run; do not claim every task can be independent. Keep downstream readers off unaccepted intermediate state, and preserve independent committed results when another package fails.
+- Plan the near-term frontier in detail instead of pre-expanding the entire project into microtasks. Prefer a thin dispatcher over a continuously reasoning planner. A package does not require a new thread, subagent, model invocation or separate log file; reuse workers/stable context and deterministic code where appropriate.
+- Choose granularity by total cost per verified useful result: decomposition, context acquisition, inference, tools, validation, coordination and integration all count. Split packages with observed uncertainty/overruns; merge adjacent overly trivial packages when coordination dominates. Do not optimize package count or done rate as proxies for project progress.
+- Aim to make self-imposed scope/context/budget truncation rare, without promising network, provider or permission failures cannot occur in a tiny package. Make effects narrow and recovery cheap; never equate small with harmless or claim external multi-effect atomicity without a supporting transaction/idempotency contract.
+- Keep stop/revocation and aggregate budgets above package scheduling. Protected taskless own time is not a work package or mandatory maintenance lane.
+
+### Local profile package harness v0.1
+
+When the active Archimedes profile contains `$HERMES_HOME/goals/bin/goal_work.py`, first read `$HERMES_HOME/goals/README.md` and `WORKFLOW.md`; use the installed package contract rather than inventing a new task board. One task record is one meaningful package, not one tool call/thread. Fill `checkpoint` with exactly one line each for `Inputs:`, `Deliverable:`, `Write scope:`, and `Dependencies:` (`none` or comma-separated same-goal completed task IDs); record actual authority, budget or `unspecified`, one next action and observable acceptance checks. The example at `goals/templates/task-package.example.json` is deliberately non-executable.
+
+For a package in `ready`, run `python "$HERMES_HOME/goals/bin/goal_work.py" package-check <id>`, then reassess authority, scope, usefulness and total budget yourself; only then version-update it to `active` before acting. For work awaiting acceptance, update to `needs_review`, add actual evidence pointers, and run `package-check <id> --completion`. Independently inspect evidence/artifacts and compare them with acceptance before marking `completed`. These commands are structural checks only: they do not grant permission, prove evidence, enforce actual runtime budgets, acquire a lease, schedule work or provide a sandbox. Execute sequentially with one owner in v0.1. Do not retrofit completed/historical records, activate Kanban, or restart stopped pilots merely to use this workflow.
+
+## Diagnose exceptional failure before replacing a thread
+
+1. Read the exact conversation and relevant receipts. History tools may return bookends or truncate individual tool results; recover bounded original records from the active profile's SQLite store in read-only mode when needed. Distinguish owner messages from bootstrap, scheduler and runtime messages stored with user role. Avoid dumping prompts, secrets or full tool payloads when compact original evidence is sufficient.
+2. Verify where the limit lives: one turn, session context, provider rate/quota, workflow, profile or operator lifecycle. Inspect the original session-creation request and installed source; a cumulative tool counter is not a per-turn cap. Do not claim a fresh thread resets or fixes a limit without evidence.
+3. Reconcile three outcomes separately: effects durably committed, reporting acknowledged, runtime turn successfully finalized. A successful respond tool can precede an interrupted turn; an interrupted turn can have verified files. Read the typed final reason and relevant scheduler ledger rather than trusting a silence marker, final prose or process exit code alone.
+4. Inspect fallback failures separately. A max-iteration summary can itself fail, including provider permission errors. Do not turn a 401/403 into an automatic retry or client-identity workaround. Do not infer the exact request-path incompatibility until it has been traced.
+
+## Design the smallest continuation mechanism
+
+- Keep authority/lifecycle, work progress, execution metadata and learning history distinct. Reuse canonical task/checkpoint records; do not build a rival task ledger merely to add recovery.
+- Treat conversations as replaceable execution segments. Apply automatic recovery only to explicitly agent-managed work within its existing grant, not to arbitrary user-owned chats.
+- Reserve model iterations and time for meaningful episode/checkpoint writes, acknowledgment and a normal final answer. Budget mandatory skill/schema/protocol reads too. A tool call at the cap still needs a model call to consume its result. Remove redundant patch-then-rewrite sequences and routine full verification-bundle reads before increasing limits.
+- Do not depend on an end-of-budget model summary for the only durable checkpoint. Use supported pre-cap warnings where available, without treating the warning as guaranteed model compliance or an extension of the cap.
+- Put recovery admission outside the worker turn that can exhaust its tools. Prefer deterministic lifecycle hooks plus existing scheduler/dispatcher reconciliation, not another continuously reasoning watchdog or one polling agent per thread. A finalization hook alone does not cover crashes before the hook.
+- Prefer reconcile-without-replay, then a smaller next turn in the same session, then bounded transient retry, then session rollover only for a real session/context need. Normal waiting, quiet hours, exhausted global budget and no_change are not faults to repair.
+- Rollover requires one durable continuation intent, stable creation identity where supported, one active owner, checkpoint version/generation and a lease. Fence the old writer; do not assume /new ends every old execution. Reconcile uncertain creation before making another session. Carry a bounded handoff with current authority, checkpoint version, verified results, unknown effects, next action and source pointers, not the full transcript.
+- Preserve stable business-effect idempotency keys across attempts. A local lock cannot guarantee exactly-once external effects. Reconcile unknown outcomes or block non-idempotent replay.
+- Count recovery, underlying retries, successors, auxiliary judges and delegated work inside the same workflow and applicable operator/profile budgets. Persist counters across sessions and restarts. Permission/quota denial, expiry, pause and revocation are never authority to reset limits through another process, profile or provider identity.
+- Bound retries per stable failure signature, rollover count, concurrency and cumulative resources. Open a circuit breaker on repeated no-progress; reset a progress counter only when verified task state advances, not after a new summary, log or thread. A new external event may justify reconsideration; a repeating timer alone does not.
+- Log meaningful transitions once and aggregate identical errors. Bound retention without deleting receipts, idempotency or stop evidence still needed. Keep routine no-change silent and avoid compulsory autobiographical episodes or borrowing protected own time for maintenance.
+
+## Verify without overclaiming
+
+For an authorized implementation, test pre/post-commit interruption, report-only failure, duplicate admission, stale workers, unknown side effects, fresh-context correction recall, aggregate cap exhaustion, repeated no-progress, and stop/revoke/expire races. Verify restart separately from machine reboot. Historical trace assertions and offline policy tests are not live recovery evidence. A shorter handoff does not prove lower total tokens/cost; include retrieval, caching, calls, tools, latency, sessions, logs and unpriced usage.
+
+Keep incident-specific evidence and proposed thresholds in project records. Do not activate a proposed policy or resume a STOPPED/REVOKED/EXPIRED workflow while merely investigating or documenting it.

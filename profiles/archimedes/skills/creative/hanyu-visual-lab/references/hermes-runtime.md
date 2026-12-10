@@ -1,0 +1,8 @@
+# Hermes runtime and input boundaries
+
+- Check Python 3.10+ in the interpreter actually used. Schema validation/unit tests can work without Playwright; PNG output additionally needs Playwright, a usable Chromium runtime, fonts with the needed Chinese/Vietnamese glyphs, and visual QA. A successful skill load or validator run proves none of those rendering conditions.
+- Require every item ID, memory ID and crop `--ids` value to be an exact safe filename stem, for example `[A-Za-z0-9][A-Za-z0-9_-]*`. Reject path separators, absolute paths, dots/dot traversal and duplicate IDs before passing input to the bundled scripts. Do not silently renumber source-locked data: obtain a valid mapping or report the blocked input.
+- The bundled validator checks missing/duplicate IDs but does not enforce safe filename stems. `make_html()` joins IDs into illustration lookup paths, and `slice_art_sheet.py` joins crop IDs into output paths. Treat this as an upstream input-boundary limitation, not a fixed or sandboxed implementation.
+- Reject symlinked illustration files/directories and verify resolved image paths remain inside the authorized art root. Use only approved local assets. Do not load arbitrary external lesson/art bundles as trusted input.
+- Use a fresh output directory: imports, HTML, PNG, QA and crop outputs can overwrite the named existing files. Keep temporary work in the active profile's resolved scratch workspace.
+- The PNG launcher uses `--no-sandbox`; do not treat it as a browser security boundary for hostile content. Do not execute it on untrusted data without appropriate isolation. No image-provider invocation or dependency installation is implied by loading this skill.

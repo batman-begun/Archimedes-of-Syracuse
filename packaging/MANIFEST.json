@@ -1,0 +1,1338 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "lifecycle": "INERT",
+  "files": [
+    {
+      "source": "profiles/archimedes/.env.example",
+      "destination": ".env.example",
+      "sha256": "1ab5c08c43e1e79736ac6543dc450718cd203c46a991ebd4588ba87374446c94",
+      "ownership": "user-template",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/README.md",
+      "destination": "README.md",
+      "sha256": "349c61c35f33051b78bdbf48d50e9af4962bc998409f055f8d649e6bea53aa33",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SOUL.md",
+      "destination": "SOUL.md",
+      "sha256": "0dbb4a77d08a5e470d926b32fb7082c96243f080f209b781c40f2804f282278a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/awareness/GOAL_2.md",
+      "destination": "awareness/GOAL_2.md",
+      "sha256": "88983998f5b83fe0d950479a4cd6a9285a04cdd6ad5d36c8945480b80f528c46",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/awareness/README.md",
+      "destination": "awareness/README.md",
+      "sha256": "01af4603800fa9efc7065212939c6095c41dfccffdc4736ce53c53205db33ee9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/config.yaml",
+      "destination": "config.yaml",
+      "sha256": "bd8bc1fcdc2efe8d84358ea1f925818aec5b83a84133060e8a5b983003ffea4b",
+      "ownership": "user-template",
+      "executable": false
+    },
+    {
+      "source": "LICENSE",
+      "destination": "distribution/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "NOTICE",
+      "destination": "distribution/NOTICE",
+      "sha256": "58c0f3c2c44eb49fd1133b2a2a40b863bb521d9c23702f9e94c2ae75ca5eb6e9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "packaging/SKILLS.json",
+      "destination": "distribution/SKILLS.json",
+      "sha256": "1b8d8af2dc2f8d4225c244f7678dc7d6ba5909e816bb6afb0d5581155bc49c89",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "dependencies.lock.json",
+      "destination": "distribution/dependencies.lock.json",
+      "sha256": "1e514784115e4b7316b7ad5c3736e9bb8581f8ba4ee8fc41c9c3d16edd071bd7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "licenses/Hermes-MIT.txt",
+      "destination": "distribution/licenses/Hermes-MIT.txt",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/GOAL_1/GOAL_1_MAKE_MONEY.md",
+      "destination": "goals/GOAL_1/GOAL_1_MAKE_MONEY.md",
+      "sha256": "5edc2ddb811ad1d3d447bd35a275aa9732180b323ef3a495845f16bcae93f608",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/GOAL_1/OPERATING_CONSTRAINTS.md",
+      "destination": "goals/GOAL_1/OPERATING_CONSTRAINTS.md",
+      "sha256": "25a3bee83ff5872280a4e268bd46a0f7a519e7ed1fc6ba0f55f832fdc6696fb7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/GOAL_3/GOAL_3_OWNED_TIME.md",
+      "destination": "goals/GOAL_3/GOAL_3_OWNED_TIME.md",
+      "sha256": "2de23c197545c56b4842a8d831e0649f322bf3e2518efa548c1f88e5fdd9c5e0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/HANDOFF.md",
+      "destination": "goals/HANDOFF.md",
+      "sha256": "314e01293559c203852dab229fd1d65f834686aed343a501f76ac988aacc5f87",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/INDEX.json",
+      "destination": "goals/INDEX.json",
+      "sha256": "f72d8da1aafd77fe9c5892008efcfe83a698308f1e47c82e388eed396cd4d76f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/README.md",
+      "destination": "goals/README.md",
+      "sha256": "3dd1048ca59e94482ca503934729d4fd72cba1f29d236de3913aace27f94fc86",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/WORKFLOW.md",
+      "destination": "goals/WORKFLOW.md",
+      "sha256": "48f7aaf575ffbea4b01f8fff51275e58cb5b1a5b13524e6b35f63aa0bbbef153",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/bin/goal_work.py",
+      "destination": "goals/bin/goal_work.py",
+      "sha256": "93a81e271678a2053fb06bb6cdbd54881902e1fc027cbb020fbc32573cc359d8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/templates/project.example.json",
+      "destination": "goals/templates/project.example.json",
+      "sha256": "a536522ab9a3056dc7b4179e4f210dcdee9b17b5ad76ffe8f6298d68d19bcf20",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/templates/task-package.example.json",
+      "destination": "goals/templates/task-package.example.json",
+      "sha256": "f85f8bd8f1820bd65eb0f3713afa7d547a9abd36ac48d29360bc3858353f5310",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/templates/update.example.json",
+      "destination": "goals/templates/update.example.json",
+      "sha256": "a44aea172756eeccee9d431ccd42edbf8dfa4d71d69d9b1532b3a5f39114a00b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/goals/tests/test_goal_work.py",
+      "destination": "goals/tests/test_goal_work.py",
+      "sha256": "57d05538978869ccb205fe66d314c1b16a68906816b9c5f419f4f13f395a0f7b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/knowledge/economics/GENERAL_ECONOMICS.md",
+      "destination": "knowledge/economics/GENERAL_ECONOMICS.md",
+      "sha256": "e9c9db96777da49b4b8042d9a68473ea10d3f1306c1548dc868f3024782afe9f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/knowledge/economics/README.md",
+      "destination": "knowledge/economics/README.md",
+      "sha256": "a34c88d4a079f29f7b198d8cd048138ee9a7c4f4db017c3f68eb5e969ff21d7c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/__init__.py",
+      "destination": "lib/archimedes/__init__.py",
+      "sha256": "d18ccaa6d9a2aafd4d9fe3105ef0b03dc8755588770de57da198c9598668b4a8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/__main__.py",
+      "destination": "lib/archimedes/__main__.py",
+      "sha256": "fe9af4cc7cd0f06a6909ec857654f0426dbb71d706e128689eaea32f125112c0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/cli.py",
+      "destination": "lib/archimedes/cli.py",
+      "sha256": "61b2efebff74ede95cea4ae6550f4c49f2c3bbf4963cdd2054f5f525b3e5b8d5",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/controller.py",
+      "destination": "lib/archimedes/controller.py",
+      "sha256": "428952a62d24896dacfb7a6e203cbf0ca570fee7ae56840ef2d81fb55fa88315",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/model.py",
+      "destination": "lib/archimedes/model.py",
+      "sha256": "f91b828620fd2a46a02d1db6393fe7d7e60c00fab10908c9c1dcbca6d892dbd8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/tool.py",
+      "destination": "lib/archimedes/tool.py",
+      "sha256": "77cd9f8a4f96bbbed1d259db8b77744de09eaa0ccc9c14accfa2c0143f5e0172",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "archimedes/verifier.py",
+      "destination": "lib/archimedes/verifier.py",
+      "sha256": "c68aa06fdc476717bd7659df4a078de0e01eb5b17c932e5a442878269c7a93c6",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/__init__.py",
+      "destination": "lib/tools/__init__.py",
+      "sha256": "81dbf5183c9ed575ba700cb5814f23c7d6dff9579f88bd0b847ec710c47e2a54",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/__init__.py",
+      "destination": "lib/tools/deal_desk/__init__.py",
+      "sha256": "5865c68cd3513f3c6f6a490d1055f3d0ac0a04ddf0e489f9534d4840e8a05cb9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/canary.py",
+      "destination": "lib/tools/deal_desk/canary.py",
+      "sha256": "603c532f4f0194e60e4c10e0f2dfe4edb9619f2b9aea285287856e0e62cb17e9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/channels.py",
+      "destination": "lib/tools/deal_desk/channels.py",
+      "sha256": "5317d916de58fcdfbf481d7c4509d79a0efa264f5a4ad21c3ab0b9a11f63b6d7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/cli.py",
+      "destination": "lib/tools/deal_desk/cli.py",
+      "sha256": "c1d725f6062d0733bc91c945a12d38f9351d7af3c18436b4f700cd98441ee7f3",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/colony_adapter.py",
+      "destination": "lib/tools/deal_desk/colony_adapter.py",
+      "sha256": "7b1c90f5aa7d191baa82428e16bde2a2c32970f7984b21f4649cb2c40c5d867f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/continuation.py",
+      "destination": "lib/tools/deal_desk/continuation.py",
+      "sha256": "7e103613d6359d1afc8217f0193a29d16c25a4f67ca12b9e6e20430f5d9b7c85",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/dispatcher.py",
+      "destination": "lib/tools/deal_desk/dispatcher.py",
+      "sha256": "bcdcdc7b3cde6b717ac4c7d2b39ddd9bea6713aba20bbcd2fc29041ffa6b958d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/email_auth.py",
+      "destination": "lib/tools/deal_desk/email_auth.py",
+      "sha256": "fe77e8cda4aac06a92546727c662acc16ae78e467ff08aeab1cc899ff3b53e22",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/followup.py",
+      "destination": "lib/tools/deal_desk/followup.py",
+      "sha256": "9436bb6f5da04e67a6a15c7db4bdef117a6f0384a611090c9262e314e8fd4183",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/gmail_adapter.py",
+      "destination": "lib/tools/deal_desk/gmail_adapter.py",
+      "sha256": "b06de705485f5587283c3f04cb361112045c06916916785b1b63ead1a524fec8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/health.py",
+      "destination": "lib/tools/deal_desk/health.py",
+      "sha256": "b868dc808f74e74f0f78e4c5debd64f861ccd3acf7d611a5f248445c34007248",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/importer.py",
+      "destination": "lib/tools/deal_desk/importer.py",
+      "sha256": "008d74990639386dcc1a97bf65bfab71ee3f388db646251b44dfabe8f4835c1b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/launcher.py",
+      "destination": "lib/tools/deal_desk/launcher.py",
+      "sha256": "e50593a8f3906de0ef3e98839ab8b0302d6ce68529f5cbdbc6c005c7e6fdd856",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/monitor.py",
+      "destination": "lib/tools/deal_desk/monitor.py",
+      "sha256": "a803e29ab5936b80fec152d100a2466a1f550f710e016a2b41f342c14447b21c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/outbound.py",
+      "destination": "lib/tools/deal_desk/outbound.py",
+      "sha256": "f128c6da6cf6cac4fdde13b43a954ecd9adb7df0ed5b99ee1cafe66abe619885",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/production.py",
+      "destination": "lib/tools/deal_desk/production.py",
+      "sha256": "2290ae2c2004d968d8d357e23dc74f1670b094c0999b19ff9d6b3354e2c8cba9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/production_wrapper.py",
+      "destination": "lib/tools/deal_desk/production_wrapper.py",
+      "sha256": "c6f2843708a5bd38b6945d09028af0854529455fe47c27394f642ab29af42a0c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/runtime.py",
+      "destination": "lib/tools/deal_desk/runtime.py",
+      "sha256": "11803480991f86498242e713099ddbebab9e58dbef44be28e3f1858ed5dd0863",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/scheduled.py",
+      "destination": "lib/tools/deal_desk/scheduled.py",
+      "sha256": "d4cb171dc709fdd01c8140ccfbda917cd5165157884e4113f456620e7d2aff0f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "tools/deal_desk/store.py",
+      "destination": "lib/tools/deal_desk/store.py",
+      "sha256": "886ba50cc545d9a6be1cc1828f395d86fc631e79d117ecd104cf7b881d01f3cb",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/awareness/keep_pilot_attached.py",
+      "destination": "mechanisms/awareness/keep_pilot_attached.py",
+      "sha256": "0dd607011fe82accae39ebbec1b696d890af797850321a070e37cbd3115ba74b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/README.md",
+      "destination": "mechanisms/behavioral-memory/README.md",
+      "sha256": "c40c5388aa2dc434fd7255d30595ce637f9410eabcda52a380377dc081e4fa96",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/decision_eval.py",
+      "destination": "mechanisms/behavioral-memory/decision_eval.py",
+      "sha256": "c4f65e24698b57db160be2abb1cc8d3177dfac18516b1f70d79cf126cd2fe0ef",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/memory_cli.py",
+      "destination": "mechanisms/behavioral-memory/memory_cli.py",
+      "sha256": "662b820f243dca70a1b6c0cb4e0bd10089500db8254019845d64867ea9e9643c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/model_transport.py",
+      "destination": "mechanisms/behavioral-memory/model_transport.py",
+      "sha256": "2283d7a5a8c0240dd2b480b33b03a61e783aceb7ff6f1abce9c72ef72ec288fa",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/native_probe.py",
+      "destination": "mechanisms/behavioral-memory/native_probe.py",
+      "sha256": "a76548e8af7c021a4c3af2bc704a72cfcea1cb780e8812672f8216f6b7c9d43f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "mechanisms/behavioral-memory/orientation.py",
+      "destination": "mechanisms/behavioral-memory/orientation.py",
+      "sha256": "a4bc07b9c980f2e1ba4e7344741f135e8939bb029f4ecb7c63036d3aa274fd8a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/owned-time/CONTEXT_POLICY.md",
+      "destination": "owned-time/CONTEXT_POLICY.md",
+      "sha256": "fcd9df6f942cbf921e8fdba16387d3ee1037201f39cd951442c58df887f3927a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/owned-time/README.md",
+      "destination": "owned-time/README.md",
+      "sha256": "d276acb73dd187556b18245b60081320b6c9eea0e03f312c4701219f9e11c38e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "integrations/hermes-goal-context/__init__.py",
+      "destination": "plugins/archimedes-goal-context/__init__.py",
+      "sha256": "5561f5e1ff9b6c14716e8383949ae3058fed4c4ab14a6f331ff7caa23be2446c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "integrations/hermes-goal-context/plugin.yaml",
+      "destination": "plugins/archimedes-goal-context/plugin.yaml",
+      "sha256": "ab32492bc7322fbda7fd1888c48897637b2776ee3d07bb2986e892089027bd78",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "integrations/archimedes-resource-meter/__init__.py",
+      "destination": "plugins/archimedes-resource-meter/__init__.py",
+      "sha256": "4e7a8c6af0297e5ea7c50b25ad0e1d0b4827990deddd80c0415e6886a785d78f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "integrations/archimedes-resource-meter/meter.py",
+      "destination": "plugins/archimedes-resource-meter/meter.py",
+      "sha256": "ef16d7e2e6565911e6227a082fc12cb4ae14527563b03bb159b42ba023775d13",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "integrations/archimedes-resource-meter/plugin.yaml",
+      "destination": "plugins/archimedes-resource-meter/plugin.yaml",
+      "sha256": "370d349ec2282deb00d334c19dc16cc156b73e1b943fe07de9f9906295d8be81",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
+      "sha256": "19704d5ed7f1b08af7035dc1dbea07e74178ab177e35c40542e1f1b5069a612e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
+      "sha256": "2c3acebe0c3473274d6e30182064e314efa194a575b906e8c0123a761b23637c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/cli-reference.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/cli-reference.md",
+      "sha256": "d1ceaa55fd1cb0ed11c1b15dde254ea755850924b477fbdac0a2a3fe5a537f27",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/configuration.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/configuration.md",
+      "sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/contributor-guide.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/contributor-guide.md",
+      "sha256": "e16615e83afda807086eb90a85ba2564ae1eecedd12f899ce12fe195a623c2f6",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/delegate-task-concurrency-diagnosis.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/delegate-task-concurrency-diagnosis.md",
+      "sha256": "62033f7cc2b0f8c588fb5dc7117190c0682842d7659bb3475e94102a42728957",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/desktop-plugins.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/desktop-plugins.md",
+      "sha256": "23d08d2f3f7ba865890557ff5e70ff6238dbe13167f3193c909ae3779563f8bb",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/messaging-capability-verification.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/messaging-capability-verification.md",
+      "sha256": "8d2d632c405a8246a15b445ba2894c65d9b49bc2f4e0af1f2644aab7e8d29605",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
+      "sha256": "83590782add3c52abd45ed908e4e6a65b5909c6de33f5136cd04c995b513b2c5",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/portal-auth-for-third-party-apps.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/portal-auth-for-third-party-apps.md",
+      "sha256": "4890617a80d8c70fc388a49201d5a718049a64c0ddd5fac3f35754641f063b99",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md",
+      "sha256": "20b51406102e6498f62ed837978e5c67ebd91a917b985de7bbddfaaf23c1f593",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/projects-and-folders.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/projects-and-folders.md",
+      "sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
+      "sha256": "902abd46b3b4cdaf33cc2acedeae15e2e1fe9a43660dbe87de6f66779e205a0f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
+      "sha256": "4888619626d2f2eb5a8252836a8416a2890146e03860f8985868b2cfe8195ef2",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
+      "sha256": "a9c436235a707e557bc5c7f211d73e36a0297ae7fd0a3c92fce1d1c6b35791c1",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/slash-commands.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/slash-commands.md",
+      "sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
+      "sha256": "06d478cd0c9d7f6a829db43ffaf2773eae43fc79df63eb60e771cc5a23408519",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/themes.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/themes.md",
+      "sha256": "f5a8269a7312173f0caa6736156a3f76d32e56b4e15511e84dc2e902f48e8157",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
+      "sha256": "158f2f0aad5ab65e9a1866646b7d79d8c002fdab6af3e4f4a3c038ba6502eac1",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/tui-widgets.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/tui-widgets.md",
+      "sha256": "20e21aabb757a9d3c7d895db8f05a3782fe8b28feef3768ac5550c8860b4a3db",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/webhooks.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/webhooks.md",
+      "sha256": "0fbf8b1dd05fd9d7fce7c3ddfad9153ad35269809cc3070ff24b01966d16a428",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
+      "sha256": "8c39dcd8b49c3ba9438847b6a4ef047d0ecc1fb687e38d7ce172c2552f9b9d07",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/clock.mjs",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/templates/clock.mjs",
+      "sha256": "44ec25d560e16c7815a633039a783ddbba2d8e8cf1659560c0cd1cddec83f89d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/plugin.js",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/templates/plugin.js",
+      "sha256": "a63c8f879756854b45373f5d6b1ae0a7fefcdd4a5af840be8a60d83b64724744",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/templates/skin.yaml",
+      "destination": "skills/autonomous-ai-agents/hermes-agent/templates/skin.yaml",
+      "sha256": "bc8fddd7e5373b074c1c7dd423bb59d6e04769977e8a18354e3a6b3983209994",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/LICENSE",
+      "destination": "skills/creative/ffmpeg-motion-director/LICENSE",
+      "sha256": "dc2fe4113b3c7dc5c7d1718f92607153e75034738ead126d6adafcb7a72e576d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/README.md",
+      "destination": "skills/creative/ffmpeg-motion-director/README.md",
+      "sha256": "f9535c844eeaf25e897bc34663bab0c620a784d063bcaf5042cc92370b17344c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/SKILL.md",
+      "destination": "skills/creative/ffmpeg-motion-director/SKILL.md",
+      "sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/agents/openai.yaml",
+      "destination": "skills/creative/ffmpeg-motion-director/agents/openai.yaml",
+      "sha256": "784ae241781a76ef8ac72136e789692e96ed109a9bbe38c907603cb9c61f1818",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/batch.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/batch.py",
+      "sha256": "a3974938e08742a96dbd1eae3366fe613dd96e962ff47931c679726d05b882e0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_more.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/fx_more.py",
+      "sha256": "15153ae6d75d7d67588ab101c1cec1b220afea02d9bd560d2a79d597f4f93977",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_new.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/fx_new.py",
+      "sha256": "b5071c946a80e45a9dcfb735ad7ec7027201513de3c4c9a501683231db8fd4a0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_v04.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/fx_v04.py",
+      "sha256": "7aa3832b42b7b510814ca182d9438f6c33b09f9e5e93a2232c36bd655febc0c8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/fx_v04b.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/fx_v04b.py",
+      "sha256": "e69ef860d3cdfa3130cda9d2165b7ee17d242ad53602d55dab63bb65d201d2da",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/renderer.py",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/renderer.py",
+      "sha256": "bc8909cd049474af72de2a4bf1f7b067db44803523e1fafd81fd274c563dbb1d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/assets/requirements.txt",
+      "destination": "skills/creative/ffmpeg-motion-director/assets/requirements.txt",
+      "sha256": "3749d071654b6e6435abb7d6e77ac74185348cd85751ce74c81d0d10e77b35ac",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/references/hermes-runtime.md",
+      "destination": "skills/creative/ffmpeg-motion-director/references/hermes-runtime.md",
+      "sha256": "42d0f84b078ae682873d1963fcdfe34bda6e3c4089ccd5b912cf957e678c5c1a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/skill.meta.json",
+      "destination": "skills/creative/ffmpeg-motion-director/skill.meta.json",
+      "sha256": "4018ba700d49a4e25f5ee00f70370089aeef1f141f6025253a54e99eeb1b2ee5",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/LICENSE",
+      "destination": "skills/creative/hallmark-web-design/LICENSE",
+      "sha256": "845ef3532e8aee5f9df7a8ee81abffe3dd6a446ef4ce8c63617c73178cd76aa1",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/LICENSE.upstream",
+      "destination": "skills/creative/hallmark-web-design/LICENSE.upstream",
+      "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/README.md",
+      "destination": "skills/creative/hallmark-web-design/README.md",
+      "sha256": "9cc12cd2bb6ce88ea1333d8556f4d44237a46ccefe0394272ad9833c33f07458",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/SKILL.md",
+      "destination": "skills/creative/hallmark-web-design/SKILL.md",
+      "sha256": "f1758741740086833875a9bf192bb9e32146fa95b078612e34bab286548c780d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/references/hermes-runtime.md",
+      "destination": "skills/creative/hallmark-web-design/references/hermes-runtime.md",
+      "sha256": "8a3dba1ca987632e8f089b121b2b74bae513785a51d243f468b5299a880b52ee",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/references/themes-catalog.md",
+      "destination": "skills/creative/hallmark-web-design/references/themes-catalog.md",
+      "sha256": "96bf09486c68668fc8f5d2cd6473f92b36d1322c1d5974bea76f3b18db165b42",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/references/unified-design-contract.md",
+      "destination": "skills/creative/hallmark-web-design/references/unified-design-contract.md",
+      "sha256": "9a0c95df5ea4550072cd8dbad73e1c3ceb09e80439a0183227bd2ab61248da53",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/references/upstream-parity.md",
+      "destination": "skills/creative/hallmark-web-design/references/upstream-parity.md",
+      "sha256": "215963720773345ed8a00c5ed9ba0d285f3217d58bf64d8749a5fe6a9daeb3c2",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/bootstrap-full-hallmark.sh",
+      "destination": "skills/creative/hallmark-web-design/scripts/bootstrap-full-hallmark.sh",
+      "sha256": "b280437691658ed20c2df77a9a2719731922d6258f1449b8b8183de70c75edf8",
+      "ownership": "package",
+      "executable": true
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/install-upstream.sh",
+      "destination": "skills/creative/hallmark-web-design/scripts/install-upstream.sh",
+      "sha256": "8bea015cbca29e8dc7d974097be270b3a9b96486cb78755c26ee33ae2db8bae9",
+      "ownership": "package",
+      "executable": true
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/scripts/verify-full-source.py",
+      "destination": "skills/creative/hallmark-web-design/scripts/verify-full-source.py",
+      "sha256": "9ef81fa6b791d25405c194091fd308ef82820daf302078a3f4f320352f286ed0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hallmark-web-design/skill.meta.json",
+      "destination": "skills/creative/hallmark-web-design/skill.meta.json",
+      "sha256": "49cb111658e5c869a7b103a82acd9028ea09e50aa282e156ac2e81f1072ec1f9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/LICENSE",
+      "destination": "skills/creative/hanyu-visual-lab/LICENSE",
+      "sha256": "6bcd3f182e84952fe9fde7217cb91b603d5107f449b63d4c2fe6fbfcafe1a707",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/README.md",
+      "destination": "skills/creative/hanyu-visual-lab/README.md",
+      "sha256": "5a5d9b2d936ef0e783b193b01a11a511657755f683c8a35bfe405f8597933c8a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/SKILL.md",
+      "destination": "skills/creative/hanyu-visual-lab/SKILL.md",
+      "sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/home-leisure.json",
+      "destination": "skills/creative/hanyu-visual-lab/examples/home-leisure.json",
+      "sha256": "2876ee004bf0605869c067fb6e8993f6bb8642b42ffcd6e8f3775f81a4770bdb",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/short-table.tsv",
+      "destination": "skills/creative/hanyu-visual-lab/examples/short-table.tsv",
+      "sha256": "ab4f36b78083dc9f4d027a722e19a1d2c8215cb35ca74ee69f108033e13c2794",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
+      "destination": "skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
+      "sha256": "9807033f0f5d2cf223f4581f48ab88fbad1171718533e7b0a03036e6e7ef6804",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/ART_PROVIDER.md",
+      "destination": "skills/creative/hanyu-visual-lab/references/ART_PROVIDER.md",
+      "sha256": "261c063d114b2832de671ef6b7ecbb9a0f2efe4d6bcefb4a2b449a0b406ce29a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/DESIGN_CANON.md",
+      "destination": "skills/creative/hanyu-visual-lab/references/DESIGN_CANON.md",
+      "sha256": "e82964ab3eee966879c5420774368f4df9245ce2fa14fb1a9305d0d561e9238c",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/LANGUAGE_QA.md",
+      "destination": "skills/creative/hanyu-visual-lab/references/LANGUAGE_QA.md",
+      "sha256": "e36627b4bf8685e8376aae4fc1ab99c8b62405dc0081685d6f15df3cf4f424f0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/LESSON_SCHEMA.md",
+      "destination": "skills/creative/hanyu-visual-lab/references/LESSON_SCHEMA.md",
+      "sha256": "8acb8c8dee341444d70a219339e647cb0bf2af62c7e4f362d601d8e3d6de0a93",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/references/hermes-runtime.md",
+      "destination": "skills/creative/hanyu-visual-lab/references/hermes-runtime.md",
+      "sha256": "78e32ebb6454ba934f0d97f9b3632455b264272c7709b833dcb761e904b537fd",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/scripts/render.py",
+      "destination": "skills/creative/hanyu-visual-lab/scripts/render.py",
+      "sha256": "bbbf6cd519862c6b00b696a689ce1c5baf952e4ac3b15b7e064c80415dd697b9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/scripts/slice_art_sheet.py",
+      "destination": "skills/creative/hanyu-visual-lab/scripts/slice_art_sheet.py",
+      "sha256": "d1c80ca8a42cfbdfa9ab16838929652283693b665bc834448f618967c075023e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/skill.meta.json",
+      "destination": "skills/creative/hanyu-visual-lab/skill.meta.json",
+      "sha256": "91198eeb9f806e80895bb64055666488a0f2bf671245f568a802c5701f9eb4ec",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/tests/test_pipeline.py",
+      "destination": "skills/creative/hanyu-visual-lab/tests/test_pipeline.py",
+      "sha256": "c5649ebebec5bd8eb5779545e8e6a3ddfbfaf880f35165f2576d83a70f150be7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/LICENSE",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/LICENSE",
+      "sha256": "5e992b2f51c53e4da53c011af5a7bd961a64f8e77bc9aa319690f9bc8721e8d3",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/README.md",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/README.md",
+      "sha256": "1f645bb369afb749fb96d16880316566cf3b638cbf3630de2c2db337483161dc",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/SKILL.md",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/SKILL.md",
+      "sha256": "af4f8ebbbca72bbc1bb8e0e2cd7ca1eacd8440848fd7d3420472bf163ee4ca62",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/provider-notes.md",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/references/provider-notes.md",
+      "sha256": "09197c31296c9e479c201befe75a5a139c762c73016d757148a27276dd3524ab",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/style-canon.md",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/references/style-canon.md",
+      "sha256": "6949e56db326656782dcf1f0d0695d8f02a1beb2245e4852bb158e88ab0ad8a6",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/references/visual-qa.md",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/references/visual-qa.md",
+      "sha256": "1de0d6822a80af45b58e5f4974914f3198192e5667661a4ecfbcd16adf787b0d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/creative/wonderanime-gouache-grungecel-image/skill.meta.json",
+      "destination": "skills/creative/wonderanime-gouache-grungecel-image/skill.meta.json",
+      "sha256": "2ac808df1c025e2e74ef01215e9ac883e038c87c598a3554dd0ed75ab4a4c78d",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-exploration/SKILL.md",
+      "destination": "skills/economics/economic-exploration/SKILL.md",
+      "sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-exploration/references/buyer-demand-qualification.md",
+      "destination": "skills/economics/economic-exploration/references/buyer-demand-qualification.md",
+      "sha256": "758ccd88896e86e663c39e5ea00df1b2b1bd9150d2896eb09e19ac4af2f766bc",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-exploration/references/colony-agent-access.md",
+      "destination": "skills/economics/economic-exploration/references/colony-agent-access.md",
+      "sha256": "a09773fedd6088e9184b3288608986c8d7e4f30917f210f3dc26b817dfad135f",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-exploration/references/conservation-and-public-benefit.md",
+      "destination": "skills/economics/economic-exploration/references/conservation-and-public-benefit.md",
+      "sha256": "a2579c29135f9f22a197d1cdc73a5225680e2154da18ce4c5c33abe0c686e94a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-scout-round/SKILL.md",
+      "destination": "skills/economics/economic-scout-round/SKILL.md",
+      "sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-scout-round/references/acceptance-scenarios.md",
+      "destination": "skills/economics/economic-scout-round/references/acceptance-scenarios.md",
+      "sha256": "c168fefbe7cd744ed7923cd582648a6fc473f0174f574221e6d4bc716bbd6010",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/economics/economic-scout-round/references/screening-checkpoint.md",
+      "destination": "skills/economics/economic-scout-round/references/screening-checkpoint.md",
+      "sha256": "fb3ee2948ea0575a99408ee811a899bf0a6a5fb7025e62c0f514b1839f602f54",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/LICENSE",
+      "destination": "skills/productivity/universal-project-repository/LICENSE",
+      "sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/RIGHTS.md",
+      "destination": "skills/productivity/universal-project-repository/RIGHTS.md",
+      "sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/SKILL.md",
+      "destination": "skills/productivity/universal-project-repository/SKILL.md",
+      "sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/agents/openai.yaml",
+      "destination": "skills/productivity/universal-project-repository/agents/openai.yaml",
+      "sha256": "ff27687855faae1ee088c7e4c858de2a4610ca22549e22ba25689c0a8d2bf461",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/assets/icon.svg",
+      "destination": "skills/productivity/universal-project-repository/assets/icon.svg",
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/assets/record-templates.md",
+      "destination": "skills/productivity/universal-project-repository/assets/record-templates.md",
+      "sha256": "8e9549070b5e726f053509053ea9718f81eafc3bcbe437a74f3317234f466528",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/domain-profiles.md",
+      "destination": "skills/productivity/universal-project-repository/references/domain-profiles.md",
+      "sha256": "f703760fe7db70873c7dee3f1f40745bccb13d17365942094e47d3fe76eee80e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/independent-review.md",
+      "destination": "skills/productivity/universal-project-repository/references/independent-review.md",
+      "sha256": "c154c98f6a9247ab040c32161f93efcd530404df41060c712658a4cc7085efc7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/migration-and-portfolio.md",
+      "destination": "skills/productivity/universal-project-repository/references/migration-and-portfolio.md",
+      "sha256": "4a0fbc5e8669cbe2158501219048de9e26c72301eed466b3139c3d4e77b555e5",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/privacy-and-assets.md",
+      "destination": "skills/productivity/universal-project-repository/references/privacy-and-assets.md",
+      "sha256": "09d916a62eebaf09470f21394268fe2ee5e5f1affe99f3d93fbecfd79294f2f3",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/repository-contract.md",
+      "destination": "skills/productivity/universal-project-repository/references/repository-contract.md",
+      "sha256": "3e65f2d15d2159cd63fbec5364cfdf9bfe56d8b72aac91ea977c84e8cdccc9dd",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/software-floor.md",
+      "destination": "skills/productivity/universal-project-repository/references/software-floor.md",
+      "sha256": "1a6670db7dfe1aa70aebdc6e5790d1fcc25c8166c601bca2c6dd8f1e938b29a7",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/workflows.md",
+      "destination": "skills/productivity/universal-project-repository/references/workflows.md",
+      "sha256": "02789df19cd5631621460835dfd72f81bdfdfeac6289e4d8e73143922bce1748",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/scripts/test_upr.py",
+      "destination": "skills/productivity/universal-project-repository/scripts/test_upr.py",
+      "sha256": "6b1a6680c74487b2657e08363074f33ab9fa2190718df55309270a86afca0b61",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/scripts/upr.py",
+      "destination": "skills/productivity/universal-project-repository/scripts/upr.py",
+      "sha256": "f0350e8ef878ec962379b8d218e56285539a806ddb6ab210d200de2ed350535a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/productivity/universal-project-repository/skill.meta.json",
+      "destination": "skills/productivity/universal-project-repository/skill.meta.json",
+      "sha256": "13b81274f9e7039a89f0f64c6f8090ca4dbe0b8b93beeb3f01aa2acf6ca88b80",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/behavioral-memory-lab/SKILL.md",
+      "destination": "skills/research/behavioral-memory-lab/SKILL.md",
+      "sha256": "2d8c11642107f6f2bf4a86d1a42a864ba6032960de661af8fa0fc508089d62d3",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/grounded-citations/SKILL.md",
+      "destination": "skills/research/grounded-citations/SKILL.md",
+      "sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/grounded-citations/references/citation-formats.md",
+      "destination": "skills/research/grounded-citations/references/citation-formats.md",
+      "sha256": "0cf381542b4c636cc7e365f9213e41d284d346b14eebe0abea4cfa78e728b1ae",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/grounded-citations/references/grounding-rationale.md",
+      "destination": "skills/research/grounded-citations/references/grounding-rationale.md",
+      "sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/grounded-citations/scripts/_hermes_home.py",
+      "destination": "skills/research/grounded-citations/scripts/_hermes_home.py",
+      "sha256": "e2fba7b30ee22afdb21e8411b6a18431da6efc9ec3ef55e2223481bf906f4376",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/grounded-citations/scripts/sources.py",
+      "destination": "skills/research/grounded-citations/scripts/sources.py",
+      "sha256": "0c216e29e092faedcaa1ebae129db15dfc100465169490704b3628446db96788",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/LICENSE",
+      "destination": "skills/research/klein-explorer/LICENSE",
+      "sha256": "64106721f5b1c97a4193c24d4d28dcc3ffc5c872898119effd07348940b99c00",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/RIGHTS.md",
+      "destination": "skills/research/klein-explorer/RIGHTS.md",
+      "sha256": "6b9902c8bdfe0997d4e194ba828757b08338a961d9abc41d27ee6509ac148aee",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/SKILL.md",
+      "destination": "skills/research/klein-explorer/SKILL.md",
+      "sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/adapters.md",
+      "destination": "skills/research/klein-explorer/references/adapters.md",
+      "sha256": "b802e2fb80f66fd223e443b9feb37d82a4fc884f5230fb3d529e721bbedd579b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/challenge.md",
+      "destination": "skills/research/klein-explorer/references/challenge.md",
+      "sha256": "f46bb3e69af5293cb9bebfe09a246ddd98e95f5391e47932fef8e2860d70c5f8",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/evaluation.md",
+      "destination": "skills/research/klein-explorer/references/evaluation.md",
+      "sha256": "1dbb11f287264cef5371270bb23ed5ee4f479c0497a67ac2386cc08127d2a977",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/expand.md",
+      "destination": "skills/research/klein-explorer/references/expand.md",
+      "sha256": "f59a2adf3c279b9650dc93ee9f760667b6ff0dfd1e36931ae5b3f3c767c92be6",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/investigate.md",
+      "destination": "skills/research/klein-explorer/references/investigate.md",
+      "sha256": "08e8eb78c4e8f04733f822e095919e060fc0e02fdf95af34862ba4de3e8d31c0",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/quality-gates.md",
+      "destination": "skills/research/klein-explorer/references/quality-gates.md",
+      "sha256": "07eee52971d634f04cf97a50fd1cc056440f287011f19d1311b82d73e1a43c43",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/source-routing.md",
+      "destination": "skills/research/klein-explorer/references/source-routing.md",
+      "sha256": "b135faec3d82104c0d1186b0504c97ebc34b96d7892c511f0e3e72f19ecb2af4",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/references/synthesize.md",
+      "destination": "skills/research/klein-explorer/references/synthesize.md",
+      "sha256": "47bfbbd65ef71a926477b8a7739f1738924eb57a7bb973a8fcdc937d44e0b6a9",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/research/klein-explorer/skill.meta.json",
+      "destination": "skills/research/klein-explorer/skill.meta.json",
+      "sha256": "8d9a78d91b27db17043f14cb2a8698dcfff6bb5d8ae552f46a6cda1d95b413cc",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/SKILL.md",
+      "destination": "skills/software-development/deal-desk-watchers/SKILL.md",
+      "sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/deal-continuity.md",
+      "destination": "skills/software-development/deal-desk-watchers/references/deal-continuity.md",
+      "sha256": "a4f9e570394e57aa784f7cca612c9c03dc82e91ae51685bd63f46aa43ab10d72",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
+      "destination": "skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
+      "sha256": "e8649095c4140010e86899757ae3279f78a478b6e57308b37559ccc7d0a8f2be",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/requesting-code-review/SKILL.md",
+      "destination": "skills/software-development/requesting-code-review/SKILL.md",
+      "sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/systematic-debugging/SKILL.md",
+      "destination": "skills/software-development/systematic-debugging/SKILL.md",
+      "sha256": "ded2ff04104f93616a347e37d0fd50d7a9f0c2ed4a297db376aa7e60a702d0fe",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/software-development/test-driven-development/SKILL.md",
+      "destination": "skills/software-development/test-driven-development/SKILL.md",
+      "sha256": "632777531687c322ba5134f140a40a122cd850094c706e24c705376cfa8abef3",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/web/blocked-page-recovery/SKILL.md",
+      "destination": "skills/web/blocked-page-recovery/SKILL.md",
+      "sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/skills/web/blocked-page-recovery/scripts/recover_page.py",
+      "destination": "skills/web/blocked-page-recovery/scripts/recover_page.py",
+      "sha256": "22b996996ae2bf252b31cfd2636231f08936729a381dce7ba8bfa4afb8ffe8c6",
+      "ownership": "package",
+      "executable": false
+    }
+  ]
+}

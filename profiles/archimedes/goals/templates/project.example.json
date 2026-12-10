@@ -1,0 +1,22 @@
+{
+  "id": "example-project",
+  "goal_id": 2,
+  "kind": "project",
+  "parent_id": null,
+  "title": "Template only: replace with a real authorized project",
+  "scope": "work",
+  "status": "proposed",
+  "owner": "archimedes",
+  "authority": "Replace with the actual task-specific founder grant; this template grants nothing",
+  "budget": "unspecified",
+  "checkpoint": "Not started; illustrative template only",
+  "next_action": "Define the next authorized verifiable action",
+  "acceptance": [
+    "Replace with observable checks"
+  ],
+  "evidence": [],
+  "artifacts": [],
+  "uncertainties": [
+    "Replace with real uncertainty"
+  ]
+}
