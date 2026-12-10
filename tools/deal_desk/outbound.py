@@ -331,6 +331,11 @@ class GmailTransport:
             message['Auto-Submitted'] = 'auto-replied'
             message.set_content(intent['body'].encode('utf-8'), maintype='text', subtype='plain', cte='base64')
             message.set_param('charset', 'utf-8')
+            # Older email generators lose spaces while folding long Unicode
+            # subjects at 78 columns. Use the RFC 5322 header limit after the
+            # body is encoded, retaining its MIME base64 limit of 76 columns.
+            message.policy = policy.SMTP.clone(max_line_length=998)
+            _exact_message(message.as_bytes(), intent)
             adapter = self._adapter(budget)
             smtp = self._connect(adapter, 'smtp', budget)
             self._gate(budget)

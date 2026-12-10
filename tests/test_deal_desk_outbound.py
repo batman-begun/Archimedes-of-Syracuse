@@ -467,12 +467,32 @@ class OutboundTests(unittest.TestCase):
 
     def test_serialized_long_unicode_subject_and_references_roundtrip_exactly(self):
         value = intent(subject='Re: ' + 'xác nhận phạm vi ' * 10,
+                       body='Xin chào.\n' * 200,
                        references='<pitch-1@gmail.com> <' + 'a' * 90 + '@example.com> <reply-1@example.com>')
         value['subject'] = value['subject'].rstrip()
         adapter = Adapter()
         self.assertTrue(self.transport(adapter).send(value)['accepted'])
         sent = next(c[1] for c in adapter.smtp.calls if c[0] == 'send')
-        self.assertTrue(self.transport(Adapter(imap=IMAP(sent.as_bytes()))).verify(value)['verified'])
+        raw = sent.as_bytes()
+        headers, body = raw.split(b'\r\n\r\n', 1)
+        self.assertLessEqual(max(map(len, headers.splitlines())), 998)
+        self.assertLessEqual(max(map(len, body.splitlines())), 76)
+        parsed = BytesParser(policy=policy.default).parsebytes(raw)
+        self.assertEqual(str(parsed['Subject']), value['subject'])
+        self.assertEqual(str(parsed['References']), value['references'])
+        self.assertEqual(parsed.get_content(), value['body'])
+        self.assertTrue(self.transport(Adapter(imap=IMAP(raw))).verify(value)['verified'])
+
+    def test_serialization_mismatch_blocks_adapter_and_send(self):
+        reached = []
+        transport = outbound.GmailTransport(profile_home=HOME, approved_profile_home=HOME,
+            guard=lambda: True, adapter_factory=lambda: reached.append('adapter'))
+        with patch.object(EmailMessage, 'as_bytes', return_value=sent_message(intent(subject='wrong')).as_bytes()):
+            result = transport.send(intent())
+        self.assertFalse(result['accepted'])
+        self.assertFalse(result['attempted'])
+        self.assertEqual(result['error'], 'sent_header_mismatch')
+        self.assertEqual(reached, [])
 
     def test_send_exact_headers_body_and_sole_envelope_recipient(self):
         adapter = Adapter()

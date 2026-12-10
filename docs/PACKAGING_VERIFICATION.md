@@ -50,3 +50,9 @@ The smallest next runtime study is one separately approved clean-device macOS in
 ## Source publication follow-up — 2026-12-10
 
 The founder subsequently requested the GitHub repository update. Before publication, a fresh fetch confirmed `origin/main` remained at `eb69224f88ceefa915d0a9cfab247187832475a0`; the clean source candidate was `a7bda82c417d951b99e6f9358439543b309d89f1`. Payload verification passed for all 190 files, and all four offline suites passed again (288 + 31 + 25 + 3 = 347 tests), with `git diff --check` clean. This recheck did not repeat the earlier dependency reconstruction or run a live profile. The table above records the local packaging checkpoint; remote CI and integration results belong to the publication PR.
+
+### PR #2 Python compatibility correction
+
+Initial CI at `99b72a8` passed Python 3.14 and failed Python 3.11.9 on the long Unicode email round-trip fixture. The failure reproduced on an isolated local Python 3.11.9: folding the subject at 78 columns lost spaces. The correction applies the 998-column RFC 5322 header limit after base64 body encoding, preserving the body's 76-column MIME lines, and verifies serialized content before adapter creation. The expanded fixture asserts exact subject, references and body plus both line limits; a new test checks that serialization mismatches prevent adapter creation and sending.
+
+All four offline suites pass locally on Python 3.11.9 and Python 3.14.5 after this correction: 289 core + 31 work + 25 memory + 3 awareness = 348 per interpreter. The manifest still contains 190 payload files, with the outbound module's hash and source provenance updated. Replacement remote CI must confirm this correction in [PR #2](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/2). These remain offline fixture checks, not live email or receiving-runtime validation.

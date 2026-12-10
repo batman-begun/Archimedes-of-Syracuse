@@ -336,7 +336,7 @@
     {
       "source": "tools/deal_desk/outbound.py",
       "destination": "lib/tools/deal_desk/outbound.py",
-      "sha256": "f8009612330754df27f7a4de19980128d2ab9340bba36bec13d38bf2e40506a3",
+      "sha256": "f128c6da6cf6cac4fdde13b43a954ecd9adb7df0ed5b99ee1cafe66abe619885",
       "ownership": "package",
       "executable": false
     },

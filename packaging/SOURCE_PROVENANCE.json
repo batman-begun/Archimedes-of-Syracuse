@@ -135,7 +135,7 @@
       "origin": "integration/tools/deal_desk/outbound.py",
       "source_sha256": "920175317b7a980b460dc80a1f4eb928b21a0f47d0b4aa2a4f150411a05ef675",
       "packaging_changes": true,
-      "packaged_sha256": "f8009612330754df27f7a4de19980128d2ab9340bba36bec13d38bf2e40506a3"
+      "packaged_sha256": "f128c6da6cf6cac4fdde13b43a954ecd9adb7df0ed5b99ee1cafe66abe619885"
     },
     {
       "file": "tools/deal_desk/followup.py",
@@ -261,7 +261,7 @@
       "origin": "integration/tests/test_deal_desk_outbound.py",
       "source_sha256": "0e5c3a0975e2cd90917e6eb53ee94cd94355eacbd69b6b792273fdb717307784",
       "packaging_changes": true,
-      "packaged_sha256": "66f6b42ba640b0ca8e721edd3a2040feec614dc684bff977be719324a23dd3dc"
+      "packaged_sha256": "38e5c1df7e8bbb7859c02486892b8713b5095e7896030eec0692f8b2850c3cbe"
     },
     {
       "file": "tests/test_deal_desk_health.py",

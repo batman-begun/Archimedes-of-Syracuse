@@ -10,6 +10,8 @@ At the local packaging checkpoint, no GitHub push, merge or release had occurred
 
 **Next step:** complete the GitHub source update through PR checks, preserving the offline-verification limits. A separately bounded clean-device startup/workflow study is the next operational acceptance step; source publication does not commission that runtime study. Remote CI results and integration status must be read from the GitHub PR rather than inferred from the local test results.
 
+**PR #2 CI follow-up:** [source publication PR](https://github.com/batman-begun/Archimedes-of-Syracuse/pull/2) passed Python 3.14 but failed on Python 3.11.9 at `99b72a8`: the older standard-library email generator lost spaces when folding a long Unicode subject. The failure was reproduced locally with the runner's exact Python version. Outbound serialization now uses the 998-column header limit after encoding the body at its original 76-column base64 limit, and checks the serialized message against the approved intent before opening the adapter. Regression coverage checks exact subject/references/body recovery, line limits and rejection before adapter creation. All 348 offline tests pass on both Python 3.11.9 and 3.14.5; payload hashes and provenance were refreshed. Next: confirm replacement remote CI before integration. No live email or runtime was used.
+
 ## Historical repository handoff — retained from the upstream design proposal
 
 The following dated proposal snapshot is historical; its documentation-only status does not describe the new source candidate above, and it does not grant runtime execution.
