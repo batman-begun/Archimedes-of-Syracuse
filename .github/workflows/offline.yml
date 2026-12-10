@@ -2,7 +2,8 @@ name: Offline package checks
 on: [push, pull_request]
 jobs:
   offline:
-    runs-on: macos-latest
+    # macos-latest currently queues on the capacity-constrained arm64 pool.
+    runs-on: macos-15-intel
     strategy:
       matrix:
         python: ['3.11', '3.14']
