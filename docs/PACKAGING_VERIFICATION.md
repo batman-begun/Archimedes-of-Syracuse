@@ -46,3 +46,7 @@ The test runner sets isolated homes and temporary storage, denies sockets and sh
 ## Remaining operational acceptance
 
 The smallest next runtime study is one separately approved clean-device macOS installation: provision the pinned host and the operator's provider, verify exact fresh parent/child goal context, run one bounded representative workflow and stop/recovery case, then record actual results, usage and limitations. It must not import historical tasks, schedules, credentials or grants. Public source publication can accurately label this candidate as offline-verified with clean-device viability NOT_RUN.
+
+## Source publication follow-up — 2026-12-10
+
+The founder subsequently requested the GitHub repository update. Before publication, a fresh fetch confirmed `origin/main` remained at `eb69224f88ceefa915d0a9cfab247187832475a0`; the clean source candidate was `a7bda82c417d951b99e6f9358439543b309d89f1`. Payload verification passed for all 190 files, and all four offline suites passed again (288 + 31 + 25 + 3 = 347 tests), with `git diff --check` clean. This recheck did not repeat the earlier dependency reconstruction or run a live profile. The table above records the local packaging checkpoint; remote CI and integration results belong to the publication PR.

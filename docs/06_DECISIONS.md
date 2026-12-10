@@ -34,3 +34,7 @@ The earlier acceptance of USD 200/month as an illustrative threshold and the fix
 - DEC-016: The release candidate is a clean template/mechanism distribution. Fresh-device viability, model startup, connector execution, cross-OS behavior and non-Hermes runtime equivalence remain NOT_RUN. Preparing this candidate is not a GitHub push, merge or live release grant.
 
 Prior entries remain the record of their original dates/scopes. The new templates do not modify live goal authority or import historical grants.
+
+## GitHub source update — 2026-12-10
+
+- DEC-017: After local candidate preparation, the founder requested that the repository update proceed using the preparation thread as context. Publish the prepared clean source candidate through a GitHub PR and check remote CI before integration. This extends DEC-016's local-only preparation scope to the source repository update; clean-device/runtime testing, operational capability grants and tagged releases remain separate decisions.
