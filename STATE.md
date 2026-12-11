@@ -1,5 +1,9 @@
 # Archimedes of Syracuse — current handoff
 
+## Audit source publication — 2026-12-11
+
+After reviewing the audit result and local commit `7e3a81c519ea8768ae20b1b5c38c1b1aeca1d766`, the founder requested that the meaningful changes be pushed to the repository. This extends the local-only checkpoint below to publishing `audit/architecture-2026-12-11` and opening its GitHub PR. Fresh fetch still finds `origin/main@a6532d55600518fdc2c0e0854a6cbb654dbc2b14`; the candidate has no base divergence, `bootstrap.py verify` passes for all 193 payload files, and whitespace checks pass. The earlier 348-test scratch evidence remains applicable because only this publication handoff and decision record are added. Next: push/open the PR and read its remote checks; local tests do not imply remote CI success. Runtime actions, merge and tagged release remain outside this publication scope.
+
 ## Architecture audit and selected procedure sync — 2026-12-11
 
 The founder requested `$archimedes-audit`, comparison of the latest accessible system with the repository, and a local commit for meaningful reusable differences. Review baseline was `main`/`origin/main@a6532d55600518fdc2c0e0854a6cbb654dbc2b14`; work is on `audit/architecture-2026-12-11`. See the [Vietnamese audit](docs/audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md). The prior inspection note and 45 unrelated untracked duplicate files were preserved; only explicitly selected source/docs are part of this checkpoint.
