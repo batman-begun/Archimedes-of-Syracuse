@@ -38,3 +38,7 @@ Prior entries remain the record of their original dates/scopes. The new template
 ## GitHub source update — 2026-12-10
 
 - DEC-017: After local candidate preparation, the founder requested that the repository update proceed using the preparation thread as context. Publish the prepared clean source candidate through a GitHub PR and check remote CI before integration. This extends DEC-016's local-only preparation scope to the source repository update; clean-device/runtime testing, operational capability grants and tagged releases remain separate decisions.
+
+## Architecture audit and local source checkpoint — 2026-12-11
+
+- DEC-018: The founder requested a full Archimedes audit against the latest accessible system and authorized a local repository commit if meaningful reusable differences were found. The selected delta is economic knowledge organization/retrieval, research evidence consolidation and bounded recovery procedures, with empty receiving-instance knowledge templates. Record source hashes and packaging adaptations; exclude accumulated private research, instance state and permissions. This authorizes the reviewed local source checkpoint, not a live update, model/connector/scheduler action, push, merge or tagged release. Existing decisions and completed grants remain historical within their original scope.
