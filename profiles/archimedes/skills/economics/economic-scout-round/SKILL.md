@@ -33,6 +33,8 @@ Three is a **minimum, not a hard ceiling**. After meeting it, carry additional s
 
 ## 2. Admit the round and recover context
 
+Before choosing search frames, load `economic-exploration`'s `references/economic-awareness.md` and the economics README/index. Retrieve relevant source-linked learning and record the choice it changes in the existing checkpoint. These are selective lenses, not prescribed sectors, seven compulsory lanes or a requirement to produce a deal from a learning task. The clean starter includes no historical research; report missing evidence rather than inventing it.
+
 Resolve the active `$HERMES_HOME`. Read the canonical G1 brief and current operating constraints through the goal index, the relevant economic knowledge, live work record, and actual Deal Desk/pipeline ledgers. Get a compact work inventory first (IDs, owners, lifecycle, versions); open full records only for the round, its parent and ownership or authority dependencies. For research-only rounds, keep Desk recovery to relevant ownership and prior-exposure checks; do not perform authenticated inbox checks or reconstruct every historical send envelope when no contact is in scope, because acquisition-only orientation consumes capacity needed for substantive research and source verification. For `goal_work.py list`, parse the complete CLI stdout on the execution host and emit that projection before returning it to the model; do not dump every record's audit/checkpoint/artifacts into a tool response. Recover a truncated result from its saved original or reduce it at the source rather than repeating the same oversized call or parsing its rendered wrapper. Build the dedupe set from the desk **and** newer commercial ledgers/attempt receipts, including unresolved attempts; a stale checkpoint or an import lag can omit an already pursued buyer, while a newer import can make an old integration-gap warning obsolete. Use live work records for lifecycle and authority, receipts for observed effects, and prior research for exposure. A newer receipt can correct a count without closing another owner's task or reviving a grant.
 
 Record one compact round checkpoint, using existing records rather than building a new CRM:
@@ -48,6 +50,10 @@ When the founder asks for a quick Desk reply check before scouting, run the one-
 Respect the current operator-defined channel exclusions in goals/GOAL_1/OPERATING_CONSTRAINTS.md. A template or old channel grant does not authorize use of an excluded platform.
 
 ### 2.1 Recovery after interruption (provider limit, runtime halt, session compaction)
+
+Read the current handoff and work record, then the latest operative checkpoint they identify. Reconcile its source dates and next action with newer receipts and current founder instructions; mark superseded guidance explicitly. Screening records describe substance, while the versioned task owns lifecycle. Resume the first unfinished step only after refreshing relevant authority, stop/expiry, ownership, dedupe and time-sensitive intake.
+
+For acquisition, inspect any existing reply-check artifact and its coverage, then perform a fresh check only when requested/authorized or needed at the applicable gate. Research-only recovery does not imply an inbox check. Inspect dossier coverage read-only when relevant; a generated human view can lag the database, and a database stage label can itself overstate qualification. Do not regenerate views, repair rows or rearm monitoring from a recovery note alone.
 
 If the founder asks to pause now and continue later without cancelling the round, transition the task to `waiting` with the version-checked `goal_work.py update`, save the current observed checkpoint/next action, and mark any older checkpoint's conflicting next action as superseded. Keep the round incomplete and preserve its unmet target. State explicitly that the ended session's authority is not renewed by the note and that no unattended continuation remains unless independently verified. On a future direct continuation request, refresh authority/stop/dedupe and move through the work-record lifecycle before acting; never revive `stopped`, `revoked`, or `expired` work from historical notes.
 
@@ -70,6 +76,12 @@ Make the expansion effort substantive before closing, even if easy familiar cont
 
 Compare prior research before claiming 'never explored'. Distinguish a new buyer, channel, deeper read, industry and economic mechanism. Say 'newly examined in depth' or 'no prior exposure found in the records checked' when that is all the evidence supports. A bounded absence search is not proof of no exposure anywhere.
 
+### 3.1 Consolidate evidence from authorized research delegates
+
+Delegation is optional and subject to the actual task authority. When it is used, pass the canonical goal identity/revision/hash, precise question, current limits, prior-exposure context, acceptance and disjoint artifact targets. Each child owns a separate citation ledger and returns captures, source/quote mapping, hashes, read scopes and verification limits. Leave parent capacity for verification and synthesis.
+
+The parent first checks that captures exist and inspects their source/read-scope metadata. Register selected URLs in the parent ledger, use the returned parent IDs for quote checks against the actual capture bytes, and compare hashes. Inspect whether each decisive source supports the claim; a child's PASS, a matching quote or a child-authored hash does not independently establish source authenticity or entailment. Recover incomplete extraction when material, retaining both versions. Consolidate verified evidence and add its pointers before the structural completion check. That check does not replace substantive review or close another owner's work.
+
 ## 4. Qualify without shrinking imagination to present resources
 
 Use the buyer-demand and pitch workflows in `economic-exploration`, including its linked qualification reference for decisive intake, scope and payment checks. Explore across lawful sectors, project sizes, durations and economic forms; do not impose a familiar-role, small-budget or quick-cash ceiling.
@@ -87,6 +99,8 @@ For asset- or rights-based income, separate the asset owner's rent/yield, any in
 For the strongest candidate, inspect the primary intake and current terms before treating the opportunity as qualified. Cross-check advertised rates against applicable contributor, procurement, and legal terms; an unresolved payment contradiction blocks qualification until clarified. Confirm the route actually admits the proposed paid unit: editorial intake, guest-post/service sales, a procurement clarification mailbox, and an application form are not interchangeable. Check AI/manual-authorship rules, human-review requirements, location eligibility, currency, payment trigger/rail/fees, and whether intake is currently open. Record the decisive source and unresolved gates; search snippets or a successful page fetch alone do not establish fit. Permission to use AI tools does not establish AI-agent authorship eligibility or reviewer availability.
 
 Before paraphrasing a legal, protocol or platform requirement, inspect both the source's authority disclaimer and the exact participation route. A document hosted by a regulator may be nonbinding and expressly not its official position; KYC, bonding or fees in one pool's onboarding do not automatically apply to every route. Describe a vendor's public service offering as an offering, not proof of completed sales or buyer demand for the project.
+
+In service/reward ecosystems, distinguish selling an input, buying an accepted outcome and administering a competition before assigning a payer. Compare against the native product; agent-friendly access is not a competitive advantage. Separate payout denomination, subsidy, reward-budget funding and actual net receipts. Preserve conflicting versions from the same URL and reconcile effective dates against decisive sources; merged documentation does not prove deployed accounting. Offline replay, shadow integration, staging and production have different possible effects and authority requirements.
 
 ### 4.2 Prove what is offered, not a fictional role
 
@@ -131,6 +145,8 @@ Real operator stop/revocation, safety/legal boundaries, exhausted actual budgets
 If work must survive a turn/session or an external wait, use the `hermes-agent` authorized-continuation procedure and relevant references. A saved skill, task, child or open app does not establish unattended execution. This SOP alone does not arm a watcher/schedule or authorize restarting STOPPED/REVOKED/EXPIRED work. Save current state without promising an unverified continuation route.
 
 ## 7. Handoff and closeout
+
+Keep exploration learning separate from deal admission. Preserve original private evidence, index retained episodes through the economics entrypoint, and distill corrections and changed choices with source/review limits. Uncontacted hypotheses remain knowledge; qualifying contacts require supported dossier admission. Preserve historical invalid/consumed attempts and incomplete task states. Indexing is not full historical review or automatic future recall, and organizing knowledge does not authorize reconciliation, sending or lifecycle changes.
 
 After each verified contact, synchronize the existing pipeline/Deal Desk record and checkpoint with source, offer, contact type, exact receipt, current stage, owner, attempt consumption, unresolved gates and next action. Use the existing supported write path; if unavailable, save a precise handoff and report the integration gap instead of claiming the desk was updated. Do not alter an unrelated owner's deal or reactivate monitoring implicitly. Preserve private account evidence outside Git.
 

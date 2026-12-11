@@ -39,5 +39,6 @@ These commands use isolated homes, synthetic data and denied network/native exec
 - [Deployment and operations](docs/DEPLOYMENT.md): reconstruct, provision, diagnose, update and roll back.
 - [Manifest](packaging/MANIFEST.json), [source provenance](packaging/SOURCE_PROVENANCE.json), [skills](packaging/SKILLS.json), [dependency pins](dependencies.lock.json).
 - [Current handoff](STATE.md), [charter](docs/01_RESEARCH_CHARTER.md), [governance](docs/03_GOVERNANCE_TREASURY.md), [decisions](docs/06_DECISIONS.md).
+- [Architecture audit — 2026-12-11](docs/audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md): working-instance delta, selected procedural updates, maturity and portability limits.
 
 Historical design documents remain for provenance. The distribution does not claim autonomous income, continuous cognition, measured learning gains, enterprise readiness or operation without Hermes.

@@ -285,9 +285,28 @@ external claim for attribution and support.
   use the returned parent ID rather than copying child citation numbers.
   Share a ledger only with verified serialization because concurrent writes
   and locally assigned IDs can corrupt a merge.
+
+  When consolidating authorized child research, inspect the returned captures,
+  source/quote map, capture hashes and declared read scopes before accepting
+  its evidence. Register selected URLs in the parent ledger; use its returned
+  IDs to run quote checks against the capture bytes. Child citation numbers
+  are local and must not be copied into parent prose. Keep the verified
+  mapping and source lineage in the parent evidence artifact.
+
+  A hash comparison checks consistency with the supplied manifest, not source
+  authenticity; a child could supply both. Quote matching ignores whitespace,
+  case and selected Markdown markup, so it is not byte-for-byte equality or
+  proof that the source supports the claim. Independently inspect decisive
+  sources, their context and authority; retain partial-read and verification
+  limits. A child's PASS and the citation verifier do not replace that review.
 - **Quoting from a snippet instead of the page.** Evidence quotes must come
   from the extracted page text, not a search-result description — `web_extract`
   first, save the text, then `quote --from` that file.
+- **Trusting a successful extraction as complete.** A short capture or literal
+  ellipses between headings may omit decisive assumptions without an error flag.
+  Compare against expected source structure, recover needed text from an
+  authorized alternate source, and retain both captures and their lineage.
+  Record the actual read scope; successful retrieval is not full-document review.
 - **Paraphrasing into `quote --text`.** The verbatim check will reject it; the
   fix is to find the actual sentence, not to reword until something matches.
   Select a complete retrieved sentence or paragraph rather than an arbitrary

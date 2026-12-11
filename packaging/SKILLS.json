@@ -140,17 +140,21 @@
     },
     {
       "path": "economics/economic-exploration",
-      "source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "source_sha256": "62a9d1672bcc052a6e2c863f1d1d86ba15e83725f6acd4d51638c3f0a9e97df5",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
+      "packaged_skill_sha256": "d6a58304371e95181af23b979a1db0e1573935cf094608ebc1d5890014b25b42",
+      "prior_source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "prior_packaged_skill_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
     },
     {
       "path": "economics/economic-scout-round",
-      "source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "source_sha256": "8f6b00b87198632e8248d4a4f9d905d488ae8042f0f4db41a29aeb90d9fb7382",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
+      "packaged_skill_sha256": "11b8aa082aa5dd05a0ef6ba9b9daae7ed8a3fcd3aa00f7068ad62dedaaf62374",
+      "prior_source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "prior_packaged_skill_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
     },
     {
       "path": "email/email-inbox-triage",
@@ -258,10 +262,12 @@
     },
     {
       "path": "research/grounded-citations",
-      "source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "source_sha256": "8d0fc58947e303d0a4c44bf12d9dc5e25d9f7b690b030dfe7b97062004b8b167",
       "delivery": "included-custom",
       "upstream_license": "MIT",
-      "packaged_skill_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
+      "packaged_skill_sha256": "1400a92ee5fc6f4467a2e22fb6b401f60ec5820392154254fdd89e55154b05bf",
+      "prior_source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "prior_packaged_skill_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
     },
     {
       "path": "research/klein-explorer",
@@ -284,10 +290,12 @@
     },
     {
       "path": "software-development/deal-desk-watchers",
-      "source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "source_sha256": "636cb057faf2317134ab39b773f15c69fb52219eeaeafbee87d270b7fc360d99",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
+      "packaged_skill_sha256": "9ad7236aa587f4f0a127bdee9f96da0c0f7c5745f75f78a3cebb709cce815b78",
+      "prior_source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "prior_packaged_skill_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
     },
     {
       "path": "software-development/dogfood",

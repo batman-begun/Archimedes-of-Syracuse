@@ -20,6 +20,8 @@ Use for quick buyer-reply checks and for building, auditing or maintaining deal 
 
 Respect the current operator-defined channel exclusions in goals/GOAL_1/OPERATING_CONSTRAINTS.md. A template or old channel grant does not authorize use of an excluded platform.
 
+New deal admission requires the live substantive CONTACTED gate, not a candidate list or a promising research result. Keep uncontacted exploration and negative/provisional findings in original private packages, discoverable through the economics knowledge entrypoint. A mixed round does not promote all its research into deals. Preserve legacy unsent, held, bounced and invalid attempts as nonqualified audit/reconciliation cases; supported repair must retain original effects and attempt consumption. Knowledge organization grants no operational migration or remediation authority.
+
 ## One-shot buyer-reply workflow
 
 1. Open the live Desk inventory read-only and enumerate verified contacted threads by native ID, account and expected actor/anchor. Keep unsent, held, hard-bounced and contact-recovery-only entries separate; they are not ordinary buyer reply threads.
