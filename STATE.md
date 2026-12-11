@@ -1,5 +1,17 @@
 # Archimedes of Syracuse — current handoff
 
+## The Nairobi incident — documentation-only publication
+
+The founder requested a single-commit public retrospective of the R-020 failure, named [The Nairobi incident](docs/incidents/THE_NAIROBI_INCIDENT.md). The account preserves history, actual progress, findings, consequences, the distinction between correction and delivery capability, and the next correct procedure. It was prepared on a clean checkout of `main` at `a6532d55600518fdc2c0e0854a6cbb654dbc2b14`, without importing the older dirty worktree.
+
+Scope is the sanitized case, README navigation and this handoff only. Private source records were inspected; raw messages, addresses, account/transport identifiers, database rows and transcripts remain outside Git. The reviewed incident boundary was task v11/BLOCKED, three consumed invalid attempts and 0/3 valid CONTACTED; that historical snapshot is not live operating authority. Active-instance skill updates are described, not installed into the distribution by this change. No inbox read, buyer contact, remediation, Desk repair, runtime/goal/schedule change or release is part of this publication.
+
+Local verification: `bootstrap.py verify` passed for all 190 payload files; the four offline suites passed under Python 3.14 (core 289, work 31, memory 25, awareness 3). An initial core run with the system Python 3.9 failed because it is below the documented minimum; no compatibility repair is included. Relative-link and scoped privacy-pattern checks passed. A separate source-grounded documentation review found no publication blockers; its nonblocking suggestion to clarify pre-send versus post-send checks was incorporated. Final staged diff/privacy and whitespace review precede publication; remote status is read from the publication commit/PR. These checks do not demonstrate behavioral improvement.
+
+Next operational work, if separately authorized, must first reread current private state and resolve remediation/record-integrity dependencies. This publication does not resume it. Earlier distribution checkpoints below are retained as history, not instructions to replay a completed publication.
+
+## Prior distribution checkpoint — retained
+
 **Current frontier — 2026-12-10: clean distribution 0.1.0 proceeding to GitHub.** The founder requested the repository update after reviewing the preparation thread. Source candidate `a7bda82c417d951b99e6f9358439543b309d89f1` is on `build/clean-distribution`, based on `origin/main@eb69224f88ceefa915d0a9cfab247187832475a0`. A fresh fetch confirmed the baseline is unchanged, and all 347 offline tests plus the 190-file payload verification passed again before publication. The update uses a GitHub PR and remote CI. See [verification](docs/PACKAGING_VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [capability map](docs/CAPABILITY_MAP.md) and [source manifest](packaging/MANIFEST.json).
 
 The source package includes reusable goal/task/job/tool/harness/memory/skill mechanisms and a clean profile, with pinned Hermes and HeartBeat dependencies. It excludes specific work, buyer/session/history/log/credential/grant/schedule state. Prior dirty/untracked device audit/brief/handoff artifacts were preserved outside Git before moving to the upstream baseline; only public distribution records are carried here. Earlier committed decisions are retained below and in docs/06_DECISIONS.md.

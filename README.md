@@ -40,4 +40,8 @@ These commands use isolated homes, synthetic data and denied network/native exec
 - [Manifest](packaging/MANIFEST.json), [source provenance](packaging/SOURCE_PROVENANCE.json), [skills](packaging/SKILLS.json), [dependency pins](dependencies.lock.json).
 - [Current handoff](STATE.md), [charter](docs/01_RESEARCH_CHARTER.md), [governance](docs/03_GOVERNANCE_TREASURY.md), [decisions](docs/06_DECISIONS.md).
 
+## Incident learning
+
+[The Nairobi incident](docs/incidents/THE_NAIROBI_INCIDENT.md) records an actual live-instance failure: three misleading editorial pitches, inflated qualification records, the founder's capability challenge and the corrective decision procedure. It is a sanitized historical account outside the install payload, not raw buyer correspondence, a live checkpoint or evidence that the failure has been prevented.
+
 Historical design documents remain for provenance. The distribution does not claim autonomous income, continuous cognition, measured learning gains, enterprise readiness or operation without Hermes.
