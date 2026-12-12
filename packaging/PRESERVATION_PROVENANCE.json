@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "pilot": "P0-2026-12-12",
+  "baseline_commit": "af12a91ff9faba644d8ad7ef6e29d54d3abd6339",
+  "target": "macOS arm64; base CPython environment; retained Python 3.14.9 and uv 0.13.5",
+  "archive": {
+    "archive_sha256": "100ddc09a5090537b9784eca86de5a27b9239f09273781fcf9171cdd4ca0b3d1",
+    "archive_bytes": 198035411,
+    "manifest_sha256": "2c8c66ffc9e2d8071854a110c04c6abf0a7fa539e51dfe45920d28eab1198c71",
+    "artifact_files": 90
+  },
+  "archive_filename": "archimedes-p0-20261212-macos-arm64.tar.gz",
+  "artifact_uncompressed_bytes": 206576979,
+  "source_manifest_sha256": "9ccf3ecca0742b3ed1e4aeb17a6273f6abc67744daef90b77d2dc63ad2b23780",
+  "dependencies": {
+    "hermes-agent": {
+      "repository": "https://github.com/NousResearch/hermes-agent.git",
+      "commit": "a428f5344f777ccafe389c79d5b09384abef1437",
+      "license": "MIT",
+      "file_count": 27866,
+      "object_count": 28712,
+      "history": "pinned commit and complete tree only; explicit shallow boundary",
+      "submodules": 0,
+      "unresolved_lfs_pointers": 0
+    },
+    "heartbeat2": {
+      "repository": "https://github.com/electricsheephq/heartbeat2.git",
+      "commit": "0203250ece2a9c6e0ce0a7cbd5a4448f29800a49",
+      "license": "Apache-2.0",
+      "file_count": 267,
+      "object_count": 286,
+      "history": "pinned commit and complete tree only; explicit shallow boundary",
+      "submodules": 0,
+      "unresolved_lfs_pointers": 0
+    }
+  },
+  "wheel_count": 67,
+  "runtime_wheel_count": 65,
+  "build_wheels": [
+    "setuptools==84.1.0",
+    "wheel==0.48.0"
+  ],
+  "verification": {
+    "archive_restore": "PASS",
+    "guard": "macOS sandbox-exec denies all network; denies original Hermes/profile, project, acquisition, caches and primary artifact reads",
+    "network_canary": "PASS: PermissionError to IP socket",
+    "source_canaries": "PASS: denied original public source and synthetic acquisition file",
+    "fresh_cache": "empty destination cache; inherited environment excluded",
+    "source_bytes_modes": "PASS: inventories and Git fsck",
+    "frozen_graph_export": "PASS: byte hash equals retained export",
+    "editable_build": "PASS",
+    "imports_versions": "PASS",
+    "dependency_check": "PASS with exactly one upstream-recorded Pillow 13.0.0 override; raw uv pip check exit 1 retained",
+    "corrupt_wheel_before_write": "PASS",
+    "synthetic_acceptance_tests": 6,
+    "project_install_doctor_update_rollback": "PASS; restored sources; synthetic user config/state preserved",
+    "runtime_delivery": "NOT_RUN",
+    "clean_device": "NOT_RUN",
+    "full_offline_suites": "NOT_RUN; payload/code unchanged outside packaging tools"
+  },
+  "limitations": [
+    "same physical host; off-device backup NOT_RUN",
+    "one-commit shallow snapshots, no ancestor history",
+    "base Python closure only; optional extras/UI/Node/browser/native tool closures excluded",
+    "third-party native wheels retained as binaries, not rebuilt from source",
+    "fetch-use 0.4.0 publisher MIT metadata present; exact wheel/sdist lack LICENSE/NOTICE",
+    "own Archimedes source/profile payload remains in the project repository, not in the dependency archive",
+    "bootstrap requires host Python 3.14, Git and macOS system libraries"
+  ],
+  "tool_sha256": {
+    "packaging/preserve_sources.py": "0885f2d4f79f7440b5663b389dbca166e6cd29dfd6bd2a5f452f2e015b2c8b71",
+    "packaging/restore_preservation.py": "8352b8eea76840d0e4c9a9247bbdc8cc73e91b31f11dd1640e7522010aa7acf8",
+    "packaging/tests/test_preservation.py": "209c2a7d80b2859e47fb21f911a39109b07b20bdbb1aa4f96efcbe110eb3fd2c",
+    "dependencies.lock.json": "1e514784115e4b7316b7ad5c3736e9bb8581f8ba4ee8fc41c9c3d16edd071bd7",
+    ".github/workflows/offline.yml": "eccb28e57cd7ecc26a92053fd49b141865cc1600ef8eb74b025c9c8afff86832"
+  },
+  "preserved_failures": [
+    "public fetch interrupted during checkout; no live checkout altered",
+    "first source restore caught .gitattributes CRLF conversion; direct Git-blob materialization corrected it",
+    "uv sync --frozen followed remote wheel URLs; frozen export plus exact hashed local wheel installation corrected it",
+    "initial synthetic tests used macOS symlinked temp root; fixture now resolves its root"
+  ]
+}

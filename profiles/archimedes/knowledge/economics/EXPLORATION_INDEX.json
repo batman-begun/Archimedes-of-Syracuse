@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "purpose": "Empty discovery template for source-linked private exploration; not a deal queue.",
+  "authority": "Index entries do not authorize actions or change work lifecycle.",
+  "coverage_limits": [
+    "No historical instance research is included.",
+    "Discovery does not establish semantic review, current facts or future recall."
+  ],
+  "learning_entrypoint": "knowledge/economics/EXPLORATION_LEARNING.md",
+  "packages": [],
+  "standalone_research_files": [],
+  "legacy_sources": []
+}

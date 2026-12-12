@@ -25,3 +25,15 @@ The profile's 16 custom skill trees are materialized from regular-file snapshots
 Goal Markdown/INDEX, task/dossier schemas and selected procedural skills are data-portable. Context assembly, profile resolution, provider/tool/MCP dispatch, session/child lifecycle, retrieval/learning services, scheduling, host effect controls and secret provisioning need adapters or replacement harnesses. Replacing a model endpoint alone does not remove Hermes dependency.
 
 A future adapter must preserve versioned intent, bounded context, scoped memory/retrieval, tool/effect outcome receipts, current approval/budget/stop state, checkpoint uncertainty and external observability. No alternate runtime is selected or implemented by this distribution. Cross-device/OS/runtime validation is separate from repository completeness.
+
+## Upstream-loss recovery pilot — 2026-12-12
+
+The [P0 preservation pilot](PRESERVATION.md) now retains both exact source trees, target Python/uv archives and the base Python wheel closure in a portable owner-local archive. Archive-only restoration/build passes with network and original source/cache reads denied; the existing bootstrap accepts the restored dependency checkouts. This establishes local recovery of the declared inputs when source origins are unavailable. Full host/UI/optional-tool operation, off-device durability, clean-device boot and replacement of Hermes as the runtime remain unverified.
+
+## Procedure and knowledge delta — 2026-12-11
+
+The [current audit](audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md) compares the working profile and integration source with the packaged `a6532d5` baseline. Controller, versioned work-store, goal-context plugin, behavioral-memory implementation and meter logic remain the same in the compared paths. Many byte differences are deliberate packaging adaptations already recorded by source provenance, not newer runtime features.
+
+The selected new layer is procedural: economics skills retrieve source-linked learning before choosing search frames, keep uncontacted exploration outside new Deal Desk admission, distinguish education from acquisition, and recover the latest checkpoint without reviving old authority. Research procedures independently inspect child captures, remap citation IDs, preserve partial-read scope and separate hash/quote consistency from source validity and claim support. These rules do not add an enforced send gate, automatic retrieval or a learning-quality result.
+
+The clean payload now includes `knowledge/economics/EXPLORATION_INDEX.json` and `EXPLORATION_LEARNING.md` as empty templates plus a generic economic-awareness reference. No working-instance research, buyer data, grants or schedules is imported. Their contents are package-owned; edited receiving-instance files remain protected by update's drift refusal. Working-agent migration still needs a separately reviewed state/export contract.

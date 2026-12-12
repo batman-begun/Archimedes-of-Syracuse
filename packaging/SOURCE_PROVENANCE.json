@@ -8,6 +8,13 @@
     "profile": {
       "kind": "selected regular-file snapshot",
       "private_state_excluded": true
+    },
+    "procedure_sync": {
+      "review_baseline": "a6532d55600518fdc2c0e0854a6cbb654dbc2b14",
+      "observed_at": "2026-12-11T21:58:32.100086+07:00",
+      "kind": "selected read-only profile procedures adapted for clean distribution",
+      "private_state_excluded": true,
+      "runtime_modified": false
     }
   },
   "files": [
@@ -1057,9 +1064,12 @@
     {
       "file": "profiles/archimedes/skills/economics/economic-exploration/SKILL.md",
       "origin": "profile/skills/economics/economic-exploration/SKILL.md",
-      "source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "source_sha256": "62a9d1672bcc052a6e2c863f1d1d86ba15e83725f6acd4d51638c3f0a9e97df5",
       "packaging_changes": true,
-      "packaged_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
+      "packaged_sha256": "d6a58304371e95181af23b979a1db0e1573935cf094608ebc1d5890014b25b42",
+      "prior_source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
+      "prior_packaged_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e",
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
     },
     {
       "file": "profiles/archimedes/skills/economics/economic-exploration/references/buyer-demand-qualification.md",
@@ -1085,9 +1095,12 @@
     {
       "file": "profiles/archimedes/skills/economics/economic-scout-round/SKILL.md",
       "origin": "profile/skills/economics/economic-scout-round/SKILL.md",
-      "source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "source_sha256": "8f6b00b87198632e8248d4a4f9d905d488ae8042f0f4db41a29aeb90d9fb7382",
       "packaging_changes": true,
-      "packaged_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
+      "packaged_sha256": "11b8aa082aa5dd05a0ef6ba9b9daae7ed8a3fcd3aa00f7068ad62dedaaf62374",
+      "prior_source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
+      "prior_packaged_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e",
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
     },
     {
       "file": "profiles/archimedes/skills/economics/economic-scout-round/references/acceptance-scenarios.md",
@@ -1225,9 +1238,12 @@
     {
       "file": "profiles/archimedes/skills/research/grounded-citations/SKILL.md",
       "origin": "profile/skills/research/grounded-citations/SKILL.md",
-      "source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
-      "packaging_changes": false,
-      "packaged_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
+      "source_sha256": "8d0fc58947e303d0a4c44bf12d9dc5e25d9f7b690b030dfe7b97062004b8b167",
+      "packaging_changes": true,
+      "packaged_sha256": "1400a92ee5fc6f4467a2e22fb6b401f60ec5820392154254fdd89e55154b05bf",
+      "prior_source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "prior_packaged_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
     },
     {
       "file": "profiles/archimedes/skills/research/grounded-citations/references/citation-formats.md",
@@ -1344,9 +1360,12 @@
     {
       "file": "profiles/archimedes/skills/software-development/deal-desk-watchers/SKILL.md",
       "origin": "profile/skills/software-development/deal-desk-watchers/SKILL.md",
-      "source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "source_sha256": "636cb057faf2317134ab39b773f15c69fb52219eeaeafbee87d270b7fc360d99",
       "packaging_changes": true,
-      "packaged_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
+      "packaged_sha256": "9ad7236aa587f4f0a127bdee9f96da0c0f7c5745f75f78a3cebb709cce815b78",
+      "prior_source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
+      "prior_packaged_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2",
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
     },
     {
       "file": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/deal-continuity.md",
@@ -1410,6 +1429,46 @@
       "source_sha256": "bc5d9e974b0a484f39e763ab7ba4005468a23aba4c11f4402d7ed84302f8ef0d",
       "packaging_changes": true,
       "packaged_sha256": "fe77e8cda4aac06a92546727c662acc16ae78e467ff08aeab1cc899ff3b53e22"
+    },
+    {
+      "file": "profiles/archimedes/knowledge/economics/README.md",
+      "origin": "profile/knowledge/economics/README.md",
+      "source_sha256": "0cf4955cb76fc89c40d37402a12140e024ca786ec9c1e0309d4bd0dbe4d91611",
+      "packaged_sha256": "551c8bd4e421c8d80f9a8636b54881f9c618ee4c66e940a9353f6c39b557d2ec",
+      "packaging_changes": true,
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
+    },
+    {
+      "file": "profiles/archimedes/skills/economics/economic-exploration/references/economic-awareness.md",
+      "origin": "profile/skills/economics/economic-exploration/references/economic-awareness.md",
+      "source_sha256": "964d49e7bfa9c2664cbe570f774161e9c704142f098e0f006c1d98d48e0076c5",
+      "packaged_sha256": "083ffd7cfffb1d123ce9b8a621712906dce0230bcb6c2783d98514c8249301de",
+      "packaging_changes": true,
+      "audit_adaptation": "Reusable procedure only; private case/grant references removed, existing safeguards retained, no live installation."
+    },
+    {
+      "file": "profiles/archimedes/knowledge/economics/EXPLORATION_INDEX.json",
+      "origin": "distribution/empty-knowledge-template",
+      "source_sha256": "875e7da1d439bb098f5884464da11046950f531f3cb4e5b278ef3d132c53d699",
+      "packaged_sha256": "875e7da1d439bb098f5884464da11046950f531f3cb4e5b278ef3d132c53d699",
+      "packaging_changes": false,
+      "audit_adaptation": "New empty receiving-instance template; no source-instance records included."
+    },
+    {
+      "file": "profiles/archimedes/knowledge/economics/EXPLORATION_LEARNING.md",
+      "origin": "distribution/empty-knowledge-template",
+      "source_sha256": "b7bc9ad311d56d6361238048c23a174d3df2c9ee8656f71d41d8f4b120646f8c",
+      "packaged_sha256": "b7bc9ad311d56d6361238048c23a174d3df2c9ee8656f71d41d8f4b120646f8c",
+      "packaging_changes": false,
+      "audit_adaptation": "New empty receiving-instance template; no source-instance records included."
+    },
+    {
+      "file": "packaging/SKILLS.json",
+      "origin": "distribution/selected-skill-inventory",
+      "source_sha256": "4847496ed3939d355f3652a48a1f618a2a2aa1692fce82feaeb5c1443f73d211",
+      "packaged_sha256": "4847496ed3939d355f3652a48a1f618a2a2aa1692fce82feaeb5c1443f73d211",
+      "packaging_changes": true,
+      "audit_adaptation": "Refresh four selected procedure source/packaged hashes; preserve skill selection and notices."
     }
   ],
   "new_files": "Bootstrap, deployment docs, profile discovery/authority templates, packaging and their tests were authored for this distribution.",

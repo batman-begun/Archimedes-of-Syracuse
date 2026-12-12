@@ -38,3 +38,17 @@ Prior entries remain the record of their original dates/scopes. The new template
 ## GitHub source update — 2026-12-10
 
 - DEC-017: After local candidate preparation, the founder requested that the repository update proceed using the preparation thread as context. Publish the prepared clean source candidate through a GitHub PR and check remote CI before integration. This extends DEC-016's local-only preparation scope to the source repository update; clean-device/runtime testing, operational capability grants and tagged releases remain separate decisions.
+
+## Architecture audit and local source checkpoint — 2026-12-11
+
+- DEC-018: The founder requested a full Archimedes audit against the latest accessible system and authorized a local repository commit if meaningful reusable differences were found. The selected delta is economic knowledge organization/retrieval, research evidence consolidation and bounded recovery procedures, with empty receiving-instance knowledge templates. Record source hashes and packaging adaptations; exclude accumulated private research, instance state and permissions. This authorizes the reviewed local source checkpoint, not a live update, model/connector/scheduler action, push, merge or tagged release. Existing decisions and completed grants remain historical within their original scope.
+
+- DEC-019: After receiving the audit conclusion and local source checkpoint `7e3a81c`, the founder requested publication of the meaningful changes to the repository. Push the prepared audit/procedure branch and open its GitHub PR, preserving the stated evidence limits and public-safe payload. This extends DEC-018 to source publication; runtime activation, merge and tagged release remain separate scopes.
+
+## Architectural independence: preservation pilot — 2026-12-12
+
+- DEC-020: The founder requested that Archimedes become an independent architecture, proposed **Architectural Distillation & Independence**, and then explicitly commissioned its first source/build preservation and restore step. This authorizes local artifact/tooling work, public build-input acquisition and scratch offline reconstruction of the exact dependency pins. The implemented pilot targets macOS arm64 base Python dependencies; its [receipt and limits](PRESERVATION.md) distinguish retained source/build inputs from full host operation, clean-device boot and architectural independence. No live profile/model/connector/scheduler activation, state migration, source extraction, commit/push or release follows from this preservation grant. Earlier decisions retain their original scope/history.
+
+- DEC-021: Following the founder's commit follow-up, preserve the completed P0 tools/tests/provenance and independence/recovery documentation as a local source checkpoint. The dependency archive and private receipts remain outside Git; unrelated untracked duplicates are excluded by explicit path selection. This extends the preceding local-work checkpoint to a Git commit only; push, merge, release, off-device artifact publication and runtime activation remain separate scopes.
+
+- DEC-022: The founder clarified that P0 should be committed to their GitHub account. Publish `build/preservation-p0` and open its source PR to `main`, with fresh remote CI. This extends DEC-021 to GitHub source publication. The dependency archive and private evidence remain outside the repository; merge, tagged release, artifact redistribution and live runtime changes are not part of this source update.
