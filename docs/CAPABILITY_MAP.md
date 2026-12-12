@@ -26,6 +26,10 @@ Goal Markdown/INDEX, task/dossier schemas and selected procedural skills are dat
 
 A future adapter must preserve versioned intent, bounded context, scoped memory/retrieval, tool/effect outcome receipts, current approval/budget/stop state, checkpoint uncertainty and external observability. No alternate runtime is selected or implemented by this distribution. Cross-device/OS/runtime validation is separate from repository completeness.
 
+## Upstream-loss recovery pilot — 2026-12-12
+
+The [P0 preservation pilot](PRESERVATION.md) now retains both exact source trees, target Python/uv archives and the base Python wheel closure in a portable owner-local archive. Archive-only restoration/build passes with network and original source/cache reads denied; the existing bootstrap accepts the restored dependency checkouts. This establishes local recovery of the declared inputs when source origins are unavailable. Full host/UI/optional-tool operation, off-device durability, clean-device boot and replacement of Hermes as the runtime remain unverified.
+
 ## Procedure and knowledge delta — 2026-12-11
 
 The [current audit](audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md) compares the working profile and integration source with the packaged `a6532d5` baseline. Controller, versioned work-store, goal-context plugin, behavioral-memory implementation and meter logic remain the same in the compared paths. Many byte differences are deliberate packaging adaptations already recorded by source provenance, not newer runtime features.

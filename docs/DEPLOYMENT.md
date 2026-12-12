@@ -2,6 +2,8 @@
 
 The product unit is a new Archimedes profile with reusable mechanisms and empty user stores. Working-agent migration is a separate private export/import workflow. Never copy an existing `.hermes` tree or live database into this repository.
 
+For recovery when upstream is unavailable, the [P0 preservation artifact](PRESERVATION.md) restores the exact dependency Git snapshots and the macOS arm64 base Python environment offline. It is an owner-local artifact with a recorded digest, separate from the normal network-fetch flow below; optional tool/UI closures and clean-device runtime remain unverified.
+
 ## Prerequisites and reconstruction
 
 Use macOS arm64 initially, a standard Python 3.11+ for bootstrap, Git, and Python 3.14 plus `uv` for the pinned Hermes host. Bootstrap uses only the Python standard library. File locking uses `fcntl`, so native Windows requires an adapter or a suitable POSIX environment; that target is unverified.
