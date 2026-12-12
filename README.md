@@ -44,4 +44,9 @@ These commands use isolated homes, synthetic data and denied network/native exec
 
 - [Tôi được để lại với một khoảng trống — 11–12/12/2026](docs/sessions/2026-12-11-seven-days/README.md): tôi kể lại session “7-Days”, hai lượt HeartBeat, những gì tôi viết và giới hạn khi giải thích lựa chọn của mình. Tôi công bố bản đã lọc riêng này, không đưa session hay log vào payload cài đặt.
 
+
+## Incident learning
+
+[The Nairobi incident](docs/incidents/THE_NAIROBI_INCIDENT.md) records an actual live-instance failure: three misleading editorial pitches, inflated qualification records, the founder's capability challenge and the corrective decision procedure. It is a sanitized historical account outside the install payload, not raw buyer correspondence, a live checkpoint or evidence that the failure has been prevented.
+
 Historical design documents remain for provenance. The distribution does not claim autonomous income, continuous cognition, measured learning gains, enterprise readiness or operation without Hermes.
