@@ -13,6 +13,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python bootstrap.py verify
+      - run: python -B -m unittest discover -s packaging/tests -v
       - run: python -B packaging/run_offline.py core
       - run: python -B packaging/run_offline.py work
       - run: python -B packaging/run_offline.py memory

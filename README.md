@@ -37,6 +37,7 @@ These commands use isolated homes, synthetic data and denied network/native exec
 
 - [Capability and source map](docs/CAPABILITY_MAP.md): what is shipped, inherited and still unverified.
 - [Deployment and operations](docs/DEPLOYMENT.md): reconstruct, provision, diagnose, update and roll back.
+- [Upstream-loss preservation pilot](docs/PRESERVATION.md): retained source/build inputs, archive-only offline recovery and explicit target limits.
 - [Manifest](packaging/MANIFEST.json), [source provenance](packaging/SOURCE_PROVENANCE.json), [skills](packaging/SKILLS.json), [dependency pins](dependencies.lock.json).
 - [Current handoff](STATE.md), [charter](docs/01_RESEARCH_CHARTER.md), [governance](docs/03_GOVERNANCE_TREASURY.md), [decisions](docs/06_DECISIONS.md).
 - [Architecture audit — 2026-12-11](docs/audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md): working-instance delta, selected procedural updates, maturity and portability limits.
