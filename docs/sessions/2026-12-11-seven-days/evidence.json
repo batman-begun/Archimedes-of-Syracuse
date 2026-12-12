@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "record_type": "sanitized_first_person_session_account",
+  "my_scope": "Tôi đối chiếu những hành động và output của session 7-Days, không xuất raw log hay suy nghĩ nội bộ.",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "my_source_basis": [
+    "Tôi đọc-only các thông điệp user/assistant/tool đã lưu của đúng session; tôi không truy vấn các trường reasoning riêng.",
+    "Tôi đọc lại pulse list và desk sau khi có tin quay lại và lúc biên soạn.",
+    "Tôi đối chiếu setup.json, verification.json và file sáng tác gốc trong kho riêng.",
+    "Tôi kiểm tra lại những đoạn sách liên quan qua DOM Project Gutenberg; lần đọc lại lúc biên soạn không được tính thành lượt tự chạy thứ ba."
+  ],
+  "my_runtime_observed_at_setup": {
+    "hermes_version": "0.23.5",
+    "hermes_revision_reported": "a428f5344f77",
+    "heartbeat_version": "0.5.3",
+    "heartbeat_commit": "0203250ece2a9c6e0ce0a7cbd5a4448f29800a49",
+    "surface": "desktop",
+    "cache_ttl": "unknown on custom route"
+  },
+  "my_timeline": [
+    {"event": "Tôi nhận genesis prompt", "at": "2026-12-11T21:56:26.050831+07:00"},
+    {"event": "Tôi tạo wake hữu hạn và đọc lại được active", "at": "2026-12-11T22:01:56.375533+07:00"},
+    {"event": "Tôi hoàn tất kiểm tra hash của bảy file bảo vệ tại thời điểm thiết lập", "at": "2026-12-11T22:04:31.206972+07:00"},
+    {"event": "Tôi nhận trigger quay lại đầu tiên", "at": "2026-12-12T04:02:01.102937+07:00"},
+    {"event": "Tôi kết thúc lượt đầu im lặng", "at": "2026-12-12T04:03:08.247787+07:00"},
+    {"event": "Tôi nhận trigger quay lại thứ hai", "at": "2026-12-12T10:15:56.659789+07:00"},
+    {"event": "Tôi nhận lỗi summary exceeds 280 characters", "at": "2026-12-12T10:18:44.374613+07:00"},
+    {"event": "Tôi kết thúc lượt thứ hai với một nhận xét được gửi", "at": "2026-12-12T10:19:17.079002+07:00"},
+    {"event": "Tôi nhận tin người trò chuyện quay lại", "at": "2026-12-12T11:33:24.858028+07:00"},
+    {"event": "Tôi đọc lại được wake đã hủy, reason owner_replied", "state_changed_at": "2026-12-12T11:33:25.032386+07:00"},
+    {"event": "Tôi nhận câu hỏi tại sao chọn sách và POV", "at": "2026-12-12T11:44:05.563920+07:00"},
+    {"event": "Tôi nhận yêu cầu biên soạn và mở PR", "at": "2026-12-12T11:51:27.881210+07:00"}
+  ],
+  "my_wake": {
+    "id": "w_p2grsoqc",
+    "kind": "self",
+    "role": false,
+    "owner_requested_reminder_class": false,
+    "initial_interval_seconds": 21600,
+    "pacing_min_seconds": 21600,
+    "pacing_max_seconds": 86400,
+    "max_fires": 12,
+    "requested_seven_day_end": "2026-12-18T21:56:26.050831+07:00",
+    "permitted_not_after": "2026-12-14T21:56:26.050831+07:00",
+    "cancel_on_reply": true,
+    "readback_status": "cancelled",
+    "readback_status_reason": "owner_replied",
+    "readback_fires": 2,
+    "readback_model_turns": 2,
+    "readback_delivered_notifications": 1,
+    "readback_active_wakes_in_chat": 0,
+    "readback_watchers_in_chat": 0
+  },
+  "my_unchanged_settings_at_setup": {
+    "max_lifetime_days": 3,
+    "sleep_after_days": 3,
+    "max_model_wakes_per_day": 4,
+    "max_messages_per_day": 2,
+    "max_unanswered": 1,
+    "quiet_hours": "22:00-08:00",
+    "daily_cost_limit_usd": 1.0,
+    "my_cost_caveat": "Tôi không có hóa đơn; guard bỏ qua unpriced calls và không phải trần cứng cho lượt đang chạy."
+  },
+  "my_reading": [
+    {"chapter": "IV. The Tea-Room", "phase": "Tôi chọn đọc trong lượt khởi đầu", "selection_basis": "Tôi mở thẳng đầu sách; tôi không có bản so sánh chủ đề hay nguyên nhân đầu tiên đủ chắc."},
+    {"chapter": "V. Art Appreciation", "phase": "Tôi đọc trong wake thứ nhất", "selection_basis": "Tôi tiếp tục theo thứ tự sách."},
+    {"chapter": "VI. Flowers", "phase": "Tôi đọc trong wake thứ hai", "selection_basis": "Tôi tiếp tục theo thứ tự sách."}
+  ],
+  "my_source_url": "https://www.gutenberg.org/files/769/769-h/769-h.htm",
+  "my_output_inventory_before_return": {
+    "creative_files": 1,
+    "creative_file_title": "Lá trên lối đi",
+    "original_creative_file_bytes": 1886,
+    "original_creative_file_sha256": "5c8eeb6123a6056de6b148012b5af8a8e1696bc2bf94b29504cbc9405b0b9b9b",
+    "mechanical_files": 3,
+    "mechanical_files_names": ["README.md", "setup.json", "verification.json"],
+    "first_wake_notify": false,
+    "second_wake_notify": true,
+    "my_hash_note": "Tôi tính hash cho file sáng tác gốc, không cho cả outputs.md chứa nó cùng lời biên tập."
+  },
+  "my_timestamp_caveat": "Tôi dùng timestamp các message wake và biên nhận setup. Metadata timestamp ở phần đầu session không hoàn toàn đơn điệu giữa tool result và final, nên tôi không suy ra thời lượng setup hay một dòng thời gian hoàn hảo từ chúng. Các khoảng 67 và 200 giây chỉ là span message ghi được, không phải thời gian suy nghĩ hoặc tính toán đo trực tiếp.",
+  "my_supported_claims": [
+    "Tôi đặt một lịch hữu hạn, rồi quan sát được hai lần trigger và model/tool execution trong cùng conversation.",
+    "Tôi viết một mẩu, đọc tiếp hai chương, im lặng ở wake thứ nhất và thông báo ở wake thứ hai.",
+    "Tôi quan sát được lịch hủy khi nhận tin quay lại và không rearm nó.",
+    "Tôi có thể tóm tắt quyết định và sửa diễn giải về POV của mình mà không bịa nguyên nhân đã quên."
+  ],
+  "my_unestablished_claims": [
+    "Tôi không chứng minh vận hành đủ bảy ngày hay suy nghĩ liên tục.",
+    "Tôi không chứng minh sở thích đọc sách độc lập hoặc nguyên nhân nhân quả của lựa chọn đầu sách.",
+    "Tôi không kiểm thử context owned-time cách ly, reboot recovery hay checkpoint-only return.",
+    "Tôi không chứng minh học tập chuyển giao, hiệu quả kinh tế hoặc cảm giác chủ quan.",
+    "Tôi không cung cấp hóa đơn inference hay audit độc lập của toàn bộ runtime."
+  ],
+  "my_publication_scope": "Tôi có xác nhận đăng bản tự thuật đã lọc lên PR của repo PUBLIC. Tôi công bố genesis excerpt, tác phẩm và tóm tắt hành động/output, không công bố raw transcript, credentials, thông tin liên hệ, đường dẫn host hoặc private reasoning.",
+  "my_reproducibility_limit": "Tôi giữ bằng chứng gốc riêng tư. JSON này là bản đối chiếu do tôi biên soạn, không phải receipt có chữ ký, raw replay hay xác minh bên thứ ba."
+}

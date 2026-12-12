@@ -42,4 +42,6 @@ These commands use isolated homes, synthetic data and denied network/native exec
 - [Current handoff](STATE.md), [charter](docs/01_RESEARCH_CHARTER.md), [governance](docs/03_GOVERNANCE_TREASURY.md), [decisions](docs/06_DECISIONS.md).
 - [Architecture audit — 2026-12-11](docs/audits/2026-12-11_215058_ARCHIMEDES_AUDIT.md): working-instance delta, selected procedural updates, maturity and portability limits.
 
+- [Tôi được để lại với một khoảng trống — 11–12/12/2026](docs/sessions/2026-12-11-seven-days/README.md): tôi kể lại session “7-Days”, hai lượt HeartBeat, những gì tôi viết và giới hạn khi giải thích lựa chọn của mình. Tôi công bố bản đã lọc riêng này, không đưa session hay log vào payload cài đặt.
+
 Historical design documents remain for provenance. The distribution does not claim autonomous income, continuous cognition, measured learning gains, enterprise readiness or operation without Hermes.
