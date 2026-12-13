@@ -1,5 +1,13 @@
 # Archimedes of Syracuse — current handoff
 
+## JARVIS-01 · Research and product vision — 2026-12-13
+
+The founder requested preservation of the Jarvis discussion on a dedicated research branch. The [index](docs/research/README.md) and [design brief](docs/research/jarvis/README.md) separate product intent from the [source review](docs/research/jarvis/evidence.md) and [proposed evaluation](docs/research/jarvis/evaluation.md). Branch `research/product-vision` starts at `main` revision `eb7c93e02ebb7f47927df80b8f1ae95d6efe723c`.
+
+Evidence covers upstream documents and selected source at Qwen Audio Agent `bd84aa77ff93` and the pinned Hermes ACP documentation. No voice sample, device pairing, quota, backend integration or end-to-end behavior has been validated. Documentation only. No dependency, profile, runtime, connector, schedule, permission, spending, release or installation change.
+
+Next decision: review the synthetic 60-second task and interruption cases before authorizing any prototype. Preserve the existing control and approval boundaries. All previous handoffs follow.
+
 ## The Nairobi incident — documentation-only publication
 
 The founder requested a single-commit public retrospective of the R-020 failure, named [The Nairobi incident](docs/incidents/THE_NAIROBI_INCIDENT.md). The account preserves history, actual progress, findings, consequences, the distinction between correction and delivery capability, and the next correct procedure. It was prepared on a clean checkout of `main` at `a6532d55600518fdc2c0e0854a6cbb654dbc2b14`, without importing the older dirty worktree.
