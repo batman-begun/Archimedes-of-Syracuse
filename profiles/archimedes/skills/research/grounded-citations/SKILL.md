@@ -51,7 +51,7 @@ Retrieval comes from whatever is configured: `web_search`, `web_extract`,
 `browser_exec`, or `terminal` (curl, CLIs).
 
 Ledger location: `$HERMES_HOME/cache/citations/ledger.json` (profile-aware).
-Override per task with `--ledger <path>` or `HERMES_CITATION_LEDGER`.
+Override per task with `--ledger <path>` or `HERMES_CITATION_LEDGER`. **Place the global `--ledger` option before the subcommand:** `python "$S" --ledger <path> add <url>` (likewise quote/render/verify). The installed argparse rejects trailing `--ledger` after a subcommand; any older example using that order must be reordered. Use an available Python >=3.10 for current script type syntax; the macOS system `python3` may be older than Hermes's managed interpreter.
 
 ## How to Run
 
@@ -286,27 +286,41 @@ external claim for attribution and support.
   Share a ledger only with verified serialization because concurrent writes
   and locally assigned IDs can corrupt a merge.
 
-  When consolidating authorized child research, inspect the returned captures,
-  source/quote map, capture hashes and declared read scopes before accepting
-  its evidence. Register selected URLs in the parent ledger; use its returned
-  IDs to run quote checks against the capture bytes. Child citation numbers
-  are local and must not be copied into parent prose. Keep the verified
-  mapping and source lineage in the parent evidence artifact.
+### Multi-agent research pattern: parent verifies child evidence
 
-  A hash comparison checks consistency with the supplied manifest, not source
-  authenticity; a child could supply both. Quote matching ignores whitespace,
-  case and selected Markdown markup, so it is not byte-for-byte equality or
-  proof that the source supports the claim. Independently inspect decisive
-  sources, their context and authority; retain partial-read and verification
-  limits. A child's PASS and the citation verifier do not replace that review.
+When a parent task delegates parallel research to subagents and must consolidate findings into a single deliverable:
+
+1. **Separate ledgers per agent**: Each subagent initializes its own ledger (`--ledger <child-dir>/citations.json`) and registers sources at retrieval time. The parent also maintains its own ledger (`--ledger <parent-dir>/citations.json`).
+
+2. **Child delivers evidence package**: Each child returns its `source-quote-map.json` (claim → source_id → verbatim quote → capture_path), `captures/` directory with full extracted text, `capture-manifest.json` (provenance, SHA256, read_scope), and `verification.json` (CLI quote check results).
+
+3. **Parent registers child sources**: After receiving child artifacts, parent runs `sources.py add <child-urls> --ledger <parent-ledger>` to get stable parent ledger IDs. Do this *before* verifying quotes.
+
+4. **Parent verifies with parent IDs**: For each child quote, parent runs `sources.py quote <parent-id> --text "exact quote from child" --from <child-capture-path> --ledger <parent-ledger>`. The quote must match the child's capture file verbatim. This proves the child's claim is grounded in its own retrieved evidence, using the parent's authoritative numbering.
+
+5. **Parent checks capture integrity**: Parent independently computes SHA256 of each child capture file and compares to child's `capture-manifest.json`. Mismatch = child capture was modified or manifest is stale.
+
+6. **Parent confirms read scope**: Parent reads child's declared `read_scope` (from `source-quote-map.json` or `capture-manifest.json`) and confirms it matches what was actually extracted (e.g., "targeted sections 11.1, 11.6" not "full document" for a truncated PDF extract).
+
+7. **Parent builds unified evidence map**: Parent emits `evidence-map.json` with all verified quotes, parent source IDs, capture paths, SHA256, and read scopes. Child local IDs are not propagated.
+
+8. **Parent renders Sources block**: Use `sources.py render --style evidence --cited-in <parent-draft> --ledger <parent-ledger>` to generate the final Sources block from the parent ledger.
+
+**Pitfall**: Do not copy child citation numbers into parent prose. Child IDs are local to the child ledger and will not resolve in the parent's Sources block. Always use the parent ledger IDs returned by `sources.py add` in step 3.
+
+**Pitfall**: Do not skip the capture SHA256 check. A child could return a quote that exists in some other file, not the declared capture. The SHA256 binds the quote to the exact bytes the child retrieved.
+
+**Pitfall**: Do not register sources in parent ledger before verifying child captures exist and quotes match. Register → verify → consolidate in that order.
+
 - **Quoting from a snippet instead of the page.** Evidence quotes must come
   from the extracted page text, not a search-result description — `web_extract`
   first, save the text, then `quote --from` that file.
-- **Trusting a successful extraction as complete.** A short capture or literal
-  ellipses between headings may omit decisive assumptions without an error flag.
-  Compare against expected source structure, recover needed text from an
-  authorized alternate source, and retain both captures and their lineage.
-  Record the actual read scope; successful retrieval is not full-document review.
+- **Trusting a short successful extraction as complete.** Literal `...` between
+  headings can hide decisive assumptions or entire sections even without an
+  error/truncation flag. Compare suspiciously short captures with expected page
+  structure and recover needed text from the browser DOM, linked raw source or
+  full saved capture. Retain both snapshots and label lineage; successful GET
+  or a large char_limit does not prove the missing argument was retrieved.
 - **Paraphrasing into `quote --text`.** The verbatim check will reject it; the
   fix is to find the actual sentence, not to reword until something matches.
   Select a complete retrieved sentence or paragraph rather than an arbitrary

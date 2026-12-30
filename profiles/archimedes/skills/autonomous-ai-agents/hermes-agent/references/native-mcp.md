@@ -27,7 +27,9 @@ python -c "import pm; pm.sync_venv(['mcp'], explicit=True)"
 
 ## Quick Start
 
-Add MCP servers to `~/.hermes/config.yaml` under the `mcp_servers` key:
+Resolve the active profile's `$HERMES_HOME` before any change. Paths below such as `~/.hermes/config.yaml` describe the default profile only; use the active profile's config and never modify another profile by accident. Prefer the installed `hermes mcp` setup/authorization flow where supported, and verify exact CLI help before using version-dependent commands.
+
+Add MCP servers to the active profile's `config.yaml` under the `mcp_servers` key:
 
 ```yaml
 mcp_servers:
@@ -36,7 +38,7 @@ mcp_servers:
     args: ["mcp-server-time"]
 ```
 
-Restart Hermes Agent. On startup it will:
+Current official documentation supports `/reload-mcp` to reload configuration and refresh tools; starting a new session/restarting is also an option. Check the installed release and surface rather than assuming a restart is always required. On startup it will:
 1. Connect to the server
 2. Discover available tools
 3. Register them with the prefix `mcp_time_*`
@@ -264,7 +266,7 @@ mcp_servers:
     command: "npx"
     args: ["-y", "@modelcontextprotocol/server-github"]
     env:
-      GITHUB_PERSONAL_ACCESS_TOKEN: "YOUR_LOCALLY_PROVISIONED_SECRET"
+      GITHUB_PERSONAL_ACCESS_TOKEN: "ghp_xxxxxxxxxxxxxxxxxxxx"
     timeout: 60
 ```
 
@@ -299,7 +301,7 @@ mcp_servers:
     command: "npx"
     args: ["-y", "@modelcontextprotocol/server-github"]
     env:
-      GITHUB_PERSONAL_ACCESS_TOKEN: "YOUR_LOCALLY_PROVISIONED_SECRET"
+      GITHUB_PERSONAL_ACCESS_TOKEN: "ghp_xxxxxxxxxxxxxxxxxxxx"
 
   company_api:
     url: "https://mcp.internal.company.com/mcp"
@@ -343,4 +345,4 @@ Disable sampling for untrusted servers with `sampling: { enabled: false }`.
 - Tool results are returned as JSON with either `{"result": "..."}` or `{"error": "..."}`
 - The native MCP client is independent of `mcporter` -- you can use both simultaneously
 - Server connections are persistent and shared across all conversations in the same agent process
-- Adding or removing servers requires restarting the agent (no hot-reload currently)
+- Current official docs support `/reload-mcp`; runtime `notifications/tools/list_changed` can refresh tool discovery, and the messaging gateway also watches configuration. These are distinct mechanisms and release/surface-dependent. See https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp before operating; do not infer that this desktop session has applied a change merely because the config was saved.

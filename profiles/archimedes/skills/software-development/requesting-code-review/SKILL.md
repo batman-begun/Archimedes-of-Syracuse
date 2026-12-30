@@ -42,7 +42,7 @@ quality gates, an independent reviewer subagent, and an auto-fix loop.
 git diff --cached
 ```
 
-If empty, inspect `git diff` and `git status --short`. Review unstaged diffs as-is; for scoped untracked files, read them directly. Do not require staging, assume nothing changed, or use an unrelated prior commit.
+Determine what will actually be delivered. For unstaged local work, collect the agreed tracked paths with `git diff --binary HEAD -- <paths>` and enumerate scoped untracked paths with `git ls-files --others --exclude-standard -- <paths>`. Read each new file or add its `git diff --no-index --binary -- /dev/null <file>` (exit 1 means differences) to the review patch. Use this exact combined change set for static scans and delegation. A cached-only diff can silently omit most of a working change; never stage merely to review it.
 
 If the diff exceeds 15,000 characters, split by file:
 ```bash
@@ -52,7 +52,7 @@ git diff HEAD -- specific_file.py
 
 ## Step 2 — Static security scan
 
-Scan added lines only. Any match is a security concern fed into Step 5.
+Scan added lines of the review patch from Step 1, including scoped new files; substitute that input for `git diff --cached` in the examples below whenever delivery is unstaged. Treat a match as a review lead, not a verdict; trace the source of executable bytes and inputs. For restore/import code, verify that callbacks and helper binaries come from a trusted source outside the artifacts they verify, because a hash checked against a receipt in the same artifact establishes consistency, not trust.
 
 ```bash
 # Hardcoded secrets
@@ -73,23 +73,21 @@ git diff --cached | grep "^+" | grep -E "execute\(f\"|\.format\(.*SELECT|\.forma
 
 ## Step 3 — Baseline tests and linting
 
-Detect the project language and run the appropriate tools. Capture the failure
-count BEFORE your changes as **baseline_failures** (stash changes, run, pop).
-Only NEW failures introduced by your changes block the change. Do not stash or reset user work to measure baseline; prefer captured pre-change test evidence and label an unavailable baseline explicitly.
+Resolve the repository's supported interpreter and documented test runner before establishing a baseline. Capture pre-change results on that runner (or in a separate clean checkout); do not stash or reset user work. Compare like-for-like suites and interpreter versions, because a shell default can produce unrelated import or discovery failures. Preserve the actual test process exit status; a piped formatter's zero exit status is not a pass. Label an unavailable baseline explicitly.
 
 **Test frameworks** (auto-detect by project files):
 ```bash
 # Python (pytest)
-python -m pytest --tb=no -q 2>&1 | tail -5
+python -m pytest --tb=no -q
 
 # Node (npm test)
-npm test -- --passWithNoTests 2>&1 | tail -5
+npm test -- --passWithNoTests
 
 # Rust
-cargo test 2>&1 | tail -5
+cargo test
 
 # Go
-go test ./... 2>&1 | tail -5
+go test ./...
 ```
 
 **Linting and type checking** (run only if installed):
@@ -185,7 +183,7 @@ Return ONLY this JSON:
 
 Combine results from Steps 2, 3, and 5.
 
-**All passed:** Proceed to Step 8 (commit).
+**All passed:** Proceed to Step 8 (delivery; commit only if authorized).
 
 **Any failures:** Report what failed, then proceed to Step 7 (auto-fix).
 
@@ -235,7 +233,7 @@ After the fix agent completes, re-run Steps 1-6 (full verification cycle).
 
 ## Step 8 — Deliver verified results; commit only if requested
 
-Report actual test/review evidence and remaining limits. Without an explicit commit request, leave Git index and history untouched. If the user explicitly requests a commit, stage only the agreed files, inspect the staged diff for unrelated work/secrets, and commit within that scope; never use blanket `git add -A` on a repo containing untracked user work. Reviewer approval is not deployment or lifecycle approval.
+Report actual test/review evidence and remaining limits. If review findings were fixed, distinguish locally verified fixes from an independent re-review of the final bytes. For an uncommitted patch deliverable, export the exact reviewed tracked-plus-new-file diff and use `git apply --reverse --check <patch>` to verify it matches the current edited tree without applying it. Without an explicit commit request, leave Git index and history untouched. If the user explicitly requests a commit, stage only the agreed files, inspect the staged diff for unrelated work/secrets, and commit within that scope; never use blanket `git add -A` on a repo containing untracked user work. Reviewer approval is not deployment or lifecycle approval.
 
 ## Reference: Common Patterns to Flag
 

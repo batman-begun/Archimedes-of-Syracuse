@@ -130,3 +130,4 @@ Use deterministic synthetic retention probes to validate the harness and expose 
 
 ### "Reset permissions" / auto-approving everything
 See `references/security-privacy.md` — wipe the "Always allow" stores, don't touch yolo mode.
+

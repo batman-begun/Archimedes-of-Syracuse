@@ -32,7 +32,7 @@ def build():
     for source in (ROOT / "licenses").glob("*"):
         add(source, "distribution/licenses/" + source.name)
     files.sort(key=lambda item: item["destination"])
-    data = {"schema_version": 1, "version": "0.1.0", "license": "Apache-2.0",
+    data = {"schema_version": 1, "version": "0.4.0", "license": "Apache-2.0",
             "lifecycle": "INERT", "files": files}
     (ROOT / "packaging/MANIFEST.json").write_text(json.dumps(data, indent=2) + "\n")
     return data

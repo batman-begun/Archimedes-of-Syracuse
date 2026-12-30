@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.1.0",
+  "version": "0.4.0",
   "license": "Apache-2.0",
   "lifecycle": "INERT",
   "files": [
@@ -19,6 +19,34 @@
       "executable": false
     },
     {
+      "source": "profiles/archimedes/REBOOT.md",
+      "destination": "REBOOT.md",
+      "sha256": "fd1030a1d4d84dffbc309d4cb0340bc49a81b07099bcd4083aee364fd2af9201",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SELF_EVOLUTION.md",
+      "destination": "SELF_EVOLUTION.md",
+      "sha256": "f3aeb4d05783ac9817ef7a0eea1a0bd1d7a9c8b69e659a33b53fb36a8e950d7e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SELF_MODEL.md",
+      "destination": "SELF_MODEL.md",
+      "sha256": "3cc1199bd91de569232538cf83f771054af630a92a6248150dd7d3b865155c61",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SKILLS_INVENTORY.md",
+      "destination": "SKILLS_INVENTORY.md",
+      "sha256": "056586d42aeb0307f72ca53585abc36f16eb5603c1e2b9210c67aaa02fef125a",
+      "ownership": "package",
+      "executable": false
+    },
+    {
       "source": "profiles/archimedes/SOUL.md",
       "destination": "SOUL.md",
       "sha256": "0dbb4a77d08a5e470d926b32fb7082c96243f080f209b781c40f2804f282278a",
@@ -29,6 +57,13 @@
       "source": "profiles/archimedes/awareness/GOAL_2.md",
       "destination": "awareness/GOAL_2.md",
       "sha256": "88983998f5b83fe0d950479a4cd6a9285a04cdd6ad5d36c8945480b80f528c46",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/awareness/LEARNING_TIMELINE_CURATED.md",
+      "destination": "awareness/LEARNING_TIMELINE_CURATED.md",
+      "sha256": "04087a1cf8b50aabad0038ef62e03f85cb4590020b71ac8fe769778b33f6eedd",
       "ownership": "package",
       "executable": false
     },
@@ -63,7 +98,7 @@
     {
       "source": "packaging/SKILLS.json",
       "destination": "distribution/SKILLS.json",
-      "sha256": "4847496ed3939d355f3652a48a1f618a2a2aa1692fce82feaeb5c1443f73d211",
+      "sha256": "306e29354442aab1c395631c93a864a0a7248c448e4f4ad2aed90336af60f4bf",
       "ownership": "package",
       "executable": false
     },
@@ -490,21 +525,21 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
-      "sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a",
+      "sha256": "145227a4565b130b3d2e3ffc22e1395008ecd32ae8e79e37fe03b31a40b4c047",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/background-systems.md",
-      "sha256": "19704d5ed7f1b08af7035dc1dbea07e74178ab177e35c40542e1f1b5069a612e",
+      "sha256": "a22f81205026ebfcd6a8825039f1e177c97ed35a68c45e663d828e2f3593b6d5",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/bounded-work-recovery.md",
-      "sha256": "2c3acebe0c3473274d6e30182064e314efa194a575b906e8c0123a761b23637c",
+      "sha256": "a0de0950a632928611856c4c949b8a426b1db1a791a1e7894f0578f981a4a691",
       "ownership": "package",
       "executable": false
     },
@@ -553,7 +588,7 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md",
-      "sha256": "83590782add3c52abd45ed908e4e6a65b5909c6de33f5136cd04c995b513b2c5",
+      "sha256": "f2c56db1495bf2150215d53eb7f076c816f2f2e5196ba401e2c9e3d54cca3077",
       "ownership": "package",
       "executable": false
     },
@@ -588,21 +623,21 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md",
-      "sha256": "902abd46b3b4cdaf33cc2acedeae15e2e1fe9a43660dbe87de6f66779e205a0f",
+      "sha256": "19819586f2361fa188fd0fb032bd853802c6b81aad8f70c9ab3a7c256e6dff31",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/resource-discipline.md",
-      "sha256": "4888619626d2f2eb5a8252836a8416a2890146e03860f8985868b2cfe8195ef2",
+      "sha256": "dc418d6a4490a09c9454fe6300ff0fb2ace9d724054f8da17142206b959e1571",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
-      "sha256": "a9c436235a707e557bc5c7f211d73e36a0297ae7fd0a3c92fce1d1c6b35791c1",
+      "sha256": "f27913f7775915d8065b2dea782197907ff90cf37f07b865135c7f61aee98e83",
       "ownership": "package",
       "executable": false
     },
@@ -616,7 +651,7 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/temporal-continuity.md",
-      "sha256": "06d478cd0c9d7f6a829db43ffaf2773eae43fc79df63eb60e771cc5a23408519",
+      "sha256": "aaf3cfaa518c89a530e50153666a0a07d0c74863c98c2968e0b4bec61dbcad2c",
       "ownership": "package",
       "executable": false
     },
@@ -630,7 +665,7 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md",
-      "sha256": "158f2f0aad5ab65e9a1866646b7d79d8c002fdab6af3e4f4a3c038ba6502eac1",
+      "sha256": "87f764971b4c25d099b88de8db56d00d1265a1bf57db5baf0dbc8e8663f0fb5c",
       "ownership": "package",
       "executable": false
     },
@@ -651,7 +686,7 @@
     {
       "source": "profiles/archimedes/skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
       "destination": "skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md",
-      "sha256": "8c39dcd8b49c3ba9438847b6a4ef047d0ecc1fb687e38d7ce172c2552f9b9d07",
+      "sha256": "4af2c0907983376f1b21d2164de17f1229faeb0609c61762cfc026b806bc5501",
       "ownership": "package",
       "executable": false
     },
@@ -686,7 +721,7 @@
     {
       "source": "profiles/archimedes/skills/creative/ffmpeg-motion-director/README.md",
       "destination": "skills/creative/ffmpeg-motion-director/README.md",
-      "sha256": "f9535c844eeaf25e897bc34663bab0c620a784d063bcaf5042cc92370b17344c",
+      "sha256": "1ac89b5bd00568e7aea50d52ee8fcec48e6b95708db3ffbebd94c9038166289e",
       "ownership": "package",
       "executable": false
     },
@@ -875,7 +910,7 @@
     {
       "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/home-leisure.json",
       "destination": "skills/creative/hanyu-visual-lab/examples/home-leisure.json",
-      "sha256": "2876ee004bf0605869c067fb6e8993f6bb8642b42ffcd6e8f3775f81a4770bdb",
+      "sha256": "44d0bbb123457e073bd55c891ef49746c3976050ab9bbf1df2ddef50b2a8998b",
       "ownership": "package",
       "executable": false
     },
@@ -889,7 +924,7 @@
     {
       "source": "profiles/archimedes/skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
       "destination": "skills/creative/hanyu-visual-lab/examples/topic-introducing-family.json",
-      "sha256": "9807033f0f5d2cf223f4581f48ab88fbad1171718533e7b0a03036e6e7ef6804",
+      "sha256": "231f68b617ee69dd7758ae1f37fddb3dd50c4cd8cb82600a2513f1796bad75ad",
       "ownership": "package",
       "executable": false
     },
@@ -1008,14 +1043,14 @@
     {
       "source": "profiles/archimedes/skills/economics/economic-exploration/SKILL.md",
       "destination": "skills/economics/economic-exploration/SKILL.md",
-      "sha256": "d6a58304371e95181af23b979a1db0e1573935cf094608ebc1d5890014b25b42",
+      "sha256": "9e1a669f2107ae202e5fc5402764005d7f46d133e2b8993c775ebf667536b462",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/economics/economic-exploration/references/buyer-demand-qualification.md",
       "destination": "skills/economics/economic-exploration/references/buyer-demand-qualification.md",
-      "sha256": "758ccd88896e86e663c39e5ea00df1b2b1bd9150d2896eb09e19ac4af2f766bc",
+      "sha256": "bb8d81c9e81934f28d01204acbbdd773a3dc49decc669cc381cf05dcd7970038",
       "ownership": "package",
       "executable": false
     },
@@ -1036,28 +1071,7 @@
     {
       "source": "profiles/archimedes/skills/economics/economic-exploration/references/economic-awareness.md",
       "destination": "skills/economics/economic-exploration/references/economic-awareness.md",
-      "sha256": "083ffd7cfffb1d123ce9b8a621712906dce0230bcb6c2783d98514c8249301de",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/economics/economic-scout-round/SKILL.md",
-      "destination": "skills/economics/economic-scout-round/SKILL.md",
-      "sha256": "11b8aa082aa5dd05a0ef6ba9b9daae7ed8a3fcd3aa00f7068ad62dedaaf62374",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/economics/economic-scout-round/references/acceptance-scenarios.md",
-      "destination": "skills/economics/economic-scout-round/references/acceptance-scenarios.md",
-      "sha256": "c168fefbe7cd744ed7923cd582648a6fc473f0174f574221e6d4bc716bbd6010",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/economics/economic-scout-round/references/screening-checkpoint.md",
-      "destination": "skills/economics/economic-scout-round/references/screening-checkpoint.md",
-      "sha256": "fb3ee2948ea0575a99408ee811a899bf0a6a5fb7025e62c0f514b1839f602f54",
+      "sha256": "964d49e7bfa9c2664cbe570f774161e9c704142f098e0f006c1d98d48e0076c5",
       "ownership": "package",
       "executable": false
     },
@@ -1078,7 +1092,7 @@
     {
       "source": "profiles/archimedes/skills/productivity/universal-project-repository/SKILL.md",
       "destination": "skills/productivity/universal-project-repository/SKILL.md",
-      "sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "sha256": "d7484c7582f6178209aedfb60f9e36dc88a0fbfb039680934b64050b8a74c42d",
       "ownership": "package",
       "executable": false
     },
@@ -1127,14 +1141,14 @@
     {
       "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/privacy-and-assets.md",
       "destination": "skills/productivity/universal-project-repository/references/privacy-and-assets.md",
-      "sha256": "09d916a62eebaf09470f21394268fe2ee5e5f1affe99f3d93fbecfd79294f2f3",
+      "sha256": "94bbd4f2be508c04f6436bcaa4c7a9b99fc2ac390b261e058a27e2d7a14ad4e3",
       "ownership": "package",
       "executable": false
     },
     {
       "source": "profiles/archimedes/skills/productivity/universal-project-repository/references/repository-contract.md",
       "destination": "skills/productivity/universal-project-repository/references/repository-contract.md",
-      "sha256": "3e65f2d15d2159cd63fbec5364cfdf9bfe56d8b72aac91ea977c84e8cdccc9dd",
+      "sha256": "9bb322aa10f0a2518bdb1133b5ac79ea238bbc4545c8477186522f340944afa1",
       "ownership": "package",
       "executable": false
     },
@@ -1174,16 +1188,9 @@
       "executable": false
     },
     {
-      "source": "profiles/archimedes/skills/research/behavioral-memory-lab/SKILL.md",
-      "destination": "skills/research/behavioral-memory-lab/SKILL.md",
-      "sha256": "2d8c11642107f6f2bf4a86d1a42a864ba6032960de661af8fa0fc508089d62d3",
-      "ownership": "package",
-      "executable": false
-    },
-    {
       "source": "profiles/archimedes/skills/research/grounded-citations/SKILL.md",
       "destination": "skills/research/grounded-citations/SKILL.md",
-      "sha256": "1400a92ee5fc6f4467a2e22fb6b401f60ec5820392154254fdd89e55154b05bf",
+      "sha256": "19626456a1970044ee2ccc73050c90ff776c9fb8b7ad5b7d86aa5f0535ce2c8c",
       "ownership": "package",
       "executable": false
     },
@@ -1232,7 +1239,7 @@
     {
       "source": "profiles/archimedes/skills/research/klein-explorer/SKILL.md",
       "destination": "skills/research/klein-explorer/SKILL.md",
-      "sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec",
+      "sha256": "f80a6d9fc97a81328ad7a88b78c3de67d81478d5303cf5bc1f5d026235474bd5",
       "ownership": "package",
       "executable": false
     },
@@ -1300,30 +1307,9 @@
       "executable": false
     },
     {
-      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/SKILL.md",
-      "destination": "skills/software-development/deal-desk-watchers/SKILL.md",
-      "sha256": "9ad7236aa587f4f0a127bdee9f96da0c0f7c5745f75f78a3cebb709cce815b78",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/deal-continuity.md",
-      "destination": "skills/software-development/deal-desk-watchers/references/deal-continuity.md",
-      "sha256": "a4f9e570394e57aa784f7cca612c9c03dc82e91ae51685bd63f46aa43ab10d72",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
-      "destination": "skills/software-development/deal-desk-watchers/references/monitor-lifecycle-and-health.md",
-      "sha256": "e8649095c4140010e86899757ae3279f78a478b6e57308b37559ccc7d0a8f2be",
-      "ownership": "package",
-      "executable": false
-    },
-    {
       "source": "profiles/archimedes/skills/software-development/requesting-code-review/SKILL.md",
       "destination": "skills/software-development/requesting-code-review/SKILL.md",
-      "sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "sha256": "91983f6858aa60a959ac6a2341e3e306b12060d98cbd7746595182857eeceb14",
       "ownership": "package",
       "executable": false
     },
