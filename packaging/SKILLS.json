@@ -45,10 +45,13 @@
     },
     {
       "path": "autonomous-ai-agents/hermes-agent",
-      "source_sha256": "330ced267c7252fde696e7cb2fbb2d2bcd8e86e66ad2d9214c5b414035ef147d",
+      "source_sha256": "145227a4565b130b3d2e3ffc22e1395008ecd32ae8e79e37fe03b31a40b4c047",
       "delivery": "included-custom",
       "upstream_license": "MIT",
-      "packaged_skill_sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a"
+      "packaged_skill_sha256": "cefb37355a880f86348bd313f38a48dca96c89d2fdf16b53629c049cc9ba732c",
+      "prior_source_sha256": "330ced267c7252fde696e7cb2fbb2d2bcd8e86e66ad2d9214c5b414035ef147d",
+      "prior_packaged_skill_sha256": "d98e338995026568e8132914b79301bad2b4fffb965d7e1e5b784d86c3f4d93a",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "creative/architecture-diagram",
@@ -79,7 +82,10 @@
       "source_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583"
+      "packaged_skill_sha256": "2be7f2da39ae44aa517e966387e05bed3a0eab4c030df68fad963d92be5af1a0",
+      "prior_source_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
+      "prior_packaged_skill_sha256": "012326b32a5996b9471ed3ea1076f6683354ae87a6e3b4ab94af24c19569e583",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "creative/hallmark-web-design",
@@ -93,7 +99,10 @@
       "source_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf"
+      "packaged_skill_sha256": "0293ebeda6d409a1c2ebb5fb219e7827b45b11c70d9bd4c207ba2dd3c1837ede",
+      "prior_source_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
+      "prior_packaged_skill_sha256": "3703dfd16cd4baf7db240369b9097f8ea2d1d7adaaa9cc4c73fdd7a0691a2bbf",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "creative/humanizer",
@@ -140,21 +149,13 @@
     },
     {
       "path": "economics/economic-exploration",
-      "source_sha256": "62a9d1672bcc052a6e2c863f1d1d86ba15e83725f6acd4d51638c3f0a9e97df5",
+      "source_sha256": "9e1a669f2107ae202e5fc5402764005d7f46d133e2b8993c775ebf667536b462",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "d6a58304371e95181af23b979a1db0e1573935cf094608ebc1d5890014b25b42",
-      "prior_source_sha256": "a71b91d69f5333ac24722ea1b449db32abe789f15afa9fd55de5a73d1b8a87b2",
-      "prior_packaged_skill_sha256": "076c0c6b4086ec444f5e4c9fbaeffb501ec93559f3c2f2aef63641fcfe26df1e"
-    },
-    {
-      "path": "economics/economic-scout-round",
-      "source_sha256": "8f6b00b87198632e8248d4a4f9d905d488ae8042f0f4db41a29aeb90d9fb7382",
-      "delivery": "included-custom",
-      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "11b8aa082aa5dd05a0ef6ba9b9daae7ed8a3fcd3aa00f7068ad62dedaaf62374",
-      "prior_source_sha256": "84dd6d2072590843908bd3a6e647da7bc2a6feb65a4cf30b24890f66d9fce90a",
-      "prior_packaged_skill_sha256": "e534e8c98c6df21cf2b923aec38961b22358c1fa4eeac0460114e171a9adee1e"
+      "packaged_skill_sha256": "9c3fb772698d834c6a95d4b07ecb117402a363b2d3e66cbae9e92f0b75ddeb44",
+      "prior_source_sha256": "62a9d1672bcc052a6e2c863f1d1d86ba15e83725f6acd4d51638c3f0a9e97df5",
+      "prior_packaged_skill_sha256": "d6a58304371e95181af23b979a1db0e1573935cf094608ebc1d5890014b25b42",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "email/email-inbox-triage",
@@ -230,10 +231,13 @@
     },
     {
       "path": "productivity/universal-project-repository",
-      "source_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "source_sha256": "d7484c7582f6178209aedfb60f9e36dc88a0fbfb039680934b64050b8a74c42d",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096"
+      "packaged_skill_sha256": "680579006c2b8f357be25390bbff10c8e71b0ff3b80a9d4d837fedfab7cfe02e",
+      "prior_source_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "prior_packaged_skill_sha256": "7e8a8c0ac560f66831c6372b56ace72be1f5cedd61362fd886f337b086640096",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "productivity/weekly-review-planning",
@@ -248,13 +252,6 @@
       "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
     },
     {
-      "path": "research/behavioral-memory-lab",
-      "source_sha256": "21846a0c3a07ecf4213efa5018de30f637c43e0f49897e8d1c1a75ba7898641a",
-      "delivery": "included-custom",
-      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "2d8c11642107f6f2bf4a86d1a42a864ba6032960de661af8fa0fc508089d62d3"
-    },
-    {
       "path": "research/competitor-news-monitor",
       "source_sha256": "d8fd2a3a26ff45455709595132a092825a48f6c9dd3bcc98b06c1a43eaa7fcca",
       "delivery": "hermes-pinned",
@@ -262,19 +259,23 @@
     },
     {
       "path": "research/grounded-citations",
-      "source_sha256": "8d0fc58947e303d0a4c44bf12d9dc5e25d9f7b690b030dfe7b97062004b8b167",
+      "source_sha256": "19626456a1970044ee2ccc73050c90ff776c9fb8b7ad5b7d86aa5f0535ce2c8c",
       "delivery": "included-custom",
       "upstream_license": "MIT",
-      "packaged_skill_sha256": "1400a92ee5fc6f4467a2e22fb6b401f60ec5820392154254fdd89e55154b05bf",
-      "prior_source_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193",
-      "prior_packaged_skill_sha256": "794662e0f490cc5a1ea211a417b62c6d8095e747d6d39b2a9c3ecbd937ec2193"
+      "packaged_skill_sha256": "9cab91539785183139c89090b6a9a8920f743d93224163e729342cea5a663d22",
+      "prior_source_sha256": "8d0fc58947e303d0a4c44bf12d9dc5e25d9f7b690b030dfe7b97062004b8b167",
+      "prior_packaged_skill_sha256": "1400a92ee5fc6f4467a2e22fb6b401f60ec5820392154254fdd89e55154b05bf",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "research/klein-explorer",
       "source_sha256": "f80a6d9fc97a81328ad7a88b78c3de67d81478d5303cf5bc1f5d026235474bd5",
       "delivery": "included-custom",
       "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec"
+      "packaged_skill_sha256": "40530d8ce6ab752f96fcf73eeaf1e738d025fc7eef473610ff97edb462c60b4d",
+      "prior_source_sha256": "f80a6d9fc97a81328ad7a88b78c3de67d81478d5303cf5bc1f5d026235474bd5",
+      "prior_packaged_skill_sha256": "c1eaca8a70eacaa324c86758298cc5bcec6fda3091e1e1ab50eba94c62d7b2ec",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "social-media/xurl",
@@ -287,15 +288,6 @@
       "source_sha256": "d62554263461919dff7d77c3c0c284c2190c894f312a84d7a770a030dab642dc",
       "delivery": "hermes-pinned",
       "upstream_license": "Retain the pinned Hermes skill tree license/notices; host project MIT"
-    },
-    {
-      "path": "software-development/deal-desk-watchers",
-      "source_sha256": "636cb057faf2317134ab39b773f15c69fb52219eeaeafbee87d270b7fc360d99",
-      "delivery": "included-custom",
-      "upstream_license": "Apache-2.0 (owner-authorized additions; bundled notices apply)",
-      "packaged_skill_sha256": "9ad7236aa587f4f0a127bdee9f96da0c0f7c5745f75f78a3cebb709cce815b78",
-      "prior_source_sha256": "6ae3561a61db2764e90641d9aa05b591f4dbfeb6b6cd3669ee9846d345f34cbf",
-      "prior_packaged_skill_sha256": "25f8c57caa7a1bf4e20eb1d52cb7937d8487e3766a7dd4d111d8eccf36e9adb2"
     },
     {
       "path": "software-development/dogfood",
@@ -311,10 +303,13 @@
     },
     {
       "path": "software-development/requesting-code-review",
-      "source_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "source_sha256": "91983f6858aa60a959ac6a2341e3e306b12060d98cbd7746595182857eeceb14",
       "delivery": "included-custom",
       "upstream_license": "MIT",
-      "packaged_skill_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33"
+      "packaged_skill_sha256": "1091ddbfbbdd12691e7448d50159de5953c88b592de734b1cef5f28cc2d1ec66",
+      "prior_source_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "prior_packaged_skill_sha256": "f199b3c9c126b63c6eeb2d2f90704e87b3707a2768c6122927dcca3b5c08bb33",
+      "synced_at": "2026-12-30"
     },
     {
       "path": "software-development/simplify-code",
@@ -348,6 +343,60 @@
       "delivery": "included-custom",
       "upstream_license": "MIT",
       "packaged_skill_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b"
+    },
+    {
+      "path": "productivity/slack-connector-conversation",
+      "source_sha256": "20c36fe9b83f7bd2b19e5b2f5565c55ab4d61c7e14e2005f1055150c51efa4df",
+      "delivery": "included-custom",
+      "upstream_license": "unstated (no license/author in frontmatter)",
+      "packaged_skill_sha256": "e4f3c7afd1675235622aa021615e277a7afa1a43286c2c124c385168d9b9fb1e",
+      "license_review": "owner confirmation required before redistribution",
+      "synced_at": "2026-12-30"
     }
-  ]
+  ],
+  "exclusions": [
+    {
+      "path": "economics/economic-scout-round",
+      "license": "LicenseRef-Private",
+      "author": "Archimedes",
+      "reason": "private/license-limited; not published in this public payload",
+      "storage": "private companion: private/skills/economics/economic-scout-round",
+      "published": false,
+      "live_md_sha256": "56e5b5ed1a840d4da997a036df54ae6d40b3788be40b65de37b875103824af08"
+    },
+    {
+      "path": "research/behavioral-memory-lab",
+      "license": "LicenseRef-Private",
+      "author": "Archimedes",
+      "reason": "private/license-limited; not published in this public payload",
+      "storage": "private companion: private/skills/research/behavioral-memory-lab",
+      "published": false,
+      "live_md_sha256": "21846a0c3a07ecf4213efa5018de30f637c43e0f49897e8d1c1a75ba7898641a"
+    },
+    {
+      "path": "software-development/deal-desk-watchers",
+      "license": "Private",
+      "author": "Archimedes",
+      "reason": "private/license-limited; not published in this public payload",
+      "storage": "private companion: private/skills/software-development/deal-desk-watchers",
+      "published": false,
+      "live_md_sha256": "c8108727925f61cdccea722dc772e68c86fe7f4e85e76b94c3cef000dc5dfb42"
+    },
+    {
+      "path": "agent-portability",
+      "license": "LicenseRef-Private",
+      "author": "Archimedes",
+      "reason": "private/license-limited; not published in this public payload",
+      "storage": "private companion: private/skills/agent-portability",
+      "published": false,
+      "live_md_sha256": "c08fad6ab044c4383bcbd9750cb7bc65daf52a312b5efeb5572eca4a6374492a"
+    }
+  ],
+  "counts": {
+    "live_skills": 56,
+    "public_manifest": 52,
+    "public_embedded": 14,
+    "public_pinned": 38,
+    "private_excluded": 4
+  }
 }

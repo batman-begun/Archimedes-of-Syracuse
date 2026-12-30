@@ -2,7 +2,7 @@
 
 Turn still images into short cinematic clips with 15 procedural motion effects. The agent inspects the images and chooses an effect for each scene. The bundled Python and FFmpeg runner renders the motion plan locally, checks the video and packages the batch. The default clip is a silent 30-second, 854 × 480, 24 fps H.264 MP4.
 
-[See a rendered clip and all 15 effects](https://github.com/batman-begun/batcave-agent-skills/tree/0c929122347048671078c23998fbf670d175e68c/docs/showcase/ffmpeg-motion-director).
+[See a rendered clip and all 15 effects](../../docs/showcase/ffmpeg-motion-director/README.md).
 
 ## Use with an agent
 

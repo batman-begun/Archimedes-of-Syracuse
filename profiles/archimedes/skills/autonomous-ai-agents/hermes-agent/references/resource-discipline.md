@@ -2,6 +2,12 @@
 
 Use existing mechanisms before adding another scheduler/proxy. Separate logical iteration/retry/concurrency/run-time limits from a hard aggregate admission budget. A finite per-agent budget does not cap all children, auxiliaries or upstream in-flight calls. Missing prices/usage are UNKNOWN, not zero; cache tokens are not a bill.
 
+## Per-run wall-clock limits
+- Diagnose the active profile before attributing a short turn to a platform ceiling: run `hermes config path`, then `hermes config get agent.run_budget_seconds`, `hermes config get agent.max_turns`, and `hermes config get terminal.timeout`; check `delegation.max_iterations` only when child work is relevant. Keep the active `$HERMES_HOME` in view.
+- These settings are not interchangeable: `agent.run_budget_seconds` is an optional per-conversation-run wall-clock budget; `agent.max_turns` counts model/tool iterations; `terminal.timeout` limits one terminal command; `delegation.max_iterations` caps child iterations. Read actual run-start/end evidence and the interruption reason before deciding which limit fired.
+- A configured run budget injects a single wrap-up notice at 80% and caps implicit stale provider timeouts; it is not a way to raise an external executor's hard deadline. A closeout shortly after the 80% point is evidence to investigate, not by itself proof the setting caused the stop.
+- When the operator controls the local runtime and its outer deadline permits more time, raise or disable the profile budget with `hermes config set agent.run_budget_seconds <seconds>` or `hermes config set agent.run_budget_seconds null`. The CLI's `hermes chat --run-budget <seconds>` is per invocation; do not assume that flag is accepted by gateway/desktop chat. Desktop uses the agent's Hermes configuration, but session policy may be frozen at session creation, so verify the effective value and use a new session when needed. Never promise that a config change can extend a platform/provider/host cap.
+
 ## Evidence and deployment
 - Read actual profile defaults and installed request-hook contracts. A frozen session policy may not follow new agent/delegation/compression defaults even when max_turns refreshes. Never force adoption by editing session DBs/prompts.
 - Meter only allowlisted metadata; hash opaque IDs and exclude bodies, endpoints and arbitrary error text. Verify main/aux/child coverage separately. Do not emit fixtures into the production ledger or create paid calls merely to produce telemetry.

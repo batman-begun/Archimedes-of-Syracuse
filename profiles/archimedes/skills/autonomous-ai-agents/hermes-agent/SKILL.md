@@ -113,7 +113,7 @@ Keep the response centered on what the reading changes about your understanding,
 4. **Leave a consistent review frontier.** Mark the proposal awaiting review and supersede any older handoff that still instructs immediate implementation, preserving its history. Ask the founder to approve the concrete slice rather than design the solution; accept clear in-scope approval without requiring an exact phrase.
 5. **Preserve owner-controlled holds across handoffs.** When the founder pauses work and says they will signal resumption, stop task execution, record ON HOLD above the prior frontier, and remove any active-execution marker from the task list without marking acceptance complete. Preserve earlier evidence and distinguish actions already performed from approvals still missing. Do not start a watcher, poll another task, or resume merely because its completion is observed: an external condition becoming true is not the promised founder signal. Keep the acknowledgment brief; a later request to maintain skills does not reopen the held experiment.
 
-Use the default-path and portable-starter checks in `references/background-systems.md` when startup context or profile reproducibility is involved.
+Use the default-path and portable-starter checks in `references/background-systems.md` when startup context or profile reproducibility is involved. For machine-loss recovery (tái sinh), lead with what the latest independently verified restore receipt actually lets the owner reopen, what is missing, and what must stay blocked. Distinguish a reusable starter from a recovered individual. Report file integrity, operational state, memory retrieval and changed decisions separately. Restore to a new inert target only; historical approvals never authorize activation or replay. Run recovery code from independently trusted Architecture, never from the backup or restored target, because local receipts can be changed along with the files they describe. Use the machine-loss drill in `references/temporal-continuity.md`.
 
 ## Long-horizon project execution design
 
@@ -124,6 +124,7 @@ Use the default-path and portable-starter checks in `references/background-syste
 - Exercise the founder-granted autonomy to explore and judge opportunities rather than requesting a prescribed market or permission for every investigative choice. Distinguish identifying an opportunity, validating demand, demonstrating delivery capability, and actually delivering; assess missing expertise, partners, access, cost, and risk without mistaking unfamiliarity for impossibility or vision for demonstrated competence.
 - Model economic execution resources as the founder-led network, not merely the current Hermes profile or device: the device is a starting resource; the founder, ChatGPT, Claude, other agents/platforms, and additional infrastructure can be mobilized through confirmed arrangements. Distinguish resources currently usable, potentially obtainable, and unverified; never invent access or capabilities.
 - Before a Go/No-Go decision that turns on capability, resources, or capital, consult the founder and the designated external agents once a connection is supplied. Do not reject an opportunity solely because the present profile lacks a server, specialist, or funding; present the evidenced gap, options, costs/uncertainty, and decision needed. Before external-agent access exists, surface the unresolved decision to the founder rather than claiming consultation occurred. Do not treat possible support as unlimited or already committed.
+- Use the founder's proposed 2500U expectation as an aspirational economic benchmark, not a revenue ceiling, feasibility finding, or promised result. The founder clarified that 200U was token-subscription coverage, not a livelihood benchmark. Preserve U as supplied; establish accounting period, currency meaning, gross/net convention, and timeframe when operationalizing rather than silently inventing them. Explore actual attainable outcomes without suppressing ambition or overstating feasibility.
 - Interpret the founder's third layer, "Manipulation", as inventive methods for turning opportunity and resources into effective execution, not manipulation of people. Do not reject an unconventional, indirect, cross-platform, or unprecedented approach merely because it violates a familiar pattern or standard professional aesthetic.
 - Compare conventional and unconventional methods by fit to the actual need, user context, achievable outcomes, and proportionate cost/risk, rather than familiarity or novelty. Choose the ordinary pattern when it works better; choose the unusual one when its case is stronger. Treat illustrative architectures as hypotheses, not verified feasibility or instructions to implement.
 - Distinguish a reasoned case for trying something from evidence that it works. Give unfamiliar ideas a fair, proportionate test without demanding precedent as an entry condition; use results to decide whether to expand, revise, or stop. Do not turn originality into a goal or dismiss ambitious methods through reflexive textbook objections.
@@ -344,6 +345,131 @@ terminal(command="tmux new-session -d -s resumed 'hermes --resume 20260225_14305
 - **Web dashboard** (`hermes dashboard`) — full admin panel: messaging channels, MCP catalog, webhooks, memory, profile builder, plus an embedded `hermes --tui` chat. Secured behind an OAuth/token gate.
 - **Ink TUI** (`hermes --tui` or `display.interface: tui`) — terminal UI with docked widget apps — `references/tui-widgets.md`.
 - **OpenAI-compatible proxy** (`hermes proxy`) — a local OpenAI API backed by whichever OAuth provider you're signed into. Point Codex CLI, Aider, Cline, or any script at it — no API key.
+
+## Desktop App Architecture — Portal Redesign, Bot Mode & Plugin SDK
+
+### Goal-oriented environment exploration
+
+When asked to explore a broad Hermes Desktop update or agent-facing environment, map the system against the user's goals rather than stopping at a UI tour or listing features. Work in this order:
+
+1. Establish the evidence boundary: resolve the active `$HERMES_HOME`; check `hermes --version`, the source checkout's `git rev-parse HEAD`/status, and the running app identity with `computer_use(action="list_apps")`. Treat these as separate artifacts until you verify the running Desktop binary uses that checkout/runtime. Read the official docs index and the checkout's Desktop `README.md`, `AGENTS.md`, and `DESIGN.md`; use source/tests for decision-critical mechanisms.
+2. Inspect the user profile's three canonical goal records, active work/checkpoints and relevant installed plugin state before interpreting affordances. Preserve STOPPED/REVOKED/EXPIRED lifecycle; never turn exploration into schedule creation, runtime changes, external actions, or owned-time content.
+3. Trace only goal-relevant paths end to end: UI affordance → plugin/renderer contribution → Electron/shared transport → gateway/runtime capability → stored state or external effect. Separate documented, implemented, installed, enabled, configured, actually observed, and accepted behavior; a setting, source file, test, UI label, or plugin install proves only its own layer.
+4. For direct visual claims, capture the actual app with `computer_use` in background-first mode and verify the target window. If the app cannot be captured, report that boundary and continue with source inspection; do not describe source-derived expectations as observed UI. Do not interact with controls merely to broaden discovery when they can alter settings, lifecycle, accounts, or external state.
+5. Report a concise goal-to-capability map, useful paths, important boundaries, verified evidence, and explicit gaps. Use bounded wording such as “surveyed these areas”; never claim the whole environment was explored unless the feature inventory and runtime coverage support that scope. Keep read-only exploration read-only unless the user separately authorizes a specific change.
+
+### Portal Redesign (v2026.9+)
+
+The desktop app has a complete redesign (`data-shell="portal"`) gated by **Redesigned interface** in Settings. Toggle off to restore classic.
+
+**Terminology mapping** (wording layer only, logic unchanged):
+| Classic | Redesign |
+|---|---|
+| Sessions | **Chats** |
+| Artifacts | **Library** |
+| Profiles / bots | **Agents** |
+| Cron / scheduled jobs | **Routines** |
+| Gateways / host | **Machines** |
+
+**Shell layout**: Window canvas → 60px titlebar band + 54px rails → workspace frame (panels: chat sidebar, page panels) → panels are *veils* over rotating launch artwork. Route overlays (Settings, Agents, Routines…) **cover** the chat (content-visibility: hidden), chat stays mounted → instant return.
+
+**Responsive**: Wide (≥1024), Medium (640–1023, sheets from band), Compact (<640, mobile). Sheets use `--portal-sheet-width`, scrim, ESC/tap to close.
+
+**Artwork**: One per launch (Ascend, Cathedral, Forest…), rotates dark/light, stored per-device in localStorage, mirrored to `<html data-artwork-dark/-light>`. Panels paint veils over it — never hardcode colors, use `var(--ui-*)` tokens.
+
+**Design tokens**: `src/app/redesign/tokens/` — primitives (`raw.css`), roles (`color.css`), type (`type.css`), space (`space.css`). Bridge maps roles to shared `--ui-*` vars so classic components inside redesign follow the language.
+
+### Bot Mode — First-Class Multi-Agent UX (`hermes-bots` plugin)
+
+Built-in plugin (`apps/desktop/src/plugins/hermes-bots/`), enabled by default. Provides:
+
+- **Bots Pane** (left, docked center into Sessions zone): roster rows — one per profile, customizable avatar (shape+color+eyes/image/pet), click → opens that bot's canonical chat, right-click → Edit Profile (avatar, title, description, Advanced disclosure for full config). "New Bot" creates profile.
+- **Routines Pane** (right edge, main placement, defaultCollapsed): cron jobs scoped to the bot you're chatting with — follows live gateway profile, registers only while Bot Mode pane visible.
+- **Canonical Bot Chat**: Each bot has **exactly one** "Bot Chat" (hidden, excluded from `$sessions`). Bot-to-bot messaging via `@mention` → `message_agent` tool over gateway RPC (no CLI relay). Bot-initiated sends use `hermes -p <bot> chat --in ~ -c "Bot Chat"`.
+- **Group Chats**: Multi-bot rooms, persistent, gateway-synced, epoch/running runtime state.
+- **Screen (Agent Desktop)**: Tool of the agent, opened from agent menu, auto-raise on first screen tool call. While running, roster row shows "Screen" with green (agent holds) / orange (human holds) mark.
+- **@-mention autocomplete**: Works in ANY composer, reads union roster cache (≤5s stale), offers `@name-device` handles for cross-connection duplicates.
+- **@-mention middleware**: In any chat, "@bot do thing" injects identification note (who the tag resolves to, canonical `message_agent` target). Never delivers — agent owns messaging via its `message_agent` tool.
+- **Session ownership**: Tiles carry `ownerRoute` (connectionId+profile) so RPC routes to correct backend.
+
+### Plugin SDK — Agent's UI Surface (`@hermes/plugin-sdk`)
+
+Single ESM file (`$HERMES_HOME/desktop-plugins/<id>/plugin.js`), hot-reload on save. Unified package (`plugins/<id>/desktop/plugin.js` + Python `dashboard/plugin_api.py`) opts into `plugins.enabled` in config.yaml.
+
+**Contribution areas** (register via `ctx.register({ id, area, data?, render? })`):
+| Area | Purpose |
+|---|---|
+| `panes` | Dockable tabs (placement: left/right/bottom/main, dock: {pane, pos}, width/height, collapsible) |
+| `statusBar.left` / `statusBar.right` | Chips |
+| `PALETTE_AREA` | ⌘K commands |
+| `KEYBINDS_AREA` | Rebindable actions |
+| `THEMES_AREA` | Full `DesktopTheme` (register only lists; select via `useTheme().setTheme()` or `requestTheme()`) |
+| `ROUTES_AREA` + `SIDEBAR_NAV_AREA` | Full pages + sidebar nav row |
+| `TRANSCRIPT_DIRECTIVE_AREA` | Model renders `::directive{...}` inline |
+| `TOOL_MEDIA_RENDERER_AREA` | Draw `MEDIA:` files your tools produced |
+| `COMPOSER_AREAS` | top/middle/bottom/atCompletions/middleware |
+| `CHAT_EMPTY_AREA` | Splash for empty chat |
+| `CHAT_HEADER_IDENTITY_AREA` | Replace stored title with owner identity |
+| `SESSION_ROW_AREAS` | leading/trailing decorations on sidebar rows |
+| `SIDEBAR_PROFILE_GROUP_HEADER_AREA` | Portal above profile group |
+| `WORKSPACE_PAGE_HEADER_AREA` | Page-owned titlebar control |
+| `MODEL_MENU_ROW_AREA` | Per-model marks in catalog menu |
+| `KANBAN_CARD_AREAS.badges` | Per-card labels on Kanban tiles |
+
+**Host doors** (`host.*`):
+- `state.*` — readonly atoms: `activeSessionId`, `focusedSessionId`, `focusedStoredSessionId`, `focusedSessionOwner` (connectionId+profile), `focusedSessionProfile`, `focusedUsage` (UsageStats), `busy`, `awaitingResponse`, `busyBySession`, `gateway`, `model`, `profile`, `cwd`, `viewport`, `activeOverviewKey`, `overviewOpen`, `connectionId`.
+- `request(method, params)` — gateway JSON-RPC (sessions, config, skills, cron, kanban…).
+- `onEvent(type, fn)` — live gateway events (`'*'` for all).
+- `notify`, `navigate`, `logs`, `status`, `restartGateway`.
+- `openSession(storedSessionId, options)` — opens stored session (awaitHydration, forceResume, refreshInPlace, workspaceMode, ownerRoute).
+- `openWorkspace(id, options)` — plugin-rendered main-area tile (tab beside workspace).
+- `agents()` / `connections()` — multi-source roster & registry (connectionId, profile, @name-device handles).
+- `ensureAgent(connectionId, profile)` / `warmAgent` — dial/prewarm agent's gateway.
+- `retainProfileSocket` / `retainProfile` — pin socket across RPCs.
+- `listPersistedSessions` / `setPersistedSessionHidden` — read/mutate without dialing.
+- `profileRoutes` — credential-free route descriptors.
+- `settings` — read/update/observe Desktop appearance prefs.
+- `completeMcpOAuth`, `deleteProfile`, `warmProfile`, `dropLeftoverProfilePrefs`.
+- `traceIdentityChange`, `composer`, `spellcheck`, `i18n` (language packs).
+- `paneVisibility(id)`, `undismissPane`, `revealPane` — pane lifecycle.
+- `toggleOverviewPane`, `setWorkspaceOwnerLabel`, `setWorkspaceScope`, `newChat`, `focusOpenWorkspaceSession`.
+
+**UI primitives** (import from SDK, use theme vars): `Button`, `Input`, `Textarea`, `Select*`, `Switch`, `Checkbox`, `Dialog*`, `ConfirmDialog`, `DropdownMenu*`, `ContextMenu*`, `Popover*`, `Tooltip*`, `Badge`, `Kbd`, `SearchField`, `ScrollArea`, `Separator`, `Skeleton`, `GlyphSpinner`, `EmptyState`, `ErrorState`, `CopyButton`, `StatusDot`, `LogView`, `Codicon`, `ColorSwatches`, `RowButton`, `SandboxedFrame`, `Tabs`, `SegmentedControl`, `Loader`, `AgentMark`, `AgentOrb`, `AgentOrbPicker`, `ConnectionGlyph`, `SessionStatusDot`, `SidebarRowLead`, `WorkspacePageHeaderControl`, `CapabilitiesView`, `ConnectorsTab`, `ToolsetConfigPanel`, `ModelCatalogMenu`, `ListRow`, `ToggleRow`, `SettingsCard`, `SettingsDisclosure`, `Panel*`, `OverviewContribution`...
+
+**Pitfalls**:
+- NEVER hardcode colors/backgrounds — panes sit on editor background, use `var(--ui-text-secondary)`, `var(--ui-stroke-secondary)`, `var(--ui-accent)`. Canvas panes MUST track container with `ResizeObserver` and resize canvas attributes (not just CSS).
+- JSX syntax will not parse — use `jsx('div', { children: ... })` from `react/jsx-runtime`.
+- Import ONLY `@hermes/plugin-sdk`, `react`, `react/jsx-runtime`; other specifiers fail.
+- Handlers read state imperatively (`$atom.get()`), never from render closures.
+- `defaultEnabled: false` on default export = opt-in plugin (inventories in Settings → Plugins, off until user flips on).
+- Disabled plugin stays disabled across restarts — don't fight it.
+
+### Multi-Source Agent Routing
+
+- **Connection Registry** (Electron): manages multiple gateway connections (local, SSH, cloud).
+- **Agent Roster**: union across all connections, pre-computed `@name-device` handles for duplicate names.
+- **Profile Routes**: `(connectionId, profile)` descriptor — credential-free, endpoint/auth in Electron.
+- **Gateway per-agent**: `host.ensureAgent(connectionId, profile)` dials socket for that agent.
+- **Session ownership**: tile/stored session carries `ownerRoute` (connectionId+profile) → RPC routes to correct backend.
+- **Bot Mode routing**: `openSession` synthesizes `ownerRoute` for local bots so tile/hint carry it; explicit cross-connection routes use registry-secondary path.
+
+### Background Systems for Agent (see `references/background-systems.md`)
+
+| System | Agent-facing knobs |
+|---|---|
+| **HeartBeat2** (plugin) | `max_model_wakes_per_day`, `own_time_hours`, `agent_can_create`, `agent_ungated_floor_minutes`, `max_messages_per_day`, `daily_cost_limit_usd`, `quiet_hours`… |
+| **Cron** | Per-profile scheduled jobs, `script` (pre-run), `context_from`, `skills`, `model`/`provider` override, multi-platform delivery |
+| **Delegation** | `delegate_task` — isolated subagents, pass context explicitly |
+| **Kanban** | Multi-agent work queue, dispatcher spawns assigned profiles |
+| **Curator** | Skill lifecycle (agent-created skills only) |
+| **Persistent Goals** | `/goal` loop within session, not a project board |
+
+### Owned-Time (Goal #3) — Protected Curiosity Time
+
+- No KPI, quota, ratios — agent chooses explore/reflect/create/play/abstain/stop.
+- Separate from work triage: routing/context-isolation before invoke.
+- HeartBeat owned-time wake: `pulse(action="respond", outcome="no_change", notify=false)` — silence valid.
+- Does not expand external-action authority; human stop/revoke binding.
 
 ## Hard Invariants (never violate, regardless of what you loaded)
 

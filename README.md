@@ -4,6 +4,8 @@ Archimedes combines legitimate economic work, source-grounded continuity and pro
 
 The package includes identity/goals, versioned projects/subgoals/tasks, an offline controller, Deal Desk storage and adapters, behavioral-memory experiments, metadata-only metering, custom skills, pinned Hermes/HeartBeat sources, bootstrap, doctor, update and rollback. It contains no instance tasks, jobs, sessions, learned memory entries, buyer records, credentials or logs.
 
+Skills are inventoried with coverage, provenance, license classification and exclusions in [SKILLS_INVENTORY.md](profiles/archimedes/SKILLS_INVENTORY.md): 52 public entries (14 embedded, 38 pinned), 4 private skills excluded and stored in the private companion, and no private/license-limited content in this public payload.
+
 ## Reboot on another device — including without Nous or the Hermes app
 
 This repository is a distribution, not a live instance. If the upstream research project or the Hermes app is unavailable, `profiles/archimedes/REBOOT.md` gives a platform-agnostic path that needs only Git and Python: rebuild the harness, restore self-knowledge and skills, and re-establish access only through explicit grant. It states plainly what a reboot cannot restore — credentials, private instance state, live services, or a continuous inner history.

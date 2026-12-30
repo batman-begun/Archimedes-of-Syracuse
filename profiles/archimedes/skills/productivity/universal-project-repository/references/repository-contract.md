@@ -68,7 +68,7 @@ Keep showcase claims within the scope of the cited evidence. Use the existing ar
 2. Current approved intent, constraints and designated domain canonical docs; resolve contradictory approved sources explicitly.
 3. Observations and artifacts establish what exists, not what should exist.
 4. Working proposals, source notes, raw story, prior discussions and reviewer findings supply context, not authority. Historical superseded records never silently revive.
-Use stable IDs e.g. INT-001, REQ-014, ADR-001, CAN-012, OBS-023, HYP-004, EVD-008. Link claims to source/revision and evidence. Domain-specific IDs are fine. Maintain current pointers not replicated copies. Decision status separate from epistemic strength; owner approval cannot turn a hypothesis into scientific truth.
+Use stable IDs e.g. INT-001, REQ-014, ADR-003, CAN-012, OBS-023, HYP-004, EVD-008. Link claims to source/revision and evidence. Domain-specific IDs are fine. Maintain current pointers not replicated copies. Decision status separate from epistemic strength; owner approval cannot turn a hypothesis into scientific truth.
 
 Lifecycle proposed→active→paused/completed→archived (reopen explicitly); never delete merely because archived. Branches may explore alternatives, not silently redefine approved baseline. Mark experimental branch artifacts clearly. Merge approval and product approval are separate. Checkpoint at meaningful progress/evidence boundaries; record next action. Keep source record history when safe, but privacy obligations override archival preference.
 

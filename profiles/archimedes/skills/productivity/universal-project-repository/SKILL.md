@@ -39,6 +39,25 @@ Make the root README a short entrypoint for its intended readers: purpose, curre
 ## Choose the task, then read its workflow
 INIT · RESUME · CHECKPOINT · AUDIT/MIGRATE · REVIEW-PACKET · PORTFOLIO → `references/workflows.md` (read only the section you need). Pick profile(s) from `references/domain-profiles.md`. For shipped or operated executable software, include the software profile even in mixed projects and read `references/software-floor.md`; no profile or tier waives it.
 
+## Distribution payload vs private record
+
+When the deliverable is a portable package plus the owner's actual history, split by durability and privacy, not by convenience. One repo doing both becomes either a leak or a stale mirror.
+
+- **Public/package payload:** harness, mechanisms, versioned skills, self-model, curated learning, dependency pins, and the portability runbook. Enough to rebuild a starting point on another device or platform, including when the upstream stack or app is gone.
+- **Private record:** the actual memory, work records, transcripts-adjacent material, commercial history, and anything whose presence would turn a distribution into a vault. Separate private repository; link by policy, do not copy full documents.
+- Canonical goal revisions and the self-model belong in the payload at principle level; exact founder records, hashes and private parameters belong with the private record. A sanitized snapshot is not "stale" if the split is stated; a public repo that mirrors private memory is a disclosure.
+
+Procedure after changing the payload:
+1. Add the file under the payload tree the build actually reads, not only at the repo root.
+2. Regenerate manifest/build inputs from that tree; confirm new entries have hashes and the count equals the files.
+3. Run the package tests under the documented minimum interpreter (>=3.11 where tooling uses newer stdlib); a default `python3` older than that can fail for interpreter reasons, not code reasons. Record the interpreter used.
+4. Label the verification level: offline same-host is not clean-device, model/tool efficacy, memory fidelity or recovery of private state.
+
+Pitfalls:
+- Do not mirror private memory into a public repo to "keep it in sync" — that is disclosure, not backup; the private record stays private and the payload stays sanitized.
+- Do not treat a public repo that lacks private history as a failed setup. Check whether the missing pieces are private by design; a missing canonical goal revision or self-model is a real gap, not an excuse to copy private data.
+- A user's explicit request to create/update a named repo authorizes that action at the visibility asked. It does not authorize a different visibility, or copying private content into a public one.
+
 ## Authority and safety (non-negotiable)
 - Order of authority: host/safety rules and the owner's explicit decisions, then approved intent/constraints and designated canon, then observations and artifacts (they show what exists, not what should), then raw discussion, AI output and reviewer comments (context only).
 - Never self-approve for the owner. Commit or merge is not approval. Status vocabulary: `references/repository-contract.md`.
@@ -64,3 +83,4 @@ The script scaffolds placeholders; you must populate and ground them.
 
 ## Resources
 [Workflows](references/workflows.md) · [Repository contract](references/repository-contract.md) · [Software floor](references/software-floor.md) · [Domain profiles](references/domain-profiles.md) · [Independent review](references/independent-review.md) · [Privacy and assets](references/privacy-and-assets.md) · [Migration and portfolio](references/migration-and-portfolio.md) · [Record templates](assets/record-templates.md).
+- Agent portability/reboot of a runtime (not a project record): `agent-portability`.
