@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "Apache-2.0",
   "lifecycle": "INERT",
   "files": [
@@ -19,6 +19,27 @@
       "executable": false
     },
     {
+      "source": "profiles/archimedes/REBOOT.md",
+      "destination": "REBOOT.md",
+      "sha256": "fd1030a1d4d84dffbc309d4cb0340bc49a81b07099bcd4083aee364fd2af9201",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SELF_EVOLUTION.md",
+      "destination": "SELF_EVOLUTION.md",
+      "sha256": "f3aeb4d05783ac9817ef7a0eea1a0bd1d7a9c8b69e659a33b53fb36a8e950d7e",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/SELF_MODEL.md",
+      "destination": "SELF_MODEL.md",
+      "sha256": "3cc1199bd91de569232538cf83f771054af630a92a6248150dd7d3b865155c61",
+      "ownership": "package",
+      "executable": false
+    },
+    {
       "source": "profiles/archimedes/SOUL.md",
       "destination": "SOUL.md",
       "sha256": "0dbb4a77d08a5e470d926b32fb7082c96243f080f209b781c40f2804f282278a",
@@ -29,6 +50,13 @@
       "source": "profiles/archimedes/awareness/GOAL_2.md",
       "destination": "awareness/GOAL_2.md",
       "sha256": "88983998f5b83fe0d950479a4cd6a9285a04cdd6ad5d36c8945480b80f528c46",
+      "ownership": "package",
+      "executable": false
+    },
+    {
+      "source": "profiles/archimedes/awareness/LEARNING_TIMELINE_CURATED.md",
+      "destination": "awareness/LEARNING_TIMELINE_CURATED.md",
+      "sha256": "04087a1cf8b50aabad0038ef62e03f85cb4590020b71ac8fe769778b33f6eedd",
       "ownership": "package",
       "executable": false
     },
