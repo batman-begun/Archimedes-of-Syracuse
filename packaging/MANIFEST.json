@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "license": "Apache-2.0",
   "lifecycle": "INERT",
   "files": [
@@ -42,7 +42,7 @@
     {
       "source": "profiles/archimedes/SKILLS_INVENTORY.md",
       "destination": "SKILLS_INVENTORY.md",
-      "sha256": "999d71cff5dfcd02aab52f6b7da5327cd902df0c05cfe695245be7e4d9daa26b",
+      "sha256": "056586d42aeb0307f72ca53585abc36f16eb5603c1e2b9210c67aaa02fef125a",
       "ownership": "package",
       "executable": false
     },
@@ -98,7 +98,7 @@
     {
       "source": "packaging/SKILLS.json",
       "destination": "distribution/SKILLS.json",
-      "sha256": "1402702bffbc08ec957172749674d465570dbf8bc2e8d2c58a48ff08ac3621dd",
+      "sha256": "306e29354442aab1c395631c93a864a0a7248c448e4f4ad2aed90336af60f4bf",
       "ownership": "package",
       "executable": false
     },
@@ -1072,13 +1072,6 @@
       "source": "profiles/archimedes/skills/economics/economic-exploration/references/economic-awareness.md",
       "destination": "skills/economics/economic-exploration/references/economic-awareness.md",
       "sha256": "964d49e7bfa9c2664cbe570f774161e9c704142f098e0f006c1d98d48e0076c5",
-      "ownership": "package",
-      "executable": false
-    },
-    {
-      "source": "profiles/archimedes/skills/productivity/slack-connector-conversation/SKILL.md",
-      "destination": "skills/productivity/slack-connector-conversation/SKILL.md",
-      "sha256": "20c36fe9b83f7bd2b19e5b2f5565c55ab4d61c7e14e2005f1055150c51efa4df",
       "ownership": "package",
       "executable": false
     },

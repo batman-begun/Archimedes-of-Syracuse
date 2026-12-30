@@ -1,23 +1,24 @@
 # Skills inventory — coverage, provenance, exclusions
 
-Snapshot: **2026-12-30**. Live profile: **56** SKILL.md. Public manifest: **52** entries (14 embedded custom, 38 pinned upstream). Private/excluded: **4**.
+Snapshot: **2026-12-30 (license cleanup)**. Live profile: **56** SKILL.md. Public manifest: **51** entries (13 embedded custom, 38 pinned upstream). Excluded: **5** (4 private/license-limited + 1 license-unconfirmed).
 
 ## Counts
 
 | item | count |
 |---|---|
 | live SKILL.md | 56 |
-| public manifest entries | 52 |
-| public embedded (full tree in repo) | 14 |
+| public manifest entries | 51 |
+| public embedded (full tree in repo) | 13 |
 | public pinned (delivered by pinned Hermes) | 38 |
-| private/excluded | 4 |
+| private/license-limited excluded | 4 |
+| license-unconfirmed excluded | 1 |
 
 ## Classification
 
 - **public pinned**: upstream skill tree from a pinned Hermes revision; the repo does not embed it. A SHA difference from live is expected drift, not corruption.
 - **public embedded**: full tree is in `profiles/archimedes/skills/<path>`; hash is maintained in `packaging/SKILLS.json`.
 - **private → excluded**: `LicenseRef-Private` or `Private` with author Archimedes. Not published; stored in the private companion at `private/skills/<path>`.
-- **manifest gap**: present live but absent from the manifest. The only such case was closed by adding `productivity/slack-connector-conversation` (license not declared; owner confirmation flagged).
+- **license-unconfirmed → excluded**: `productivity/slack-connector-conversation` has no license/author in frontmatter; distribution rights are unconfirmed, so it is out of the public payload until clarified. It is stored in the private companion, not asserted as public.
 
 ## Full inventory
 
@@ -59,7 +60,7 @@ Snapshot: **2026-12-30**. Live profile: **56** SKILL.md. Public manifest: **52**
 | `productivity/microsoft-office` | MIT | Nous | public pinned (upstream) | yes | no | `5301e989c03f` |
 | `productivity/pdf` | MIT | Nous | public pinned (upstream) | yes | no | `a61bbe3f2b42` |
 | `productivity/product-price-monitor` | MIT | Ben | public pinned (upstream) | yes | no | `34f52bd40d41` |
-| `productivity/slack-connector-conversation` | unstated | unstated | public embedded | yes | yes | `20c36fe9b83f` |
+| `productivity/slack-connector-conversation` | unstated | unstated | license-unconfirmed → excluded (private companion) | NO | no | `20c36fe9b83f` |
 | `productivity/teams-meeting-pipeline` | MIT | Hermes | public pinned (upstream) | yes | no | `2bb51b45d68d` |
 | `productivity/universal-project-repository` | unstated | unstated | public embedded | yes | yes | `d7484c7582f6` |
 | `productivity/weekly-review-planning` | MIT | Ben | public pinned (upstream) | yes | no | `982a8b6f6265` |
@@ -88,6 +89,7 @@ Before this change: 18 SKILL.md SHA differences vs live; 11 of the 16 embedded t
 - **Private removed from public (3)**: economic-scout-round, behavioral-memory-lab, deal-desk-watchers — now only in the private companion. They must not be redistributed.
 - **Pinned upstream (11 SKILL.md drifts)**: documented, not overwritten, because the distribution pins the upstream revision. Examples: computer-use, p5js, email-inbox-triage, youtube-content, meeting-action-items, microsoft-office, pdf, teams-meeting-pipeline, weekly-review-planning, arxiv, github.
 - **agent-portability**: missing from manifest and not embedded; private (LicenseRef-Private), stored in private companion. Not published.
+- **License cleanup (this change)**: slack-connector-conversation removed from the public payload (license unconfirmed) and moved to the private companion; 51 public entries / 5 exclusions. Public history is not rewritten; see `docs/PUBLIC_HISTORY_NOTE.md` and `docs/PUBLIC_AUDIT_SKILLS.md`.
 
 ## Verify
 

@@ -343,15 +343,6 @@
       "delivery": "included-custom",
       "upstream_license": "MIT",
       "packaged_skill_sha256": "dbcecbfe7c7b57e0753e3b23a914a93aa6c8f02bd5834707964c817bf6ad807b"
-    },
-    {
-      "path": "productivity/slack-connector-conversation",
-      "source_sha256": "20c36fe9b83f7bd2b19e5b2f5565c55ab4d61c7e14e2005f1055150c51efa4df",
-      "delivery": "included-custom",
-      "upstream_license": "unstated (no license/author in frontmatter)",
-      "packaged_skill_sha256": "e4f3c7afd1675235622aa021615e277a7afa1a43286c2c124c385168d9b9fb1e",
-      "license_review": "owner confirmation required before redistribution",
-      "synced_at": "2026-12-30"
     }
   ],
   "exclusions": [
@@ -390,13 +381,22 @@
       "storage": "private companion: private/skills/agent-portability",
       "published": false,
       "live_md_sha256": "c08fad6ab044c4383bcbd9750cb7bc65daf52a312b5efeb5572eca4a6374492a"
+    },
+    {
+      "path": "productivity/slack-connector-conversation",
+      "license": "unstated (no license/author in frontmatter)",
+      "author": "unknown/unstated",
+      "reason": "distribution rights unconfirmed; not published until clarified",
+      "storage": "private companion: private/skills/productivity/slack-connector-conversation",
+      "published": false,
+      "live_md_sha256": "20c36fe9b83f7bd2b19e5b2f5565c55ab4d61c7e14e2005f1055150c51efa4df"
     }
   ],
   "counts": {
     "live_skills": 56,
-    "public_manifest": 52,
-    "public_embedded": 14,
+    "public_manifest": 51,
+    "public_embedded": 13,
     "public_pinned": 38,
-    "private_excluded": 4
+    "private_excluded": 5
   }
 }
